@@ -3,7 +3,7 @@
 
 Ben: "after listening for months I recognize them all and feel like I'm in Groundhog Day".
 So the poem no longer cycles 8 fixed doors with one day of memory:
-  - DOORS: a long catalog. Ben ticks the ones he wants at lists.benmartel.com/poem;
+  - DOORS: a long catalog. Ben ticks the ones he wants at cards.benmartel.com/poem;
     each morning picks one he has not heard in the longest while (random among the
     least recent), so every ticked door comes round before any repeats.
   - CURRENTS: what is actually going on in the world this week (weather, moon, what is
@@ -434,7 +434,7 @@ def cmd_made(a):
     print('<!--poem-made--><div class="poem-made" style="margin:-12px 0 24px;padding:14px 20px;border-left:3px solid #d8b25a;border-radius:10px;font-size:14px;line-height:1.6;color:var(--text-muted,#9a948a);">'
           '<div style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;margin-bottom:6px;">How this poem was made</div>'
           '<ul style="margin:0;padding-left:18px;">' + ''.join(rows) + '</ul>'
-          '<div style="margin-top:6px;font-size:12px;">Pick the doors and currents at <a href="https://lists.benmartel.com/poem" style="color:#d8b25a;">lists.benmartel.com/poem</a>.</div></div><!--/poem-made-->')
+          '<div style="margin-top:6px;font-size:12px;">Pick the doors and currents at <a href="https://cards.benmartel.com/poem" style="color:#d8b25a;">cards.benmartel.com/poem</a>.</div></div><!--/poem-made-->')
 
 
 def cmd_picks(a):
