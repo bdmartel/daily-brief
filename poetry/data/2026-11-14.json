@@ -1,0 +1,633 @@
+{
+ "intro": "This week was about the reader's place in a poem: where he stands, and what he has to do there. Strong verbs and the word you put him to work. Withholding and the image ending leave him room to finish the poem himself, while scale, repetition, and time decide how far and how fast he moves.",
+ "week_prompt": "Write ten lines about splitting the last of the woodpile before snow. Speak to the reader as you throughout. Hold time still for five lines, start it again with the word now, and end on one thing you could touch.",
+ "parts": [
+  {
+   "morning": "2026-11-08",
+   "technique": "Verbs over adjectives",
+   "definition": "Let the action word carry the meaning, so describing words are rarely needed.",
+   "excerpt": [
+    1,
+    8
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "goes over",
+     "note": "Plain motion starts the poem moving at once."
+    },
+    {
+     "line": 2,
+     "words": "dragging its voice",
+     "note": "The verb gives the sound weight and effort."
+    },
+    {
+     "line": 3,
+     "words": "pulled over gravel",
+     "note": "A second verb repeats the effort, rougher now."
+    },
+    {
+     "line": 8,
+     "words": "has laid its thin glass",
+     "note": "Frost acts. It is placed, not just there."
+    }
+   ],
+   "deeper": [
+    "A verb happens in time, so a listener has to run it in his head to understand it. When you hear [[dragging]], you feel the pull and the scrape for as long as the word lasts. An adjective only labels something that is already sitting there. A rough crow call is a label. A voice [[dragging]] across a field is an event, and an event holds attention because you want to see where it ends. The poem never tells you the morning is cold. [[Frost has laid its thin glass]] shows it by doing.",
+    "The usual beginner mistake is a weak verb propped up with extras: walked slowly, said quietly, was very cold. Is and was are the weakest verbs there are, because nothing happens inside them. The fix is to find the one verb that already holds the extra. Walked slowly becomes trudged. Was very cold becomes the cold bit. Do not chase fancy verbs, though. [[goes over]] is plain and exactly right.",
+    "This poem also leans ahead to Friday's lesson, repetition with a difference. In [[gone low but not gone out]], the same verb comes twice, and the small change from low to out is all the news about the stove."
+   ],
+   "examples": [
+    {
+     "poem": "clare-signs-of-winter",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Count the verbs: [[runs races]], [[Leaps]], [[knarls]], [[grunt]], [[Snatching]]. There is barely an adjective, and the barnyard still feels restless before the weather turns."
+    },
+    {
+     "poem": "frost-a-time-to-talk",
+     "lines": [
+      7,
+      10
+     ],
+     "note": "[[thrust]] gives you force and decision in one word. [[plod]] gives you a tired, slow walk, with no need for the word slowly."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The maul bites the round and sticks.",
+     "I wrench it loose. The halves fall open",
+     "and the frost inside them smokes off in the sun.",
+     "The stove will eat them by Tuesday."
+    ],
+    "note": "Every line turns on a verb, [[bites]], [[sticks]], [[wrench]], [[smokes]], [[eat]], with almost no describing words."
+   },
+   "steps": [
+    {
+     "head": "Draft it fast",
+     "detail": "Write the scene plainly first. Do not stop to choose words yet."
+    },
+    {
+     "head": "Circle the verbs",
+     "detail": "Circle every verb. Mark each is, was, and has, and any verb leaning on an adverb."
+    },
+    {
+     "head": "Swap in one",
+     "detail": "Replace each marked verb with one that holds the meaning. Then cut the describing words it made useless."
+    },
+    {
+     "head": "Read verbs alone",
+     "detail": "Read only the verbs, in order. They should tell the story almost by themselves."
+    }
+   ],
+   "exercise": "Write six lines about splitting and stacking kindling by the stove. Use no adjectives at all. Give every line a verb you can feel in your arms or hands.",
+   "checklist": [
+    "No line rests on is or was",
+    "No adverbs ending in ly",
+    "Each verb names one exact action",
+    "Read alone, the verbs tell the story"
+   ],
+   "keep": "Let the verb do the work."
+  },
+  {
+   "morning": "2026-11-09",
+   "technique": "Second person address",
+   "definition": "The poem speaks to you, so the reader does the actions instead of watching them.",
+   "excerpt": [
+    1,
+    6
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "the shape of your thumb",
+     "note": "Your own body has worn the latch."
+    },
+    {
+     "line": 4,
+     "words": "the handle knows you",
+     "note": "The object knows you. You have done this before."
+    },
+    {
+     "line": 5,
+     "words": "the old groove in your palm",
+     "note": "The ache is placed in the reader's hand."
+    },
+    {
+     "line": 6,
+     "words": "a weight you've made peace with",
+     "note": "A feeling handed over as already yours."
+    }
+   ],
+   "deeper": [
+    "The word you closes the gap between the poem and the person hearing it. When the poem says [[your thumb]] and [[your palm]], the listener does not picture some other farmer. He checks his own hand. The reader's body becomes the body in the poem. A second thing is going on too. Often the you is the speaker talking to himself, the way you talk to yourself while working. That lets a poem say I without sounding like a diary.",
+    "The beginner mistake is letting you turn into a lecture: you should, you must, you need to. The reader feels pushed and steps back. A second mistake is a you with no body, a vague everyone. The fix is to give the you a hand or a foot and an object in the first two lines, and to save any order for the very end, the way this poem saves [[go meet it]] for its last line.",
+    "Second person works best with Sunday's lesson, verbs over adjectives. A you with nothing to do is only a spectator. [[You've carried]] and [[lifted and set down]] put the weight in the reader's hands. The you puts him in the barn, and the verbs give him the bucket."
+   ],
+   "examples": [
+    {
+     "poem": "frost-the-pasture",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "[[You come too]] closes both stanzas. The chores belong to the speaker, but the invitation puts the reader on the path beside him."
+    },
+    {
+     "poem": "dickinson-a-narrow-fellow",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "[[You may have met him]] makes you search your own memory, and [[closes at your feet]] puts the snake right by your boots."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "You crack the ice in the trough with your heel,",
+     "and the sheep crowd your knees before the hay lands.",
+     "Your gloves smell of lanolin by the third flake.",
+     "They know your step on the frozen yard."
+    ],
+    "note": "Each line hands the reader a body part or a job, so the reader is the one doing the feeding."
+   },
+   "steps": [
+    {
+     "head": "Name the task",
+     "detail": "Pick one job done with the hands. Write it first in I, plainly."
+    },
+    {
+     "head": "Switch to you",
+     "detail": "Change every I to you. Reread and notice where the reader now stands."
+    },
+    {
+     "head": "Give you hands",
+     "detail": "Put a hand, foot, or shoulder in the first two lines, with something to hold."
+    },
+    {
+     "head": "Save the order",
+     "detail": "Keep any instruction, like go or get up, for the last line only."
+    }
+   ],
+   "exercise": "Write seven lines about filling the hay feeder for the sheep before light. Use you or your in every line, and put one part of the body in each line.",
+   "checklist": [
+    "You or your appears in every line",
+    "A body part shows up in the first two lines",
+    "No you should or you must",
+    "Only the last line gives an order"
+   ],
+   "keep": "Put the work in their hands."
+  },
+  {
+   "morning": "2026-11-10",
+   "technique": "Withholding the task",
+   "definition": "The poem points at something and refuses to name it, so the reader fills it in.",
+   "excerpt": [
+    10,
+    14
+   ],
+   "marks": [
+    {
+     "line": 10,
+     "words": "what the day asks",
+     "note": "Points at the duties and never lists them."
+    },
+    {
+     "line": 11,
+     "words": "the long list",
+     "note": "A list we never get to read."
+    },
+    {
+     "line": 13,
+     "words": "your name on it",
+     "note": "The work is yours, but still unnamed."
+    },
+    {
+     "line": 14,
+     "words": "put your hands to it",
+     "note": "Even the last word leaves the job blank."
+    }
+   ],
+   "deeper": [
+    "A gap in a poem works like a question, and people answer questions with their own lives. Every listener fills [[the long list]] with his own chores, so the poem fits whoever hears it. Look at how the poem treats the crow: [[turning each cold clod]], one eye and then the other, every move named. Then it reaches your day and goes blank on purpose. Full detail on the bird, empty space on you. That contrast tells the reader the blank is a choice.",
+    "The beginner mistake is withholding everything, so the poem goes vague, or hinting with fog words like a certain feeling or something deep. That reads as coy, not open. The fix is to hold back one thing only and make everything around it exact: the doorway, the hand, the willing. The reader should know the shape of the hole, even if he cannot see what is in it.",
+    "Withholding leans hard on Monday's lesson, second person. [[your name on it]] and [[the hand is yours]] pull the reader into the doorway, and the blank list is where he puts his own work. Together they turn the speaker's morning into his."
+   ],
+   "examples": [
+    {
+     "poem": "frost-mending-wall",
+     "lines": [
+      35,
+      38
+     ],
+     "note": "The speaker has a word ready, [[Elves]], and refuses it: [[it's not elves exactly]]. The force that breaks the wall stays unnamed, so it stays bigger."
+    },
+    {
+     "poem": "wordsworth-the-solitary-reaper",
+     "lines": [
+      17,
+      24
+     ],
+     "note": "[[Will no one tell me what she sings?]] He offers guesses, old battles or plain sorrow, and never answers, so the song holds whatever you bring to it."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "I set the thermos on the seat and check the tailgate twice.",
+     "The saw, the chain, the gas can, the gloves.",
+     "Nobody has told her yet. I let the truck warm",
+     "and look at the hill road a long time before I go."
+    ],
+    "note": "The gear is exact and the errand is never named, so the reader supplies its weight."
+   },
+   "steps": [
+    {
+     "head": "Choose the hidden thing",
+     "detail": "Decide exactly what you will not say. Write it on scrap paper, then leave it out of the poem."
+    },
+    {
+     "head": "Name the edges",
+     "detail": "Describe the tools, the place, and your body around it in exact, physical detail."
+    },
+    {
+     "head": "Point once",
+     "detail": "Let one or two lines point at the gap with plain words, like the work or it."
+    },
+    {
+     "head": "Test a listener",
+     "detail": "Read it to someone. They should feel the weight without guessing the facts."
+    }
+   ],
+   "exercise": "Write six lines about pulling on your gear in the mudroom before a job you dread. Name the gloves, the weather, the tools. Never say what the job is.",
+   "checklist": [
+    "The job itself is never named",
+    "Everything around it is exact and physical",
+    "No fog words like somehow or a certain feeling",
+    "At least one line points straight at the gap"
+   ],
+   "keep": "Leave one thing out. Name the rest."
+  },
+  {
+   "morning": "2026-11-11",
+   "technique": "Ending on an image",
+   "definition": "The last lines show a thing you can see or touch instead of telling you what to think.",
+   "excerpt": [
+    6,
+    13
+   ],
+   "marks": [
+    {
+     "line": 7,
+     "words": "holding a little sky",
+     "note": "A small picture: sky caught in a rut."
+    },
+    {
+     "line": 11,
+     "words": "like a coal banked for Friday",
+     "note": "Heat you can feel, carrying an unspoken hope."
+    },
+    {
+     "line": 13,
+     "words": "get out there and let it.",
+     "note": "The actual ending: a command, not a picture."
+    }
+   ],
+   "deeper": [
+    "An image keeps working after the poem stops, because the listener is still looking at it. A conclusion closes the door. A picture leaves it open. [[like a coal banked for Friday]] never says hope or longing. It gives you heat kept low and saved, and you feel that the week has something warm in it. You carry the coal out of the poem with you.",
+    "The beginner mistake is the explaining last line. You write a strong picture, then add a line to make sure the reader got it. This poem does exactly that: [[get out there and let it]] tells you what the coal and the leaning day already showed. The fix is simple. Cover your last line with your hand and reread. If the poem still lands, cut it. Keep cutting until the final line is something a person could see or touch.",
+    "The image ending is Tuesday's withholding, used at the door on the way out. The coal holds back the word for what the man feels about the woman, and the listener supplies it. A stated ending gives that work away."
+   ],
+   "examples": [
+    {
+     "poem": "frost-the-wood-pile",
+     "lines": [
+      36,
+      40
+     ],
+     "note": "Frost never states a lesson about forgotten work. He ends on [[the slow smokeless burning of decay]], an old cord rotting like a fire with no flame, and lets you feel the rest."
+    },
+    {
+     "poem": "thomas-cock-crow",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "After three lines of grand trumpeters, the poem ends on [[The milkers lace their boots up at the farms]]. It is a plain thing seen, and the morning starts without comment."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Pulled the last carrots, forked the beds,",
+     "spread the leaves thick and weighed them down with boards.",
+     "Hung the hose in the barn in loose loops.",
+     "On the porch rail, one green tomato, catching the frost."
+    ],
+    "note": "It stops on a single object and lets the reader feel the season closing without being told."
+   },
+   "steps": [
+    {
+     "head": "Draft past the end",
+     "detail": "Write the whole poem, summing up included. Get the explaining out of your system first."
+    },
+    {
+     "head": "Cover the last line",
+     "detail": "Hide it with your hand and reread. If the poem still lands, cut that line."
+    },
+    {
+     "head": "Find the last thing",
+     "detail": "Look for the strongest object near the end. Move it or trim toward it so it closes the poem."
+    },
+    {
+     "head": "Check for telling",
+     "detail": "If the final line holds a feeling word or an order, replace it with the image."
+    }
+   ],
+   "exercise": "Write eight lines about putting the garden beds to bed for winter. End on one object left out in the cold, and do not say what it means.",
+   "checklist": [
+    "The last line names something you can see or touch",
+    "No feeling word in the last two lines",
+    "No order or advice at the end",
+    "The final object comes from your own garden"
+   ],
+   "keep": "End on a thing, not a thought."
+  },
+  {
+   "morning": "2026-11-12",
+   "technique": "Shifting scale",
+   "definition": "The poem moves between a tiny detail and something huge, so you feel both sizes.",
+   "excerpt": [
+    2,
+    8
+   ],
+   "marks": [
+    {
+     "line": 2,
+     "words": "the laces still looped",
+     "note": "Tiny and close: one knot."
+    },
+    {
+     "line": 6,
+     "words": "what the summer made you earn",
+     "note": "A whole season packed into glass."
+    },
+    {
+     "line": 8,
+     "words": "up through your soles",
+     "note": "Back to small: bare feet on cold boards."
+    }
+   ],
+   "deeper": [
+    "Scale works by making the eye refocus. Small is proof: [[the laces still looped]] tell you a real man stood here last night. Large is weight: [[what the summer made you earn]] tells you why any of it matters. Each alone is thin. All small reads like an inventory. All large reads like a speech. The swing between them makes the mind adjust, and that adjusting is attention.",
+    "The beginner mistake is going large with abstract words: life, time, all my years, the universe. A large thing with nothing to hold it floats off. The fix is to let a small object carry the large one. The poem does not say summer was hard work. It puts the summer in glass jars you could pick up and count. The size change runs through a thing.",
+    "Scale depends on Sunday's lesson, verbs over adjectives. The hinge between sizes is usually a verb. [[holding]] joins glass to a season. [[talk]] lets the floorboards carry the whole cold ground up into one pair of feet. When you join small to large, pick a verb that can hold the weight."
+   ],
+   "examples": [
+    {
+     "poem": "hardy-breaking-of-nations",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "[[thin smoke]] from weed heaps is about as small as a thing gets, and [[Dynasties pass]] covers centuries. Hardy sets them side by side and lets the small one outlast the large."
+    },
+    {
+     "poem": "stevens-anecdote-of-the-jar",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "One plain jar on one hill makes [[the slovenly wilderness]] arrange itself around it. Notice how the tiny object takes charge of the large land."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "One split of maple on the chopping block,",
+     "the rings packed tight as pages, sixty winters in it.",
+     "I set it on the stack with the rest of the cord,",
+     "and the cord will carry the house through to April."
+    ],
+    "note": "It moves from one piece of wood to sixty years, back to the stack, then out to the whole winter."
+   },
+   "steps": [
+    {
+     "head": "Pick the small",
+     "detail": "Choose one object you can hold in one hand. Describe it closely and exactly."
+    },
+    {
+     "head": "Find its large",
+     "detail": "Ask what season, year, or hillside this small thing belongs to or holds inside it."
+    },
+    {
+     "head": "Join with verbs",
+     "detail": "Use one verb, like hold or carry, to tie the small thing to the large."
+    },
+    {
+     "head": "Come back small",
+     "detail": "Return to a close physical detail so the poem lands back on the ground."
+    }
+   ],
+   "exercise": "Write six lines about the woodpile in November. Start with one split you can hold, widen to the whole year that built the pile, then end on your hands.",
+   "checklist": [
+    "One object small enough to hold",
+    "One stretch of time or land that is large",
+    "The large thing sits inside an object",
+    "The last line returns to something close"
+   ],
+   "keep": "Let a small thing hold a big one."
+  },
+  {
+   "morning": "2026-11-13",
+   "technique": "Repetition with a difference",
+   "definition": "A word returns later in the poem, but its setting or meaning has changed.",
+   "excerpt": [
+    3,
+    10
+   ],
+   "marks": [
+    {
+     "line": 3,
+     "words": "the house holding its own cold",
+     "note": "First holding: indoors, the house keeps cold around you."
+    },
+    {
+     "line": 4,
+     "words": "finds its level",
+     "note": "Small echo: find, then finds, in one line."
+    },
+    {
+     "line": 10,
+     "words": "holding their posts",
+     "note": "Second holding: outdoors, standing firm against weather."
+    }
+   ],
+   "deeper": [
+    "A repeated word works like a thread. The reader ties the two places together without being told to. The first [[holding]] is the house wrapped around your sleep. The second is [[bare trees holding their posts]] out on the gray hills. Same word, different job, and the change between them is the story: bed to open air, being held to holding on. Because the word stays fixed, the change stands out.",
+    "The beginner mistake is repeating with no difference, which sounds stuck, or repeating by accident because you ran out of words. The fix is to decide what changes before you repeat: who does it, where, or what it means. If nothing changes, cut one. The poem does this in small ways too: [[Your feet find the floor]] beside [[a thing finds its level]], and [[You stand, and the day stands with you]].",
+    "Repetition carries Thursday's lesson, shifting scale. The first holding is the size of a house, the second the size of the hills. The repeated word walks you across that jump in size so it feels like one step."
+   ],
+   "examples": [
+    {
+     "poem": "hardy-weathers",
+     "lines": [
+      8,
+      11
+     ],
+     "note": "The refrain [[And so do I]] comes back unchanged, but the first time it agrees with a weather people dream in, and the second time with one [[the shepherd shuns]]. Same words, opposite feeling."
+    },
+    {
+     "poem": "frost-stopping-by-woods",
+     "lines": [
+      13,
+      16
+     ],
+     "note": "The last line repeats word for word. The first time it means real miles on a real road. The second time, said slower, it starts to mean the rest of a life."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The ewe leans her weight on the gate and it gives.",
+     "By night the snow leans its weight on the barn roof,",
+     "and I go up with the rake, and the roof gives nothing,",
+     "and I lean on the handle, breathing."
+    ],
+    "note": "[[leans]] moves from sheep to snow to the man, and [[gives]] turns from yielding to holding fast."
+   },
+   "steps": [
+    {
+     "head": "Pick a plain verb",
+     "detail": "Choose a common verb you already used once, like hold, carry, or lean."
+    },
+    {
+     "head": "Change the doer",
+     "detail": "Bring it back with a new subject, place, or meaning. Change one thing clearly."
+    },
+    {
+     "head": "Space them out",
+     "detail": "Put a few lines between the two uses so the return is noticed."
+    },
+    {
+     "head": "Name the shift",
+     "detail": "Read both lines back to back. Say in plain words what changed between them."
+    }
+   ],
+   "exercise": "Write seven lines about mending a fence after a storm. Use the verb pull twice: once for your own hands, once for something the weather or an animal does.",
+   "checklist": [
+    "The chosen verb appears exactly twice",
+    "The second use has a new doer or meaning",
+    "At least three lines sit between them",
+    "No other words repeat by accident"
+   ],
+   "keep": "Repeat the word. Change what it does."
+  },
+  {
+   "morning": "2026-11-14",
+   "technique": "Holding time, then moving",
+   "definition": "The poem stops the clock for several lines, then starts it again with one clear signal.",
+   "excerpt": [
+    5,
+    12
+   ],
+   "marks": [
+    {
+     "line": 5,
+     "words": "between one weather and the next",
+     "note": "The hills wait between two weathers. Time pauses."
+    },
+    {
+     "line": 6,
+     "words": "You have been fussing",
+     "note": "A long stretch of work, still going."
+    },
+    {
+     "line": 11,
+     "words": "Now the pale is firming",
+     "note": "One word restarts the clock."
+    },
+    {
+     "line": 12,
+     "words": "has waited long enough",
+     "note": "The waiting ends. Time now asks for action."
+    }
+   ],
+   "deeper": [
+    "Held time is built from verbs where nothing starts or finishes: [[hangs]], [[sit patient]], [[holding the gray]]. The listener settles into them like a man waiting at a gate. Then [[Now]] arrives with a verb that changes something, [[firming]], and the clock starts. The stillness is what gives the motion its push. If every line moved, the move at line 11 would not register.",
+    "Beginners usually miss in one of two ways. Some rush, so every line is a new event and the poem reads like a list of chores. Others hold still and never break, and the listener drifts off. A third trap is the word suddenly, which announces change without making it. The fix: write the still part with waiting verbs, then break it with one plain time word, now or then, and one verb that changes something.",
+    "This is Sunday's lesson on verbs again, because verbs carry the clock. Notice [[You have been fussing]]: that verb form stretches over hours, so time feels long without a clock in sight. Pick verbs that stay put for stillness and verbs that change for motion."
+   ],
+   "examples": [
+    {
+     "poem": "thomas-adlestrop",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "Short sentences and tiny sounds, [[The steam hissed]] and [[Someone cleared his throat]], hold a stopped train in a stopped minute. [[No one left and no one came]] says outright that nothing moves."
+    },
+    {
+     "poem": "frost-nothing-gold-can-stay",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "This is the opposite of held time. [[But only so an hour]], then [[Then]], then [[So]] push the clock hard, and a whole day slips past in eight short lines."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The sheep stand at the feeder in the dark,",
+     "breath hanging over them, nobody shoving.",
+     "The barn light hums. The frost sits on every rail.",
+     "Now the first ewe stamps, and they all turn to the door."
+    ],
+    "note": "Three lines of waiting verbs hold the barn still, then [[Now]] and [[stamps]] start the morning."
+   },
+   "steps": [
+    {
+     "head": "Freeze the scene",
+     "detail": "Write three or four lines where nothing begins or ends. Use verbs like stand, sit, wait, hang."
+    },
+    {
+     "head": "Cut stray motion",
+     "detail": "In the still part, remove any verb that starts or finishes an action."
+    },
+    {
+     "head": "Break with now",
+     "detail": "Start time again with one plain word, now or then, near the start of a line."
+    },
+    {
+     "head": "One changing verb",
+     "detail": "Follow it with a single verb that changes something, then end the poem soon after."
+    }
+   ],
+   "exercise": "Write seven lines about the frozen garden at first light. Hold everything still for five lines, using only waiting verbs. Start time again with the word now.",
+   "checklist": [
+    "The still lines use only waiting verbs",
+    "The word suddenly appears nowhere",
+    "One time word breaks the stillness",
+    "The poem ends within two lines of the break"
+   ],
+   "keep": "Hold still first. Then move once."
+  }
+ ],
+ "end": "2026-11-14",
+ "model": "claude-opus-5-5",
+ "built": "2026-11-15T05:48",
+ "usage": {
+  "input_tokens": 24837,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 28916,
+  "output_tokens_details": {
+   "thinking_tokens": 20122
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

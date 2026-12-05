@@ -1,0 +1,630 @@
+{
+ "intro": "This week you learned seven ways to steer a reader's attention: where a poem starts, where it ends, how near or far it looks, how it handles time, and when it says what it means. They work as a set. You start mid-action, look hard at one plain object, move the eye near and far, bring something back changed, then turn and end on a thing you can point at.",
+ "week_prompt": "Write ten lines about splitting wood at first light. Start mid-swing with no setup. Move the eye from one split log to the far ridge and back. End on a single object, with nothing explained after it.",
+ "parts": [
+  {
+   "morning": "2026-10-18",
+   "technique": "Ending on an image",
+   "definition": "The poem stops on something you can see or touch, not on a sentence that explains.",
+   "excerpt": [
+    9,
+    14
+   ],
+   "marks": [
+    {
+     "line": 10,
+     "words": "stands at the edge of the yard",
+     "note": "The day becomes a figure you can picture."
+    },
+    {
+     "line": 11,
+     "words": "shaking the wet from its coat",
+     "note": "An action with shape, like a dog after rain."
+    },
+    {
+     "line": 13,
+     "words": "The kettle, the window,",
+     "note": "Two objects you could point at."
+    },
+    {
+     "line": 14,
+     "words": "they're ready whenever you are.",
+     "note": "A statement after the pictures. It explains."
+    }
+   ],
+   "deeper": [
+    "The last thing in a poem is what stays in the room when the reading stops. If that thing is an object, the reader keeps looking at it, and the looking does the feeling for them. If it is a sentence that explains, the reader nods and moves on. Lines 10 and 11 put a living picture in front of you: the day [[stands at the edge of the yard]], [[shaking the wet from its coat]]. You can see it after the words stop.",
+    "The most common beginner mistake is adding one more line after the picture to say what the picture meant. This poem does a small version of it. After [[The kettle, the window]], it adds [[they're ready whenever you are]], which tells you what the kettle already showed. The fix is simple. Find your strongest picture near the end and cut everything after it. Read the draft aloud. If it still stands, leave it cut.",
+    "Since this is the first morning, the partner technique comes later in the week: on Friday you learn to let one plain object carry the feeling. The two belong together. An exit is strongest when the last image is one plain thing you have been watching, not a list of three. Pick one object and let the poem stop on it."
+   ],
+   "examples": [
+    {
+     "poem": "thomas-cock-crow",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "Three lines of trumpets and coats of arms, then the poem ends on [[The milkers lace their boots up at the farms]]. The plain picture of farm work is what you keep."
+    },
+    {
+     "poem": "keats-to-autumn",
+     "lines": [
+      30,
+      33
+     ],
+     "note": "Keats ends a long poem about the season with no summing up, only lambs, crickets and birds. The last line, [[And gathering swallows twitter in the skies]], stops while you are still watching."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "I bank the stove and check the latch,",
+     "walk the dark yard once by feel,",
+     "and the truck sits frosted by the woodpile,",
+     "one boot print on the running board."
+    ],
+    "note": "The poem stops on a boot print you could point at and says nothing about the day."
+   },
+   "steps": [
+    {
+     "head": "Find your last picture",
+     "detail": "Read your draft and mark the final line that shows a thing with shape, color or weight."
+    },
+    {
+     "head": "Cut what follows",
+     "detail": "Delete every line after that picture. Read the draft aloud to hear if it stands."
+    },
+    {
+     "head": "Sharpen the object",
+     "detail": "Make the last thing specific: a frosted boot print, not the yard. One object beats a list."
+    },
+    {
+     "head": "Test by pointing",
+     "detail": "Ask if a friend standing beside you could point at your last line. If not, revise it."
+    }
+   ],
+   "exercise": "Write seven lines about shutting the barn for the night. Let the last line be one object in the dark, like the latch or a lantern. Add nothing after it.",
+   "checklist": [
+    "Could someone point at the thing in my last line?",
+    "Did I cut every line that explains the picture?",
+    "Is the last image one object, not a list?",
+    "Does any line name a feeling outright?"
+   ],
+   "keep": "End on a thing, not a thought."
+  },
+  {
+   "morning": "2026-10-19",
+   "technique": "Shifting between near and far",
+   "definition": "The poem moves your eye from something small and close to something wide, and back again.",
+   "excerpt": [
+    5,
+    12
+   ],
+   "marks": [
+    {
+     "line": 5,
+     "words": "Mud's gone to crust on them",
+     "note": "Tiny: dried mud on one boot."
+    },
+    {
+     "line": 6,
+     "words": "every row you walked",
+     "note": "Wide: a whole field held in that mud."
+    },
+    {
+     "line": 11,
+     "words": "The window's nearer still.",
+     "note": "Close again: the room, measured in steps."
+    },
+    {
+     "line": 12,
+     "words": "The light's out there already",
+     "note": "Wide again: the outdoors pulls you out."
+    }
+   ],
+   "deeper": [
+    "Scale works on the body. When you read about something small, your attention narrows, the way your eyes do over a splinter. When the poem widens, your attention opens out. Switching between the two gives a reader the feeling of standing somewhere real, with a near thing in hand and a far thing beyond it. In this poem the crust of [[Mud]] on one boot holds [[every row you walked]]. A few inches of dirt carry a whole field.",
+    "The common beginner mistake is making the wide part vague: the world, the universe, everything. Big words like those give the eye nothing to land on, so the jump fails. Fix it by making the far thing as specific as the near thing. Not the sky, but the ridge across the road. Not the land, but [[every row you walked]]. Be exact at both ends.",
+    "This pairs with Sunday's lesson, ending on an image. Notice that this poem's last picture is a wide one, [[The light's out there already]], and it pulls you toward the door. You get to choose which size to end on. End small and the poem feels close and private. End wide and the poem opens outward and sends the reader somewhere."
+   ],
+   "examples": [
+    {
+     "poem": "frost-out-out",
+     "lines": [
+      1,
+      6
+     ],
+     "note": "The saw drops [[stove-length sticks of wood]] in the yard, and two lines later the eye lifts to [[Five mountain ranges one behind the other]]. Small work and huge country sit side by side."
+    },
+    {
+     "poem": "thomas-thaw",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Rooks in the elms see what people below cannot: [[Winter pass]]. A whole season shrinks to something a bird can watch go by."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "One ewe's breath hangs white at the gate,",
+     "and past her the whole hill is going blue,",
+     "ridge after ridge to the fire tower.",
+     "I pull my glove off with my teeth for the latch."
+    ],
+    "note": "It goes from one breath to a range of hills, then back to a glove and a latch."
+   },
+   "steps": [
+    {
+     "head": "Start close",
+     "detail": "Begin on one small thing in your hand or at your feet. Give it a detail, like color or crust."
+    },
+    {
+     "head": "Widen with specifics",
+     "detail": "Jump to something far: a ridge, a field, a road. Name it as exactly as the small thing."
+    },
+    {
+     "head": "Come back in",
+     "detail": "Return to something within arm's reach so the reader feels where they are standing."
+    },
+    {
+     "head": "Choose the last size",
+     "detail": "Decide whether to end close or wide. Close feels private. Wide sends the reader outward."
+    }
+   ],
+   "exercise": "Write six lines about walking the fence line at dusk. Start on one fence staple in your hand, widen to the hills, come back to the staple, then end wide.",
+   "checklist": [
+    "Is the small thing small enough to hold?",
+    "Is the far thing named exactly, not vague?",
+    "Does the eye change size at least three times?",
+    "Did I choose the ending size on purpose?"
+   ],
+   "keep": "Name the far thing as exactly as near."
+  },
+  {
+   "morning": "2026-10-20",
+   "technique": "Repetition with a difference",
+   "definition": "A word or action comes back later with one thing changed, so the reader feels time pass.",
+   "excerpt": [
+    4,
+    11
+   ],
+   "marks": [
+    {
+     "line": 4,
+     "words": "the heel finds the cold board",
+     "note": "First touch: one foot, testing."
+    },
+    {
+     "line": 4,
+     "words": "the cold board answers",
+     "note": "Same words return, and now the board acts."
+    },
+    {
+     "line": 11,
+     "words": "set the other foot down",
+     "note": "The first foot's action returns, now finished."
+    }
+   ],
+   "deeper": [
+    "Repetition with a difference works because a reader holds the first version in memory and measures the second one against it. The gap between them is where the story happens. When [[the cold board]] comes back four words later and now [[answers]], you feel the floor waking up. When the second foot follows the first, seven lines apart, you feel a choice being made, and the poem never has to say I decided to get up.",
+    "The common beginner mistake is repeating with no change at all, or changing so much that the reader misses the echo. Exact repeats feel like stalling. Total changes break the link. The fix is to keep most of the words and change one: the verb, the number, or the place. One foot, then [[the other foot]]. Hold the frame steady and move one piece.",
+    "This works with Monday's lesson, shifting between near and far. You can repeat an object and change its size the second time. A thing seen up close in line two can return in line eight as part of a wide view. The repetition ties the two sizes together, so the jump in scale feels like one movement, not two separate pictures."
+   ],
+   "examples": [
+    {
+     "poem": "frost-spring-pools",
+     "lines": [
+      1,
+      6
+     ],
+     "note": "Line 3 says the pools are [[like the flowers beside them]], and line 4 repeats those words, but now both will [[soon be gone]]. The repeat turns a comparison into a warning."
+    },
+    {
+     "poem": "sandburg-laughing-corn",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "The same phrases return with the order flipped, and [[Day before yesterday]] becomes [[day after to-morrow]]. The words barely change, and the fooling moves from past to future."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "I stand the first round on the chopping block",
+     "and the maul goes in and sticks.",
+     "Wind on the back of my neck. Crows on the ridge.",
+     "I stand the last round on the chopping block",
+     "and the maul goes clean through to the ground."
+    ],
+    "note": "The same action returns with one change, sticks then clean through, and you feel the morning's work in between."
+   },
+   "steps": [
+    {
+     "head": "Pick a small action",
+     "detail": "Choose something you do with your hands: latching, lifting, setting down. Write it plainly once."
+    },
+    {
+     "head": "Put space between",
+     "detail": "Write a few lines about something else so the reader nearly forgets the first action."
+    },
+    {
+     "head": "Bring it back",
+     "detail": "Repeat most of the same words. Change one thing: the verb, the count, or the result."
+    },
+    {
+     "head": "Read the gap",
+     "detail": "Read both lines together. Ask what happened between them. That is your poem's real story."
+    }
+   ],
+   "exercise": "Write seven lines about the gate to the sheep pen. Use the same sentence in lines one and seven, changing only one word. Fill the middle with the day.",
+   "checklist": [
+    "Do lines one and seven share almost all their words?",
+    "Is exactly one word different?",
+    "Does the change show that time passed?",
+    "Is the middle different enough to make the return feel earned?"
+   ],
+   "keep": "Repeat the frame, change one piece."
+  },
+  {
+   "morning": "2026-10-21",
+   "technique": "Stillness broken by Now",
+   "definition": "The poem holds one moment still for several lines, then a single word starts the action.",
+   "excerpt": [
+    4,
+    11
+   ],
+   "marks": [
+    {
+     "line": 5,
+     "words": "remember weights they carried yesterday",
+     "note": "Reaching back while the body stays still."
+    },
+    {
+     "line": 9,
+     "words": "You are not behind.",
+     "note": "Present tense, but still only thinking."
+    },
+    {
+     "line": 11,
+     "words": "Now the hinge decides.",
+     "note": "One word ends the wait and starts action."
+    }
+   ],
+   "deeper": [
+    "A poem controls time the way a person telling a story does: it can stop the clock, look backward, or jump ahead. When this poem stops on the cold frame [[with its lid propped half-up]], nothing happens for ten lines. You wait with it. The longer the wait, the more weight lands on the word [[Now]]. A reader feels time in a poem as pressure, and stillness is how you build it.",
+    "The common beginner mistake is letting the still part drift into a list of thoughts with no object to hold it. Readers get lost. Keep the stillness tied to one thing that is not moving, like the [[hinge caught thinking]]. Then, when the action comes, make it happen to that same thing: [[Now the hinge decides]]. The reader feels the release because they have been staring at the hinge the whole time.",
+    "This works with Tuesday's lesson, repetition with a difference. The hinge appears in line 3 frozen, then returns in line 11 moving. That return is what makes the shift in time clear. If you want your Now to land, bring back the object from the still part and change it."
+   ],
+   "examples": [
+    {
+     "poem": "williams-blizzard",
+     "lines": [
+      4,
+      9
+     ],
+     "note": "The snow drifts [[deeper and deeper for three days]], and the poem stretches that to [[sixty years]]. Then one word, [[Then]], breaks the stillness and the sun comes out."
+    },
+    {
+     "poem": "pound-the-river-merchants-wife",
+     "lines": [
+      11,
+      17
+     ],
+     "note": "Each stanza starts with an age, [[At fifteen]] and [[At sixteen]], so time moves in steps. Then it stops in the present: [[you have been gone five months]]."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The truck sits in the yard with frost on the glass,",
+     "key in my pocket, coffee on the seat.",
+     "Last night I said I'd haul the hay at dawn.",
+     "The hills are still gray. Nothing in the barn has moved.",
+     "Now I turn the key. The engine catches on the third try."
+    ],
+    "note": "Four lines hold still, one reaches back to last night, then [[Now]] starts the truck."
+   },
+   "steps": [
+    {
+     "head": "Pick a stopped thing",
+     "detail": "Choose one object that is waiting: a lid, a key, a gate. Describe it without any motion."
+    },
+    {
+     "head": "Hold the clock",
+     "detail": "Write three or four lines of stillness. You may look back to yesterday, but nothing moves."
+    },
+    {
+     "head": "Break it with Now",
+     "detail": "Start one line with Now. Make the first action happen to the same stopped object."
+    },
+    {
+     "head": "Check the length",
+     "detail": "Read aloud. If the wait feels short, add a still line. If it drags, cut one."
+    }
+   ],
+   "exercise": "Write eight lines about the chainsaw on the bench before the first cut of the day. Keep everything still for six lines. Begin line seven with Now and pull the cord.",
+   "checklist": [
+    "Does nothing move in the first six lines?",
+    "Is the still part tied to one object?",
+    "Does line seven begin with Now?",
+    "Does the action happen to the same object?"
+   ],
+   "keep": "Make them wait, then say Now."
+  },
+  {
+   "morning": "2026-10-22",
+   "technique": "Starting mid-action",
+   "definition": "The poem opens inside something already happening, with no introduction or scene-setting.",
+   "excerpt": [
+    1,
+    6
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "Woodsmoke first",
+     "note": "A smell handed over before any place."
+    },
+    {
+     "line": 4,
+     "words": "Then the sweeter rot",
+     "note": "The next sense arrives, still unexplained."
+    },
+    {
+     "line": 6,
+     "words": "you took down yesterday",
+     "note": "Work already done. The reader catches up."
+    }
+   ],
+   "deeper": [
+    "Starting in the middle works because a reader's mind hates not knowing where it is. The first words become clues, and the reader leans in to gather them. [[Woodsmoke first]] gives you a smell before a place, and you start guessing: whose fire, what season. By [[a dead tree you took down yesterday]], you have worked out that you are standing in someone's working day, and you feel like you arrived on your own.",
+    "The common beginner mistake is the warm-up: a first line like It was a cold morning and I went outside. That line is you finding your way into the poem. The reader does not need it. Draft it if it helps, then cut it. Look for the first line where something is being smelled, carried, cut or heard, and start there.",
+    "This works with Wednesday's lesson on time. Starting mid-action puts you in the present, already moving. From there you can reach back, as this poem does with [[yesterday]], without stalling. The present gives the reader a place to stand, and the past becomes something they discover, not something you explain before the poem begins."
+   ],
+   "examples": [
+    {
+     "poem": "whitman-cavalry-crossing-a-ford",
+     "lines": [
+      1,
+      3
+     ],
+     "note": "There is no setup at all. The riders are already moving [[betwixt green islands]], and by line 3 the horses [[stop to drink]], so you join them halfway across."
+    },
+    {
+     "poem": "hughes-mother-to-son",
+     "lines": [
+      1,
+      5
+     ],
+     "note": "[[Well, son]] tells you a talk is already under way. The mother skips any scene and goes straight to [[tacks]] and [[splinters]]."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Third post and the bar won't bite,",
+     "so I lean on it till the frost lets go",
+     "and the rock underneath rolls over like a sleeper.",
+     "Two ewes watch from the gap I'm closing."
+    ],
+    "note": "It opens on the third post with no setup, and the reader learns the job from the work itself."
+   },
+   "steps": [
+    {
+     "head": "Draft your warm-up",
+     "detail": "Let yourself write the explaining lines first if you need them. Do not judge them yet."
+    },
+    {
+     "head": "Find the first motion",
+     "detail": "Underline the first line where something is smelled, heard, lifted or cut. That is your start."
+    },
+    {
+     "head": "Cut above it",
+     "detail": "Delete everything before that line. Move a fact lower only if the poem truly needs it."
+    },
+    {
+     "head": "Trust the clues",
+     "detail": "Read it cold. Check that the details let a stranger work out where they are."
+    }
+   ],
+   "exercise": "Write six lines about getting the truck unstuck from the mud on the lower road. Your first word must be a verb or a sound. No line may explain where or when.",
+   "checklist": [
+    "Is my first word something happening, not a setup?",
+    "Did I cut every line that explains where or when?",
+    "Could a stranger tell where this is by line four?",
+    "Is there at least one sound or smell early?"
+   ],
+   "keep": "Start on the third sentence."
+  },
+  {
+   "morning": "2026-10-23",
+   "technique": "One object holding feeling",
+   "definition": "You watch one ordinary thing closely and let it hold the mood, without naming the feeling.",
+   "excerpt": [
+    4,
+    11
+   ],
+   "marks": [
+    {
+     "line": 4,
+     "words": "coffee going lukewarm",
+     "note": "Time passing, shown in a cooling cup."
+    },
+    {
+     "line": 6,
+     "words": "a rafter easing",
+     "note": "The house relaxing stands in for you."
+    },
+    {
+     "line": 11,
+     "words": "holds its edge a while longer",
+     "note": "Lingering frost carries the pause before work."
+    }
+   ],
+   "deeper": [
+    "When you name a feeling, like calm or worry, a reader takes it as information and moves on. When you show one object behaving a certain way, the reader has to watch it, and while watching, they feel the mood themselves. [[The frost on the fence rail holds its edge a while longer]] never says calm or not yet. But a reader knows the day has not started, because the frost has not given up.",
+    "The common beginner mistake is crowding. A beginner lists six objects, each with a quick adjective, and none of them gets enough time to hold anything. The fix is to choose one and look at it three ways: what it looks like, what it is doing, and what is about to happen to it. Coffee that is [[going lukewarm]] is already a small clock.",
+    "This works with Thursday's lesson, starting mid-action. This poem opens on [[A crow somewhere downhill]], a sound already happening, and then slows down onto quiet objects. You can do the same: open in motion, then settle your eye on one plain thing. The change from motion to stillness tells the reader to pay attention to whatever the eye lands on."
+   ],
+   "examples": [
+    {
+     "poem": "thomas-tall-nettles",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Old tools, [[the rusty harrow]] and [[the roller made of stone]], sit under weeds. The poem never says neglect or the past, because the nettles covering the plough say it."
+    },
+    {
+     "poem": "frost-the-need-of-being-versed",
+     "lines": [
+      17,
+      20
+     ],
+     "note": "After a farmhouse burns, Frost watches small leftovers like [[the dry pump]] and [[the fence post carried a strand of wire]]. One wire on one post holds the whole loss."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The splitting maul leans where I left it,",
+     "head down in the chips, the handle still dark",
+     "where my hands sweated through the glove.",
+     "Frost has started on the blade."
+    ],
+    "note": "The maul holds a day of hard work and the cold coming on, and no feeling gets named."
+   },
+   "steps": [
+    {
+     "head": "Choose one thing",
+     "detail": "Pick the plainest object in the scene, something you would walk past. Cross out the rest."
+    },
+    {
+     "head": "Look three ways",
+     "detail": "Write what it looks like, what it is doing now, and what is about to happen to it."
+    },
+    {
+     "head": "Strike feeling words",
+     "detail": "Delete any word that names a mood: lonely, peaceful, tired, glad. Let the object carry it."
+    },
+    {
+     "head": "Give it room",
+     "detail": "Let the object take at least two lines so the reader has time to watch it."
+    }
+   ],
+   "exercise": "Write six lines about the water bucket in the sheep pen at dawn, with a skin of ice on it. Write only about the bucket. Name no feeling.",
+   "checklist": [
+    "Is the whole draft about one object?",
+    "Did I name zero feelings?",
+    "Does the object do something, not just sit?",
+    "Would a reader sense the mood anyway?"
+   ],
+   "keep": "Watch one thing. Name no feeling."
+  },
+  {
+   "morning": "2026-10-24",
+   "technique": "The turn",
+   "definition": "The line where the poem stops showing a scene and says what the scene meant.",
+   "excerpt": [
+    9,
+    14
+   ],
+   "marks": [
+    {
+     "line": 9,
+     "words": "the flat of the blade",
+     "note": "Plain work you can see and feel."
+    },
+    {
+     "line": 10,
+     "words": "a season's worth of small faith",
+     "note": "First hint that the work means something."
+    },
+    {
+     "line": 12,
+     "words": "nothing about it shows yet",
+     "note": "Admits the payoff is still hidden."
+    },
+    {
+     "line": 14,
+     "words": "counting on the light",
+     "note": "The turn: buried bulbs now carry hope."
+    }
+   ],
+   "deeper": [
+    "A turn works because a reader has been holding the pictures without knowing what they add up to. When the meaning arrives, all the earlier lines click into place at once. In this poem you watch the spade, the hard ground, the earth [[packed down with the flat of the blade]]. Only at line 14 do you learn the bulbs are [[counting on the light]]. The digging becomes a promise, and you believe it because you watched the work.",
+    "The common beginner mistake is turning too early or too loud. If the meaning comes in line two, there is nothing left to discover. If the turn line uses big words like hope or faith on their own, it sounds like a sermon. This poem gets close with [[small faith]] in line 10, but saves the real turn for a concrete thing, the bulbs. Fix it by making your turn line still hold an object.",
+    "This works with Friday's lesson, letting one plain object carry the feeling. The spade handle [[gone the color of your palm]] does that job for most of the poem. Then the turn hands the feeling to the bulbs. Build your pictures on one or two plain objects, and let the turn line say what those objects were for."
+   ],
+   "examples": [
+    {
+     "poem": "frost-mowing",
+     "lines": [
+      9,
+      14
+     ],
+     "note": "Lines 10 to 12 stay on the work, [[the swale in rows]] and [[a bright green snake]], then line 13 turns: [[The fact is the sweetest dream that labor knows]]. Line 14 goes right back to the scythe."
+    },
+    {
+     "poem": "frost-the-oven-bird",
+     "lines": [
+      11,
+      14
+     ],
+     "note": "After ten lines of what the bird says about summer ending, the turn comes in the last line: [[what to make of a diminished thing]]. The meaning rests on all that birdsong."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Every split I stack against the north wall",
+     "goes bark side up, the way my neighbor showed me,",
+     "and the wall grows a row a day, no faster.",
+     "This is January I'm building, one stick at a time."
+    ],
+    "note": "Three lines of plain stacking, then line four turns and says what the stack is for."
+   },
+   "steps": [
+    {
+     "head": "Show the work first",
+     "detail": "Write the scene in plain pictures. No line should tell the reader what it means yet."
+    },
+    {
+     "head": "Ask what for",
+     "detail": "Read it and ask yourself what this work was for. Write the honest answer in plain words."
+    },
+    {
+     "head": "Pin it to a thing",
+     "detail": "Rewrite that answer so it still holds an object, like bulbs, a stack, or a wall."
+    },
+    {
+     "head": "Place it late",
+     "detail": "Put the turn near the end. Everything before it should point toward it."
+    }
+   ],
+   "exercise": "Write eight lines about putting hay up in the loft. Seven lines of plain work. Line eight turns and says what it was for, still naming one object.",
+   "checklist": [
+    "Do seven lines show work without explaining it?",
+    "Does the turn come only at the end?",
+    "Does my turn line still name an object?",
+    "Did I avoid big words like hope standing alone?"
+   ],
+   "keep": "Earn the meaning with plain work first."
+  }
+ ],
+ "end": "2026-10-24",
+ "model": "claude-opus-5-5",
+ "built": "2026-10-25T05:48",
+ "usage": {
+  "input_tokens": 25076,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 27738,
+  "output_tokens_details": {
+   "thinking_tokens": 18730
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

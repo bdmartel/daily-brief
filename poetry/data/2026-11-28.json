@@ -1,0 +1,644 @@
+{
+ "intro": "This week's seven lessons add up to one skill: trusting the reader. Withholding and the plain object work as a pair, because the object holds what you refuse to say out loud. Entering mid-action, scale, repetition, the turn, and the exit shape the trip through the poem: where it starts, how wide it looks, what comes back, where it shifts, and where it leaves you.",
+ "week_prompt": "Write eight lines about splitting kindling for someone down the road. Start mid-swing. Never say who they are to you or why they need it. End on one thing your hands do.",
+ "parts": [
+  {
+   "morning": "2026-11-22",
+   "technique": "Withholding",
+   "definition": "Leaving out one fact on purpose so the reader has to supply it.",
+   "excerpt": [
+    13,
+    15
+   ],
+   "marks": [
+    {
+     "line": 13,
+     "words": "think of her",
+     "note": "A person with no name and no relation given."
+    },
+    {
+     "line": 14,
+     "words": "the ache she's carrying",
+     "note": "The trouble is called ache, never explained."
+    },
+    {
+     "line": 15,
+     "words": "Someone",
+     "note": "Even at the end she stays unnamed."
+    },
+    {
+     "line": 15,
+     "words": "a little under the weather",
+     "note": "A shrug of a phrase that hides how bad."
+    }
+   ],
+   "deeper": [
+    "When a poem holds back a fact, the reader's mind keeps working after the line ends. This poem tells you a lot about the bread: the heel end, the black pan, the fat that [[still remembers heat]]. It tells you about the stars over the ridge. Then, at [[think of her]], the detail stops. That contrast is the trick. The poem was generous with bread and stingy with her, so the gap is loud. You feel it, and you lean in to fill it.",
+    "The common beginner mistake is withholding everything, so the reader has nothing to build with. If a poem only says someone is sad somewhere, there is no gap, just fog. The fix is to be exact about everything around the missing fact. Keep the knife, the pan, the hour, the man with somewhere to be [[by four]]. Cut only the one thing, the name or the cause, that you want the reader to reach for.",
+    "Withholding works best with Saturday's tool, letting one plain object carry the feeling. Here the bread does that job. A man who eats [[standing up, no plate]] is in a hurry for a reason, and the reason is her. The object shows the care the poem refuses to state."
+   ],
+   "examples": [
+    {
+     "poem": "frost-mowing",
+     "lines": [
+      3,
+      6
+     ],
+     "note": "The speaker asks what his scythe whispered and admits he does not know. Notice how [[Perhaps]] and [[Something]] offer guesses but never settle, so you keep listening for the answer."
+    },
+    {
+     "poem": "dickinson-a-narrow-fellow",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "The poem never uses the word snake. Notice that [[The grass divides as with a comb]] and [[A spotted shaft is seen]] tell you exactly what it is, and naming it would add nothing."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "I split the kindling small this morning,",
+     "small enough for hands that shake.",
+     "I stacked it by her stove, not mine,",
+     "and left before the kettle boiled.",
+     "Nobody asked me to. Nobody had to."
+    ],
+    "note": "It is exact about the kindling and the stove but never says who she is or why her hands shake."
+   },
+   "steps": [
+    {
+     "head": "Write it all first",
+     "detail": "Draft with every fact in: who the person is, what is wrong, how you feel about it."
+    },
+    {
+     "head": "Find the key fact",
+     "detail": "Pick the one fact the whole poem leans on. Usually it is a name, a cause, or a feeling."
+    },
+    {
+     "head": "Cut that fact",
+     "detail": "Delete it. Read the poem aloud and check that the gap still points toward it."
+    },
+    {
+     "head": "Sharpen the edges",
+     "detail": "Add one exact detail beside the gap, so the reader has something solid to guess from."
+    }
+   ],
+   "exercise": "Write seven lines about carrying a load of split wood to a neighbor's porch. Never say who the neighbor is to you or why they cannot split it themselves.",
+   "checklist": [
+    "Is the person unnamed and unexplained?",
+    "Is every object around the gap exact?",
+    "Can a reader guess something without being told?",
+    "Did you cut every line that explains?"
+   ],
+   "keep": "Say everything except the one thing."
+  },
+  {
+   "morning": "2026-11-23",
+   "technique": "The exit",
+   "definition": "Ending the poem on something seen or done, not on a statement of what it means.",
+   "excerpt": [
+    11,
+    14
+   ],
+   "marks": [
+    {
+     "line": 11,
+     "words": "thumb its rim",
+     "note": "A small hand action, seen up close."
+    },
+    {
+     "line": 12,
+     "words": "not made by what you've stored",
+     "note": "The statement the poem refuses to stop on."
+    },
+    {
+     "line": 14,
+     "words": "pull on your boots",
+     "note": "Last image: feet going into boots."
+    },
+    {
+     "line": 14,
+     "words": "go find it fresh",
+     "note": "Movement out the door instead of a moral."
+    }
+   ],
+   "deeper": [
+    "An ending is the last thing a reader carries out of the poem. If that last thing is an idea, it fades fast, because ideas are easy to agree with and forget. If it is a body doing something, the reader keeps seeing it. This poem has its idea ready at [[a day's not made by what you've stored]], and it is a true idea. But the poem walks past it to [[pull on your boots]]. You end looking at feet and a door, and the idea rides along inside that picture.",
+    "The beginner mistake is the summing-up line: a last line that explains what the poem meant, in case the reader missed it. The fix is simple. Find that line in your draft and cut it. Then look at the line before. Often it is already an image, and the poem was done one line earlier than you thought.",
+    "The exit works hand in hand with Sunday's tool, withholding. Ending on boots means the poem never tells you what the [[something good]] is, or why fresh beats stored. It leaves that unsaid. The image closes the poem while the question stays open, and that is why the end feels like a door and not a wall."
+   ],
+   "examples": [
+    {
+     "poem": "thomas-cock-crow",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "Three lines of grand talk about trumpeters and a coat of arms, then the poem drops to [[The milkers lace their boots up at the farms]]. Notice that the plain last line, hands on bootlaces, is the one you remember."
+    },
+    {
+     "poem": "clare-signs-of-winter",
+     "lines": [
+      12,
+      14
+     ],
+     "note": "The poem ends on maids snatching damp laundry off a hedge and running in. Notice there is no comment on the weather, only people moving, and you feel the rain coming anyway."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "I read the gauge again. Twelve below.",
+     "The truck sat white in the yard all night.",
+     "I ran the cord out to the block heater,",
+     "plugged it in, and stood there, my hand",
+     "flat on the hood, waiting for the warm."
+    ],
+    "note": "It ends on a hand resting on a cold hood, not on what the cold means."
+   },
+   "steps": [
+    {
+     "head": "Find the last statement",
+     "detail": "Read your ending. Mark any line that tells the reader what to think or feel."
+    },
+    {
+     "head": "Look one line up",
+     "detail": "Check the line before it. If it holds an object or an action, try ending there."
+    },
+    {
+     "head": "Or add an action",
+     "detail": "If nothing is there, write one thing a hand or foot does next."
+    },
+    {
+     "head": "Read it cold",
+     "detail": "Come back tomorrow and read only the last two lines. You should see something."
+    }
+   ],
+   "exercise": "Write six lines about walking the fence line before snow. Let one line say what the walk means to you. Then end two lines later on something your hands or feet do.",
+   "checklist": [
+    "Does the last line show something you could see?",
+    "Did you cut any line that explains the poem?",
+    "Is a body moving at the end?"
+   ],
+   "keep": "End on a hand, not a moral."
+  },
+  {
+   "morning": "2026-11-24",
+   "technique": "Shifting scale",
+   "definition": "Moving between small things and large things, and back, within a few lines.",
+   "excerpt": [
+    7,
+    14
+   ],
+   "marks": [
+    {
+     "line": 8,
+     "words": "a skin of ice",
+     "note": "Tiny: a film you could break with a finger."
+    },
+    {
+     "line": 9,
+     "words": "thin as a held breath",
+     "note": "Smaller still: one breath, held."
+    },
+    {
+     "line": 12,
+     "words": "somebody else's sorrow",
+     "note": "Large: grief big enough to fill a house."
+    },
+    {
+     "line": 14,
+     "words": "the kettle on",
+     "note": "Back down to one small chore."
+    }
+   ],
+   "deeper": [
+    "Scale works on your attention the way your eyes work when you look up from a task to the hills and back down. This poem gives you a wind off the northwest that has [[held the ground dry a whole month now]], weather over a whole region. Then it narrows to ice on one low patch of water, [[thin as a held breath]]. Then it swings out to a house full of grief, and back to a kettle. Each jump makes the other size feel truer. The month of dry wind makes the ice feel fragile. The kettle makes the grief feel bearable.",
+    "The beginner mistake is staying at one size. Either every line is huge, sky and years and the meaning of life, or every line is the kitchen table. Both go flat. The fix is to write the size of each line in the margin: small, large, small. If three in a row match, change one.",
+    "Scale also sets up Monday's tool, the exit. After the wide grief of lines 10 to 12, the poem lands on [[the fire fed, the dog let out, the kettle on]], three things you can see and do. Going small near the end gives the reader something to hold on the way out. A poem that stops on the big thing leaves you in the air."
+   ],
+   "examples": [
+    {
+     "poem": "hardy-breaking-of-nations",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "Thin smoke from a pile of burning weeds sits beside [[Dynasties pass]]. Notice how the small farm chore outlasts the huge history, and the size gap is the whole point."
+    },
+    {
+     "poem": "thomas-adlestrop",
+     "lines": [
+      13,
+      16
+     ],
+     "note": "One blackbird sings close by, then the sound widens to [[all the birds]] of two whole counties. Notice the poem starts with one bird and opens outward in four lines."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "One ewe coughs in the dark of the barn.",
+     "Out past the ridge the whole state is snowing.",
+     "I hold the lantern closer to her mouth",
+     "and count her breaths against the cold."
+    ],
+    "note": "It goes from one cough to a whole state of snow and back to counting breaths."
+   },
+   "steps": [
+    {
+     "head": "List your sizes",
+     "detail": "Before drafting, write down one thing you can hold and one thing too big to touch."
+    },
+    {
+     "head": "Start close",
+     "detail": "Open on the small thing, with one exact detail."
+    },
+    {
+     "head": "Pull back once",
+     "detail": "In a line or two, widen to the large thing: weather, years, hills, grief."
+    },
+    {
+     "head": "Come back down",
+     "detail": "Return to a small thing or task, so the reader lands somewhere solid."
+    }
+   ],
+   "exercise": "Write six lines about picking the last kale from the garden beds before a hard freeze. Move between the leaf in your hand and the whole winter coming, at least twice.",
+   "checklist": [
+    "Does at least one line hold something tiny?",
+    "Does at least one line reach something huge?",
+    "Did you switch sizes more than once?",
+    "Does the poem land small?"
+   ],
+   "keep": "Go close, go wide, come home."
+  },
+  {
+   "morning": "2026-11-25",
+   "technique": "Repetition with a difference",
+   "definition": "A word comes back later in the poem with a changed meaning.",
+   "excerpt": [
+    11,
+    14
+   ],
+   "marks": [
+    {
+     "line": 12,
+     "words": "only takes",
+     "note": "First take: a seed rooting in bare ground."
+    },
+    {
+     "line": 13,
+     "words": "will take whatever mark",
+     "note": "Second take: ground accepting anything you do."
+    },
+    {
+     "line": 14,
+     "words": "one that holds",
+     "note": "Echoes [[holding]] in line 5, now about lasting."
+    }
+   ],
+   "deeper": [
+    "Repetition with a difference uses the reader's memory. When [[take]] comes back in line 13, your ear catches it and your mind runs back to line 12 without being told. Now the two uses sit side by side. A seed that [[only takes where the ground's been bared]] and ground that [[will take whatever mark you give it]] are the same verb doing different jobs. The poem never says your action is like planting. The repeated word makes the link, and a link you make yourself feels earned.",
+    "The beginner mistake is repeating a word with the same meaning both times, or repeating it so often it turns into a chant. Then the reader hears an echo but learns nothing. The fix is to put a few lines between the two uses and change what the word is attached to. Same word, new subject.",
+    "This pairs well with Tuesday's tool, scale. The first [[take]] is about [[the fine stuff]], seed you pinch between two fingers. The second is about the ground itself, the whole cleared strip, and then about anything you do in your life. The word stays the same size while the thing it touches grows, and you feel that stretch."
+   ],
+   "examples": [
+    {
+     "poem": "hardy-weathers",
+     "lines": [
+      8,
+      11
+     ],
+     "note": "[[And so do I]] ends both line 9 and line 11. Notice that the first time he agrees with people dreaming of warm places, and the second time with a shepherd shunning rain, so the same words now face the other way."
+    },
+    {
+     "poem": "frost-mending-wall",
+     "lines": [
+      27,
+      30
+     ],
+     "note": "The neighbor's saying comes back in the speaker's mouth as a question. Notice how [[Why do they make good neighbours?]] repeats the words but pokes at them instead of accepting them."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "I set the post where the old one rotted.",
+     "Frost will heave it by March, they say.",
+     "I tamp the gravel hard around its foot,",
+     "the way you set a thing you mean to keep,",
+     "and set my jaw against the whole winter."
+    ],
+    "note": "The verb [[set]] moves from a fence post to a man's jaw, so the post becomes about him."
+   },
+   "steps": [
+    {
+     "head": "Choose a plain verb",
+     "detail": "Pick a common working verb: hold, take, set, turn, break, carry."
+    },
+    {
+     "head": "Use it early",
+     "detail": "Put it in the first third of the poem, attached to a physical object."
+    },
+    {
+     "head": "Let lines pass",
+     "detail": "Write several lines about other things, so the reader half forgets the word."
+    },
+    {
+     "head": "Bring it back changed",
+     "detail": "Use the same word again about a person, a feeling, or a different thing."
+    }
+   ],
+   "exercise": "Write seven lines about stacking the woodpile. Use the verb hold about the wood in the first three lines, then use it again in the last two about something else.",
+   "checklist": [
+    "Does the word appear exactly twice?",
+    "Are several lines between the two uses?",
+    "Does the second use touch a different thing?"
+   ],
+   "keep": "Same word, new job."
+  },
+  {
+   "morning": "2026-11-26",
+   "technique": "The turn",
+   "definition": "The place where a poem changes direction, usually from what it sees to what it learns.",
+   "excerpt": [
+    8,
+    14
+   ],
+   "marks": [
+    {
+     "line": 10,
+     "words": "was told: more.",
+     "note": "The hinge: the field answers back."
+    },
+    {
+     "line": 11,
+     "words": "You learned it late",
+     "note": "The poem turns from looking to learning."
+    },
+    {
+     "line": 13,
+     "words": "Scatter it heavier than feels right",
+     "note": "The lesson becomes an instruction."
+    },
+    {
+     "line": 14,
+     "words": "go be that generous",
+     "note": "A second turn: from seed to the morning."
+    }
+   ],
+   "deeper": [
+    "A turn gives a poem two halves that lean on each other. Lines 1 to 10 of this poem are all looking: a ridge, a dog, oaks that are [[slow to let loose]], a bare strip of ground. Then line 11 says [[You learned it late]], and everything before it changes. The stubborn oaks and the thin scattering were not just scenery. They were the evidence. The reader goes back over the first half and sees it new. That doubling back is what a turn does to you.",
+    "The beginner mistake is turning too early. If line 2 already explains the lesson, the rest is illustration and there is nothing left to discover. The fix is to keep the first half strictly physical. Give the reader things to see, and hold the turn until about two thirds of the way through. A hinge word helps, like but or then or still.",
+    "The turn works with Wednesday's tool, repetition with a difference. Look at [[take]] in line 12, the same verb Wednesday's poem turned on, and [[Scatter]] in line 13 picking up [[scattered]] from line 10. After the turn, the repeated words carry more, because now you know what they stand for."
+   ],
+   "examples": [
+    {
+     "poem": "frost-the-oven-bird",
+     "lines": [
+      11,
+      14
+     ],
+     "note": "Most of the poem reports what the bird says. Then it turns to [[The question that he frames]], and the birdsong becomes a question about loss. Notice the turn waits until the last lines."
+    },
+    {
+     "poem": "frost-nothing-gold-can-stay",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "The first lines are about new leaves. At [[So Eden sank to grief]] the poem turns from one tree to all of history. Notice the hinge word [[So]], used twice."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Three days I split the oak and stacked it,",
+     "counted rows, checked the tarp, checked it twice.",
+     "Then the truck came up the road with my brother in it,",
+     "and I saw the pile the way he saw it:",
+     "more than one man needs. Enough to give."
+    ],
+    "note": "The turn comes at [[Then]], when the woodpile stops being a chore and becomes something to give."
+   },
+   "steps": [
+    {
+     "head": "Draft the looking",
+     "detail": "Write the first half with only things you see, hear, or touch. No meaning yet."
+    },
+    {
+     "head": "Find what changed",
+     "detail": "Ask what you learned or noticed while looking. Write it as one plain sentence."
+    },
+    {
+     "head": "Place the hinge",
+     "detail": "Put that sentence about two thirds through, after the reader has seen enough."
+    },
+    {
+     "head": "Check the first half",
+     "detail": "Reread the opening. Each detail should feel different once you know the turn."
+    }
+   ],
+   "exercise": "Write eight lines about advice from an old farmer that you ignored. Show the field or barn first. Turn, on a line starting with But, to what you now know.",
+   "checklist": [
+    "Is the first half only things you can see?",
+    "Can you point to the exact line where it turns?",
+    "Does the opening read differently after the turn?"
+   ],
+   "keep": "Look first. Turn late."
+  },
+  {
+   "morning": "2026-11-27",
+   "technique": "Entering mid-action",
+   "definition": "Starting the poem already inside a scene or action, with no setup or explanation.",
+   "excerpt": [
+    1,
+    7
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "The one ash",
+     "note": "[[The]] assumes you already know which tree."
+    },
+    {
+     "line": 2,
+     "words": "has dropped its leaves",
+     "note": "The action is finished when we arrive."
+    },
+    {
+     "line": 6,
+     "words": "all week",
+     "note": "A week of backstory squeezed into two words."
+    },
+    {
+     "line": 7,
+     "words": "the tending ran on without you",
+     "note": "Work in motion, never explained."
+    }
+   ],
+   "deeper": [
+    "When a poem starts without setup, the reader has to catch up, and catching up is a kind of attention. Look at the first word, [[The]]. Not an ash, but the ash, as if you had walked this wall a hundred times. The poem treats you as someone who already lives here. That small act of trust pulls you in faster than any opening about the farm, the season, and the speaker's mood could.",
+    "The beginner mistake is the warm-up line. Most first drafts begin with something like this: It was a cold morning in November and I went outside. That line is you getting ready to write. The reader does not need it. The fix is to cross out your first one or two lines and see if the poem starts better lower down. It usually does.",
+    "Entering mid-action leans on Sunday's tool, withholding. The line [[the tending ran on without you]] never says what tending, for whom, or why the speaker was away. The poem drops you into the middle and keeps the backstory back. You get the motion now and the reasons later, or never, and you keep reading to find them."
+   ],
+   "examples": [
+    {
+     "poem": "dickinson-i-heard-a-fly-buzz",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "The first line puts you at a deathbed at the very moment, with no lead-up. Notice there is no who, where, or why, only [[I heard a fly buzz]]."
+    },
+    {
+     "poem": "whitman-cavalry-crossing-a-ford",
+     "lines": [
+      1,
+      3
+     ],
+     "note": "The soldiers are already crossing when the poem begins. Notice there is no word about where they came from or where they are going, only motion: [[They take a serpentine course]]."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "and the ewe's already down by the time I get the gate open,",
+     "straw in her wool, one leg pushing at nothing.",
+     "I kneel. My knee finds the wet.",
+     "Her breath comes short and loud in the cold barn."
+    ],
+    "note": "It starts with [[and]], as if you walked in partway through, and never says how we got here."
+   },
+   "steps": [
+    {
+     "head": "Draft freely",
+     "detail": "Write your opening however it comes, setup and all."
+    },
+    {
+     "head": "Find the first motion",
+     "detail": "Underline the first line where something is happening or being done."
+    },
+    {
+     "head": "Cut above it",
+     "detail": "Delete everything before that line. Start the poem there."
+    },
+    {
+     "head": "Use the",
+     "detail": "Swap a for the where you can, so the reader is treated like someone local."
+    }
+   ],
+   "exercise": "Write six lines about a ewe that got her head stuck in the fence. Start the first line with And, as if you are already halfway through telling it.",
+   "checklist": [
+    "Does the first line hold movement or one specific thing?",
+    "Did you cut every line that sets the scene?",
+    "Is any backstory still explained? Cut it."
+   ],
+   "keep": "Start where the work already is."
+  },
+  {
+   "morning": "2026-11-28",
+   "technique": "One plain object",
+   "definition": "Letting a single real thing hold the feeling, so the poem never has to name it.",
+   "excerpt": [
+    1,
+    5
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "The jar of bitters",
+     "note": "One plain object, named exactly."
+    },
+    {
+     "line": 1,
+     "words": "where you set it",
+     "note": "Waiting since you put it there."
+    },
+    {
+     "line": 3,
+     "words": "gone to work in the dark",
+     "note": "The jar works alone, like the man."
+    },
+    {
+     "line": 5,
+     "words": "when the cold gets honest",
+     "note": "The hard season the jar is there to answer."
+    }
+   ],
+   "deeper": [
+    "An object gives feeling a place to sit. Nobody in this poem says lonely or worn out. Instead you get a jar, [[amber behind glass]], with roots [[gone to work in the dark the way slow things do]]. A reader sees the jar first and trusts it because it is real and exact. Only then does the reader notice it describes the man too: someone working out of sight, slowly, for other people. The feeling arrives a step behind the object, which is why it does not feel forced.",
+    "There are two common beginner mistakes. One is collecting too many objects, a jar and a photo and a coat and a letter, all fighting for weight, so none of them can carry anything. The other is naming the feeling right after the object, which makes the object pointless. The fix: pick one thing, put it in the first line, come back to it once or twice, and cut every word that names an emotion.",
+    "This tool works with Friday's lesson, entering mid-action. The poem opens on [[The jar of bitters stands on the sill where you set it]], with no setup about who bought it or when. The object is the way in. You are dropped in front of it, and from then on the jar is your anchor."
+   ],
+   "examples": [
+    {
+     "poem": "frost-the-need-of-being-versed",
+     "lines": [
+      17,
+      20
+     ],
+     "note": "After a house fire, the poem lists what is left: a lilac, an elm, a pump, a fence post with [[a strand of wire]]. Notice how the [[dry pump flung up an awkward arm]] carries the loss without anyone grieving out loud."
+    },
+    {
+     "poem": "frost-the-wood-pile",
+     "lines": [
+      35,
+      40
+     ],
+     "note": "A cord of wood someone cut and then forgot carries the whole feeling about work and leaving it behind. Notice how [[the slow smokeless burning of decay]] makes the pile itself do the grieving."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The thermos rides the truck seat where I left it,",
+     "coffee gone cold since the five o'clock feed.",
+     "I drove the hills all day and never opened it.",
+     "Now I hold it on my knee in the dark yard,",
+     "heavy, still full."
+    ],
+    "note": "The full thermos carries the whole long day without ever saying tired."
+   },
+   "steps": [
+    {
+     "head": "Choose one thing",
+     "detail": "Pick a single real object from the scene, something you could pick up."
+    },
+    {
+     "head": "Name it exactly",
+     "detail": "Give its material, color, or place. A jar on the sill, not a container."
+    },
+    {
+     "head": "Return to it",
+     "detail": "Bring the object back once or twice, a little changed each time."
+    },
+    {
+     "head": "Cut feeling words",
+     "detail": "Delete words like sad, tired, lonely, glad. Let the object carry them."
+    }
+   ],
+   "exercise": "Write six lines about the egg basket on the porch the morning after a fox got into the coop. Come back to the basket three times. Never name a feeling.",
+   "checklist": [
+    "Is there only one main object?",
+    "Does the object return at least twice?",
+    "Are there zero feeling words?",
+    "Could a reader tell how you feel anyway?"
+   ],
+   "keep": "Let the thing hold the feeling."
+  }
+ ],
+ "end": "2026-11-28",
+ "model": "claude-opus-5-5",
+ "built": "2026-11-29T05:09",
+ "usage": {
+  "input_tokens": 24903,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 25829,
+  "output_tokens_details": {
+   "thinking_tokens": 16865
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}

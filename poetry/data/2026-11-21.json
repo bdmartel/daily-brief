@@ -1,0 +1,627 @@
+{
+ "intro": "This week's seven lessons all answer one question: how do you get a reader into a poem and keep him there? You start mid-action, put him in the scene with you, let one object and strong verbs carry the feeling, shape the pace with sound and line breaks, and save one plain line for the meaning. Each tool works harder when another one is holding it up.",
+ "week_prompt": "Write eight lines about carrying a pail of warm water to the sheep's frozen trough. Start mid-action, with no setup. Say you throughout. Let the pail carry the feeling, and never name it.",
+ "parts": [
+  {
+   "morning": "2026-11-15",
+   "technique": "Entering mid-action",
+   "definition": "The poem starts while something is already happening, with no setup or explanation.",
+   "excerpt": [
+    1,
+    5
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "Cold pine in the shop",
+     "note": "Opens on a smell. No who, no where."
+    },
+    {
+     "line": 4,
+     "words": "the stove hasn't caught yet",
+     "note": "A task in progress tells the hour."
+    },
+    {
+     "line": 4,
+     "words": "You stand there",
+     "note": "A person appears, still unnamed, already there."
+    }
+   ],
+   "deeper": [
+    "Entering mid-action puts your reader in the spot of someone who just walked into the shop. Nobody greets him. He collects the facts himself: the smell, the [[unheated dark]], the stove that [[hasn't caught yet]]. Each fact feels like his own discovery, and people trust what they find more than what they are told. That is why the poem can open on [[Cold pine in the shop]] with no verb at all. A smell is enough to start.",
+    "The common beginner mistake is the warm-up line: It was a cold November morning and I went out to the shop. You needed that line to find your way in. The reader does not. In revision, cross out lines from the top until the first one holds a sense, an object, or an action. The opposite mistake is giving no clues at all. This poem answers where and when inside four lines without explaining: the cold stove tells the hour, and the [[wool of your sleeves]] tells the season.",
+    "Mid-action works hand in hand with Saturday's second person. Line 4 says [[You stand there]]. The poem skipped the setup, then put you in the empty spot. You are not watching a man in a shop. You are the one breathing it."
+   ],
+   "examples": [
+    {
+     "poem": "frost-out-out",
+     "lines": [
+      1,
+      3
+     ],
+     "note": "The poem opens with the saw already running. No farm, no boy, no day is named, and the verbs [[snarled]] and [[rattled]] put you in the yard before you know why you are there."
+    },
+    {
+     "poem": "dickinson-a-bird-came-down",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "The bird is already walking when the poem starts. The second line, [[He did not know I saw]], tells you a watcher was there all along, and you learn it while the action keeps going."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Ice in the trough again, and the bar already in your hand,",
+     "three hard knocks before it gives.",
+     "The ewes crowd in behind you, breath on your coat,",
+     "and the light not up over the ridge yet."
+    ],
+    "note": "It starts on ice and a tool in hand, and lets the reader find the barn and the hour himself."
+   },
+   "steps": [
+    {
+     "head": "Draft the warm-up",
+     "detail": "Write your setup lines freely at first. They help you find the scene, even though they will not stay."
+    },
+    {
+     "head": "Find the live line",
+     "detail": "Look for the first line that holds a smell, an object, or an action already happening."
+    },
+    {
+     "head": "Cut above it",
+     "detail": "Cross out everything before that line. Make it your new first line."
+    },
+    {
+     "head": "Plant quiet clues",
+     "detail": "Within three or four lines, let one detail show the place and one show the time."
+    }
+   ],
+   "exercise": "Write six lines about a cold morning when the truck will not start. Begin with your hand already on the key or a sound already happening. No setup line.",
+   "checklist": [
+    "Does line one hold a sense, an object, or an action?",
+    "Did you cut every line that only explains?",
+    "Can a reader tell where and when by line four?"
+   ],
+   "keep": "Start where the work already is."
+  },
+  {
+   "morning": "2026-11-16",
+   "technique": "One object carries feeling",
+   "definition": "One ordinary thing, described plainly, holds the feeling so the poem never has to name it.",
+   "excerpt": [
+    3,
+    8
+   ],
+   "marks": [
+    {
+     "line": 3,
+     "words": "the stiff boots by the door",
+     "note": "Plain gear. The stiffness hints at an early hour."
+    },
+    {
+     "line": 4,
+     "words": "cold enough to ache the finger",
+     "note": "Effort felt in the body, never named."
+    },
+    {
+     "line": 8,
+     "words": "a bag set on a porch",
+     "note": "One plain object holds the whole kindness."
+    }
+   ],
+   "deeper": [
+    "A feeling word like tired asks the reader to take your word for it. An object lets him get there on his own. When the laces are [[cold enough to ache the finger]], he feels the ache in his own finger, and the tiredness arrives without a label. The bag works even better. The poem never says what is in it, or who [[her]] is. The reader fills the bag with whatever kindness he knows, and that makes it his.",
+    "The usual beginner mistake is naming the feeling right beside the object, as in the lonely boots or the sad empty porch. The feeling word steals the object's job. A second mistake is lining up five objects so that none of them carries any weight. Fix both the same way: pick one thing a hand touches, give its temperature, weight, or wear, and cut the feeling word. Be honest about this poem too. It says [[it steadies you]], which names a feeling, and the bag still does more work than that phrase.",
+    "Notice how this pairs with Sunday's entering mid-action. The poem never explains the errand. It drops you into [[pulling on the stiff boots by the door]], and the boots carry both the hour and the duty while you are still catching up."
+   ],
+   "examples": [
+    {
+     "poem": "frost-after-apple-picking",
+     "lines": [
+      1,
+      6
+     ],
+     "note": "The ladder still pointing up and the barrel [[that I didn't fill]] carry the tiredness. Line 6 names it, but the ladder and the barrel told you first."
+    },
+    {
+     "poem": "thomas-tall-nettles",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "A rusty harrow and a plough [[Long worn out]] hold years of work and years of neglect. The poem never says it misses anything. The nettles growing over the tools say it."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The bucket by the stove still has her initials on it,",
+     "painted the year she kept the hens.",
+     "You fill it anyway and carry it out,",
+     "and the handle bites the same place in your palm."
+    ],
+    "note": "The bucket carries the missing of someone, and the word missing never appears."
+   },
+   "steps": [
+    {
+     "head": "Name it privately",
+     "detail": "Write the feeling in the margin, not in the poem, so you know what you are carrying."
+    },
+    {
+     "head": "Pick one object",
+     "detail": "Choose a thing someone touches that sits close to that feeling. One thing, not five."
+    },
+    {
+     "head": "Describe it plainly",
+     "detail": "Give its weight, temperature, wear, or place. Skip comparisons. Let it be itself."
+    },
+    {
+     "head": "Cut the label",
+     "detail": "Delete the feeling word from the poem, then read it aloud and see if the object still holds."
+    }
+   ],
+   "exercise": "Write six lines about a tool that belonged to someone else and now hangs in your barn. Describe only the tool and your hands on it. Never name a feeling.",
+   "checklist": [
+    "Is there one object the reader could pick up?",
+    "Did you cut every feeling word like sad or proud?",
+    "Does a hand touch the object at least once?"
+   ],
+   "keep": "Let the thing hold the feeling."
+  },
+  {
+   "morning": "2026-11-17",
+   "technique": "The turn",
+   "definition": "The turn is the line where a poem stops describing and says what the thing means.",
+   "excerpt": [
+    8,
+    14
+   ],
+   "marks": [
+    {
+     "line": 9,
+     "words": "a kettle holds its waiting",
+     "note": "Last picture line. Still describing the morning."
+    },
+    {
+     "line": 10,
+     "words": "You've spent a long day",
+     "note": "The turn: from the stove to your life."
+    },
+    {
+     "line": 11,
+     "words": "let this be the hour",
+     "note": "Meaning spoken. The poem now asks something."
+    },
+    {
+     "line": 14,
+     "words": "rise and meet it.",
+     "note": "Plainest instruction, earned by the stove lines."
+    }
+   ],
+   "deeper": [
+    "For nine lines this poem gives you a stove door, ash, kindling, and gray hills. While you read, a question builds without being asked: why am I being shown this? Line 10 answers it by turning to [[You've spent a long day chasing numbers down their holes]]. The picture lines did two jobs. They earned your trust with plain, true details, and they made you want a reason. The turn pays that debt.",
+    "Beginners make two mistakes. One is turning too early, before the reader has anything to carry. The other is a turn that comes from nowhere, a meaning with no tie to the picture. Fix it by letting the turn reach back. Here [[weight you can lift]] reaches back to the latch and the raking, real things a hand lifts. Once you have turned, stop soon. This poem ends four lines later. Notice too that line 6, [[Cold mornings teach a man]], is a small early turn. The poem goes straight back to the hills afterward, so the big turn still has room.",
+    "The turn leans on Monday's plain object. The handle [[worn smooth]] already carries years of mornings, so when the poem finally says what the work means, the feeling is loaded and waiting."
+   ],
+   "examples": [
+    {
+     "poem": "whitman-learnd-astronomer",
+     "lines": [
+      2,
+      8
+     ],
+     "note": "Lines 2 to 4 pile up charts and figures, then line 5 turns: [[How soon, unaccountable, I became tired and sick]]. The turn arrives as a change of place, out into the night air, not as an explanation."
+    },
+    {
+     "poem": "mckay-the-tropics-in-new-york",
+     "lines": [
+      5,
+      12
+     ],
+     "note": "Lines 5 to 8 still describe the fruit in the window and what it brings back. Line 9 turns with [[Mine eyes grew dim]], and the fruit you just saw is what makes the weeping believable."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The splitting maul leans where you left it,",
+     "head rusted to the color of the barn roof,",
+     "handle dark from your grip.",
+     "You have swung at harder things than oak this year.",
+     "Pick it up."
+    ],
+    "note": "Three lines of maul, then line four turns from the tool to your year."
+   },
+   "steps": [
+    {
+     "head": "Describe first",
+     "detail": "Give the object several plain lines with no comment at all."
+    },
+    {
+     "head": "Ask what matters",
+     "detail": "In the margin, write one sentence: why does this thing matter to me right now?"
+    },
+    {
+     "head": "Place one turn",
+     "detail": "Put that sentence late in the poem, in your plain words, and only once."
+    },
+    {
+     "head": "Stop soon after",
+     "detail": "End within two lines of the turn. Do not explain the explanation."
+    }
+   ],
+   "exercise": "Write seven lines about emptying the ash pan from the stove. Describe the chore plainly for five lines. In line six, turn to what this chore means in your life. Stop at seven.",
+   "checklist": [
+    "Do the first lines only describe, with no comment?",
+    "Can you point to the single line where it turns?",
+    "Does the turn reach back to something from the picture?",
+    "Did you stop within two lines after the turn?"
+   ],
+   "keep": "Earn the meaning, then say it once."
+  },
+  {
+   "morning": "2026-11-18",
+   "technique": "Line breaks",
+   "definition": "A line break is where a line ends, making the reader pause before the next word.",
+   "excerpt": [
+    2,
+    8
+   ],
+   "marks": [
+    {
+     "line": 3,
+     "words": "the patient theft of something",
+     "note": "Breaks before the stolen thing is named."
+    },
+    {
+     "line": 4,
+     "words": "you meant to plant.",
+     "note": "The answer lands after the pause."
+    },
+    {
+     "line": 7,
+     "words": "and the barn cat",
+     "note": "Cat named, her action held back a beat."
+    }
+   ],
+   "deeper": [
+    "The end of a line is a small silence. In that silence two things happen. The last word gets extra weight, and the reader leans toward the next line, wanting it. This poem ends line 3 on [[something]], an empty word placed there on purpose. Empty words make you hungry. When [[you meant to plant]] arrives, the theft becomes real: the mouse is eating next year's garden.",
+    "The beginner mistake is breaking lines at random to make prose look like a poem, often ending on dead words such as the, of, or a. The reader feels that the pause holds nothing. Fix it by reading only your line endings aloud, top to bottom. Each one should be a word worth stopping on, or a word that makes the reader need the next line, the way [[and the barn cat]] leaves her action hanging. If a break does neither, move it.",
+    "Line breaks can carry Tuesday's turn. The last two lines break on [[is still]], and you wait a beat. Then [[half-made]] opens the next line and the meaning lands. The pause sets up the turn, so the turn does not have to shout."
+   ],
+   "examples": [
+    {
+     "poem": "williams-red-wheelbarrow",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "Each break splits something you would normally say in one breath: [[wheel]] from [[barrow]], [[rain]] from [[water]]. You slow down and look at each piece on its own."
+    },
+    {
+     "poem": "teasdale-stars",
+     "lines": [
+      17,
+      20
+     ],
+     "note": "The lines get shorter, and the word [[Witness]] gets a line to itself. The breaks on both sides make you stop and weigh that one word."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "You lift the row cover off the last bed",
+     "and under it, green as June,",
+     "the kale",
+     "has held."
+    ],
+    "note": "Each break holds back the news until the last two words."
+   },
+   "steps": [
+    {
+     "head": "Write it straight",
+     "detail": "Draft the moment as plain sentences running across the page, with no breaks yet."
+    },
+    {
+     "head": "Find the key word",
+     "detail": "Underline the word you most want the reader to wait for."
+    },
+    {
+     "head": "Break before it",
+     "detail": "End the line just before that word, so it opens the next line."
+    },
+    {
+     "head": "Read only endings",
+     "detail": "Read the last word of every line aloud. Move any break that lands on a dead word."
+    }
+   ],
+   "exercise": "Write six lines about counting the sheep into the barn at dusk and coming up one short. Break each line just before the word you most want the reader to wait for.",
+   "checklist": [
+    "Does each line end on a word worth a pause?",
+    "Is the most important word held until a new line?",
+    "Read aloud: do the pauses match your breath?"
+   ],
+   "keep": "Break just before the word that matters."
+  },
+  {
+   "morning": "2026-11-19",
+   "technique": "Repeated consonant sounds",
+   "definition": "Repeating a consonant sound in nearby words to make a line feel slow, rough, soft, or quick.",
+   "excerpt": [
+    4,
+    10
+   ],
+   "marks": [
+    {
+     "line": 4,
+     "words": "bare arms working the gray",
+     "note": "The r sound repeats, rough like the branches."
+    },
+    {
+     "line": 8,
+     "words": "The dog wants out.",
+     "note": "Short words, hard stops. A brisk line."
+    },
+    {
+     "line": 9,
+     "words": "the slow heat is building",
+     "note": "Repeated s and l slow the line down."
+    },
+    {
+     "line": 10,
+     "words": "a whole day's worth",
+     "note": "Soft w sounds ease the line along."
+    }
+   ],
+   "deeper": [
+    "Sound works underneath meaning. Your reader's mouth, or the voice in his head, does the work, and the effort changes the pace. Hard consonants like k, t, and d stop the breath. Sounds like l, m, w, and long vowels let it run. Compare two lines in this poem. [[The kettle wants watching. The dog wants out.]] is quick, short words and hard stops, like a man moving around a kitchen. The next line, [[the slow heat is building]], slows you down the way the covered pot does.",
+    "The beginner mistake is overdoing it until the line becomes a tongue twister, every word starting with s. The reader hears the trick and stops hearing the morning. Fix it by keeping the repeats to two or three in a line, inside words you would use anyway. Then read it aloud. If you stumble, cut one. In [[bare arms working the gray]], none of the r words is fancy. The sound is there because the plain words already carry it.",
+    "Sound works with Wednesday's line breaks. The last sound of a line hangs in the pause. Line 1 ends on [[the low ground]], and the long o hangs in the silence like the fog itself."
+   ],
+   "examples": [
+    {
+     "poem": "hopkins-inversnaid",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Say line 2 aloud: in [[rollrock highroad roaring down]] the r and o sounds roll like the water. Line 4 eases into l sounds as the stream [[falls home]] to the lake."
+    },
+    {
+     "poem": "toomer-reapers",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Hear the s sounds in [[sound of steel on stones]] and [[sharpening scythes]]. They make the hiss of the blade on the whetstone without the poem naming it."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Slow light lies along the low field,",
+     "and the frost lets go of the fence wire one link at a time.",
+     "Then the truck. Cold crank, a cough, a catch."
+    ],
+    "note": "Soft l sounds hold the field still, then hard c sounds start the truck."
+   },
+   "steps": [
+    {
+     "head": "Say it aloud",
+     "detail": "Read the line out loud twice before you change anything."
+    },
+    {
+     "head": "Decide the pace",
+     "detail": "Ask whether this moment should feel slow, soft, rough, or quick."
+    },
+    {
+     "head": "Choose one sound",
+     "detail": "Pick a consonant that fits: l, m, and w for slow, k and t for quick."
+    },
+    {
+     "head": "Trim the excess",
+     "detail": "If you trip saying it, cut one repeat. Two or three in a line is plenty."
+    }
+   ],
+   "exercise": "Write six lines about the sheep settling in the barn at night. Use soft l, m, and w sounds for five lines, then one hard line of k and t sounds when something startles them.",
+   "checklist": [
+    "Did you read every line aloud at least twice?",
+    "Does the pace of the sounds match the moment?",
+    "Can you say each line without tripping?"
+   ],
+   "keep": "Say it aloud before you keep it."
+  },
+  {
+   "morning": "2026-11-20",
+   "technique": "Verbs over adjectives",
+   "definition": "Let an action word do the describing, instead of stacking describing words on a noun.",
+   "excerpt": [
+    2,
+    9
+   ],
+   "marks": [
+    {
+     "line": 2,
+     "words": "worn smooth on the one side",
+     "note": "Worn holds years of hands in one word."
+    },
+    {
+     "line": 4,
+     "words": "the frost has stiffened the grass",
+     "note": "The cold acts. The grass takes it."
+    },
+    {
+     "line": 5,
+     "words": "the ground asking",
+     "note": "Dry ground given a want."
+    },
+    {
+     "line": 9,
+     "words": "can warm all the way",
+     "note": "Warm moves, from one house into another."
+    }
+   ],
+   "deeper": [
+    "An adjective reports a result. A verb shows what caused it, and a cause carries time. Stiff grass is just stiff. But [[the frost has stiffened the grass]] gives you a night, a before and an after, and the frost doing the work. The same goes for [[worn smooth]]: the verb holds every morning a hand lifted that latch. Your mind follows actions because actions have a next moment. A describing word asks you to look. A verb asks you to watch.",
+    "The beginner mistake is the weak verb propped up by adjectives: the grass was stiff and white and cold. Is, was, has, and got carry nothing. The fix is to ask what actually happened, then use the plain verb a farmer would use. Avoid the opposite mistake too, showy verbs that strain, like grass that screams. Notice this poem's softest moment, line 6, rests on adjectives, [[careful, unsure]]. It works there because the rain itself is stalled. Save adjectives for things that are not moving.",
+    "Verbs load Monday's plain object. The latch is ordinary. The verb [[worn]] fills it with years, so it can carry the feeling without a word of comment."
+   ],
+   "examples": [
+    {
+     "poem": "dickinson-apparently-with-no-surprise",
+     "lines": [
+      1,
+      6
+     ],
+     "note": "One verb, [[beheads]], does all the violence, and the frost is never called cruel. Then [[passes on]] and [[proceeds]] show how little anything cares."
+    },
+    {
+     "poem": "frost-putting-in-the-seed",
+     "lines": [
+      12,
+      14
+     ],
+     "note": "Read the verbs: [[tarnishes]], [[comes]], [[Shouldering]], [[shedding]]. The seedling gets only two describing words, [[sturdy]] and [[arched]], yet you watch it push up through the soil."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Frost has knitted the garlic bed shut.",
+     "You pry the gate past the drift it shoved there overnight,",
+     "and the hinge complains, and gives.",
+     "Smoke leans out of the chimney toward the hills."
+    ],
+    "note": "Every line rests on a verb, and there is almost no adjective in it."
+   },
+   "steps": [
+    {
+     "head": "Circle the adjectives",
+     "detail": "Mark every describing word in your draft."
+    },
+    {
+     "head": "Ask what caused it",
+     "detail": "For each one, ask what action made the thing that way."
+    },
+    {
+     "head": "Write the action",
+     "detail": "Replace the adjective with that verb, the way stiffened replaces stiff."
+    },
+    {
+     "head": "Hunt weak verbs",
+     "detail": "Find is, was, has, and got. Swap at least one for a verb that works."
+    }
+   ],
+   "exercise": "Write six lines about what last night did to the garden beds, trough, and truck. Make the weather the one acting in every line. Allow yourself two adjectives total.",
+   "checklist": [
+    "Does every line have a verb that shows something happening?",
+    "Did you count your adjectives and keep two or fewer?",
+    "Did you replace at least one is or was?"
+   ],
+   "keep": "Show the doing, not the done."
+  },
+  {
+   "morning": "2026-11-21",
+   "technique": "The second person",
+   "definition": "Saying you and your so the reader stands in the poem and does what it describes.",
+   "excerpt": [
+    9,
+    12
+   ],
+   "marks": [
+    {
+     "line": 9,
+     "words": "You stand there a breath",
+     "note": "The reader is placed at the truck."
+    },
+    {
+     "line": 9,
+     "words": "hand flat to the metal",
+     "note": "No your here. You supply the hand."
+    },
+    {
+     "line": 10,
+     "words": "tell you plainly where you are",
+     "note": "The cold speaks straight to the listener."
+    },
+    {
+     "line": 11,
+     "words": "awake, and wanted",
+     "note": "The poem tells you what you are."
+    }
+   ],
+   "deeper": [
+    "When a poem says you, there is no place for the reader to stand outside it. He hears [[your bare hand]] and supplies his own. You also does several jobs at once: the speaker may be talking to himself, to a friend, or to whoever is listening, and the reader gets to be all three. Look at line 11. [[awake, and wanted]] said about a stranger would be a report. Said to you, it is something handed over.",
+    "The beginner mistake is using you to lecture: you should, you must, you need to. The reader steps back from a sermon. A second mistake is drifting between I, you, and he for the same person, so the reader loses his footing. Fix both by giving you a body and a task, like [[hand flat to the metal]], and keeping you the same person all the way through. This poem saves its one instruction, [[go strike it]], for the very last line, after you have already been standing there a while.",
+    "Second person joins Sunday's entering mid-action in line 1. [[Cold iron of the truck door]] skips all setup, and the next words make it your hand. There is no time to watch. You are already holding on."
+   ],
+   "examples": [
+    {
+     "poem": "hughes-mother-to-son",
+     "lines": [
+      14,
+      17
+     ],
+     "note": "Here you means a son, but when you hear [[Don’t you set down on the steps]], you feel told yourself. The repeated [[Don’t you]] keeps putting you back on the stair."
+    },
+    {
+     "poem": "rossetti-up-hill",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "The traveler asks his questions as I, and the answer comes back as you: [[You cannot miss that inn]]. The switch to you makes the comfort land on the listener, not on a stranger."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "You crack the stove door and the coals look back at you,",
+     "red under the gray, still keeping their end of it.",
+     "You lay two splits crosswise, your knuckles warm for once,",
+     "and wait for the first flame to run along the bark."
+    ],
+    "note": "Every action belongs to the reader's own hands."
+   },
+   "steps": [
+    {
+     "head": "Draft in I",
+     "detail": "Write the moment plainly as I first, if that comes easier."
+    },
+    {
+     "head": "Switch to you",
+     "detail": "Change I to you and my to your all the way through."
+    },
+    {
+     "head": "Give you a body",
+     "detail": "Put the reader's hand, feet, or breath on something cold, heavy, or warm."
+    },
+    {
+     "head": "Keep one person",
+     "detail": "Make sure you always means the same person, and save any instruction for the end."
+    }
+   ],
+   "exercise": "Write seven lines to yourself on your first morning on this farm, scraping frost off the truck windshield. Use you throughout. In the last line, tell that man one thing.",
+   "checklist": [
+    "Does you always mean the same person?",
+    "Does you have a body doing something real?",
+    "Did you avoid preaching with you should or you must?"
+   ],
+   "keep": "Put the reader's own hand on it."
+  }
+ ],
+ "end": "2026-11-21",
+ "model": "claude-opus-5-5",
+ "built": "2026-11-22T05:09",
+ "usage": {
+  "input_tokens": 24922,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 27083,
+  "output_tokens_details": {
+   "thinking_tokens": 18166
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
