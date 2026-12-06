@@ -1,0 +1,647 @@
+{
+ "intro": "This week you learned how a poem moves from what it shows to what it means, and how to make that move land. Strong verbs, sound and the word you build the picture, while withholding and the stanza break make the reader wait. The turn and the exit decide how it ends, and each one works best when the others hold up their part.",
+ "week_prompt": "Write eight lines to yourself, using you, about the stove going out overnight. Let the verbs do the work, and end on one object you can point to, with no comment after it.",
+ "parts": [
+  {
+   "morning": "2026-11-29",
+   "technique": "The turn",
+   "definition": "The turn is the line where a poem stops showing pictures and starts saying what they mean.",
+   "excerpt": [
+    8,
+    15
+   ],
+   "marks": [
+    {
+     "line": 8,
+     "words": "The chickadees are still here",
+     "note": "Plain picture: small birds, nothing explained yet."
+    },
+    {
+     "line": 10,
+     "words": "clustered close in the dark",
+     "note": "More picture: living things holding on together."
+    },
+    {
+     "line": 13,
+     "words": "Steam off the kettle.",
+     "note": "Last picture, close at hand, before the turn."
+    },
+    {
+     "line": 15,
+     "words": "Get in on it.",
+     "note": "The turn lands: an instruction aimed at you."
+    }
+   ],
+   "deeper": [
+    "The turn works because a reader trusts what he can see before he trusts what he is told. For most of its length the poem hands you birds and bees, [[hardy stub-tails]] and a hive [[shivering warmth]], and you start to feel the point on your own: living things hold on through the cold. When the last line says [[Get in on it]], the statement is not new to you. It names something you were already half thinking. That is what earning a turn means.",
+    "The most common beginner mistake is turning too early. You write one picture, then three lines of meaning, and the reader has nothing to stand on. Another version is a turn that comes from nowhere, a line about grief after six lines about a tractor. Fix both the same way. Cover your last line and read the rest. If the pictures do not already lean toward that last line, add pictures or change the statement until they do.",
+    "The turn pairs closely with the exit, which you will work on Saturday. This poem turns into a command and stops there. A poem can also turn and then step back out into one last object, so the meaning and the picture end side by side. Keep both choices in mind as you draft."
+   ],
+   "examples": [
+    {
+     "poem": "mckay-the-tropics-in-new-york",
+     "lines": [
+      5,
+      12
+     ],
+     "note": "Lines 5 to 8 stay with the fruit in the window and the hills it calls up. At [[Mine eyes grew dim]] the poem turns to the speaker, and the weeping is earned by all that fruit."
+    },
+    {
+     "poem": "whitman-learnd-astronomer",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "Five lines pile up charts and figures. The turn is the word [[Till]] in line 6, where the speaker walks out, and the poem ends looking at [[the stars]]."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Ice skins the trough again this morning.",
+     "The ewes stand in their own breath, waiting.",
+     "I break it with the heel of the axe",
+     "and they drink before I've stepped back.",
+     "Whatever else today asks, start here."
+    ],
+    "note": "Four lines of picture come first, then one plain line says what they meant."
+   },
+   "steps": [
+    {
+     "head": "Picture first",
+     "detail": "Draft the things you saw and did before you decide what they mean. Keep each line concrete."
+    },
+    {
+     "head": "Find the turn",
+     "detail": "Read the draft and ask what it is pointing at. Write that as one short, plain sentence."
+    },
+    {
+     "head": "Place it late",
+     "detail": "Put the statement at or near the end, after enough picture that the reader feels it coming."
+    },
+    {
+     "head": "Test the earning",
+     "detail": "Cover the last line. If the pictures alone do not lean toward it, add or swap pictures."
+    }
+   ],
+   "exercise": "Write eight lines about feeding the sheep before first light. Make seven lines pure picture. In line eight, tell yourself one plain thing those pictures taught you.",
+   "checklist": [
+    "Seven lines show things, and none of them explain.",
+    "The last line says something the pictures did not say.",
+    "With the last line covered, the pictures still lean toward it.",
+    "The turn is one plain sentence, not a speech."
+   ],
+   "keep": "Show long, then say it once."
+  },
+  {
+   "morning": "2026-11-30",
+   "technique": "The stanza break",
+   "definition": "A stanza break is a blank line that makes the reader pause before what comes next.",
+   "excerpt": [
+    1,
+    4
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "like a held breath",
+     "note": "Names the pause the blank line will make."
+    },
+    {
+     "line": 2,
+     "words": "decides it's worth it.",
+     "note": "Line ends with the sentence, so breath falls."
+    },
+    {
+     "line": 3,
+     "words": "You don't have to be ready.",
+     "note": "After the gap, the poem speaks straight to you."
+    },
+    {
+     "line": 4,
+     "words": "still becoming",
+     "note": "Ends open, on a word still in motion."
+    }
+   ],
+   "deeper": [
+    "This morning you were only asked to listen for where the poem turns. In this poem the turn sits in the blank line after line 2. The first two lines are picture: fog on the hills, one bird. The second two lines speak to you. The blank line is a breath of silence between them, and the reader feels that silence. The poem even names it in line 1: [[like a held breath]].",
+    "Notice also that every line here is end-stopped, which means the line ends where the sentence ends. That makes each line one full breath. The blank line then becomes a longer breath, a beat where the picture settles before the poem tells you [[You only have to be here.]] The common beginner mistake is breaking lines and stanzas at random, wherever the page looks full. Then the pauses mean nothing. Fix it by reading aloud and putting a break only where you want the reader to wait.",
+    "The stanza break is the natural home of the turn you worked on Sunday. Put your pictures above the blank line and your plain statement below it, and the white space does part of the earning for you."
+   ],
+   "examples": [
+    {
+     "poem": "frost-dust-of-snow",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "The first stanza is one long subject: the crow, the snow, the hemlock. The verb [[Has given]] waits on the other side of the blank line, so the break holds the sentence open and the meaning arrives after the pause."
+    },
+    {
+     "poem": "williams-red-wheelbarrow",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "Each pair of lines is set off by a blank line, and even [[wheel]] and [[barrow]] are split apart. Read it slowly and notice how each break makes you wait for the next plain thing."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Snow on the woodpile, snow on the truck hood,",
+     "the hills gone soft and quiet as a barn at noon.",
+     "",
+     "Nothing out there needs you yet.",
+     "Pour the coffee. Sit a minute."
+    ],
+    "note": "Two lines of picture, a blank line for breath, then two lines that speak to you."
+   },
+   "steps": [
+    {
+     "head": "Draft without breaks",
+     "detail": "Write the whole thing in plain sentences first, so you know what you want to say before you shape it."
+    },
+    {
+     "head": "Read it aloud",
+     "detail": "Mark every spot where your voice naturally stops, or where you want the listener to wait a beat."
+    },
+    {
+     "head": "Break at the shift",
+     "detail": "Put the blank line where the poem changes, from picture to statement or from outside to inside."
+    },
+    {
+     "head": "Cut random breaks",
+     "detail": "Remove any break that does not mark a real pause. Every break should cost the reader a breath."
+    }
+   ],
+   "exercise": "Write four lines about the first snow on the garden beds. Two lines of what you see. A blank line. Then two lines saying what the snow lets you stop doing.",
+   "checklist": [
+    "Each line ends where a sentence or a breath ends.",
+    "The blank line sits exactly where picture turns to statement.",
+    "Read aloud, the blank line feels like a real pause.",
+    "No break is there only for looks."
+   ],
+   "keep": "Break where you want them to wait."
+  },
+  {
+   "morning": "2026-12-01",
+   "technique": "Fast and slow sounds",
+   "definition": "Hard consonants and short vowels speed a line up. Long vowels and soft sounds slow it down.",
+   "excerpt": [
+    5,
+    9
+   ],
+   "marks": [
+    {
+     "line": 5,
+     "words": "works the trunk headfirst",
+     "note": "Hard k and t sounds: quick, busy work."
+    },
+    {
+     "line": 6,
+     "words": "that small nasal yank it makes",
+     "note": "Clipped sounds copy the quick jerk of the bird."
+    },
+    {
+     "line": 8,
+     "words": "apples gone soft-sweet",
+     "note": "Soft s sounds and open vowels ease you down."
+    },
+    {
+     "line": 9,
+     "words": "take the heat slow",
+     "note": "Long a, long e, long o: you linger."
+    }
+   ],
+   "deeper": [
+    "Sound works below thinking. Your mouth has to do the work of a line before your mind finishes reading it, so the line can set your pace without you noticing. In [[works the trunk headfirst]] your tongue keeps stopping on k and t, the way the nuthatch keeps stopping on the bark. In [[take the heat slow]] each vowel can be stretched, and you end up saying the line the way the squash cooks.",
+    "The common beginner mistake is piling sound on sound until the line turns into a tongue twister. Then the reader hears the trick and loses the thing. This poem never does that. It has one quick line, one slow line, and plain lines around them. Fix your own draft by saying it aloud and keeping the strong sound only where the subject moves fast or rests. Everywhere else, let ordinary words carry it.",
+    "Sound also helps you choose where to break a line, which you worked on Monday. A line that ends on a long vowel, like [[slow]], lets the breath fall gently. A line that ends on a hard consonant stops short. Choose your last word for how you want the pause to feel."
+   ],
+   "examples": [
+    {
+     "poem": "hopkins-inversnaid",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Line 2, [[rollrock highroad roaring down]], is all hard r and k sounds, and it rushes. Line 4, [[low to the lake falls home]], runs on long o and soft l, and it settles like water reaching still ground."
+    },
+    {
+     "poem": "crapsey-november-night",
+     "lines": [
+      1,
+      5
+     ],
+     "note": "The hard sounds in [[frost-crisp'd, break]] crack like the dry leaves themselves. Then the poem ends on [[And fall.]], two soft words that let you drop with the leaf."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Chop, kick the split halves clear, chop again,",
+     "the axe biting quick in the cold oak.",
+     "Then the stove door, the slow low roar,",
+     "and all of evening opening its hands."
+    ],
+    "note": "The first two lines clip along on k, t and p, and the last two slow down on long o sounds."
+   },
+   "steps": [
+    {
+     "head": "Say it aloud",
+     "detail": "Read every line out loud, under your breath if you have to. Your mouth catches what your eyes miss."
+    },
+    {
+     "head": "Mark fast and slow",
+     "detail": "Mark the lines where the subject moves quickly and the lines where it rests or waits."
+    },
+    {
+     "head": "Match the sounds",
+     "detail": "Give fast lines short words and k, t, p sounds. Give slow lines long vowels and soft l, m, s."
+    },
+    {
+     "head": "Pull back excess",
+     "detail": "If a line sounds like a tongue twister, swap a word or two back to plain speech."
+    }
+   ],
+   "exercise": "Write six lines about splitting kindling and then sitting by the stove. Fill the first three with short words and hard k, t, p sounds. Fill the last three with long vowels.",
+   "checklist": [
+    "Read aloud, the splitting lines go faster than the stove lines.",
+    "At least one line ends on a long, open vowel.",
+    "No line sounds like a tongue twister.",
+    "The words still make plain sense without the sound."
+   ],
+   "keep": "Say every line out loud."
+  },
+  {
+   "morning": "2026-12-02",
+   "technique": "Verbs over adjectives",
+   "definition": "Let the action words carry the line, instead of stacking up describing words.",
+   "excerpt": [
+    4,
+    9
+   ],
+   "marks": [
+    {
+     "line": 4,
+     "words": "hung low, going nowhere, holding",
+     "note": "Three actions instead of a label for stillness."
+    },
+    {
+     "line": 7,
+     "words": "gone soft, then stiff, then soft",
+     "note": "Even the describing words move, because of [[gone]]."
+    },
+    {
+     "line": 9,
+     "words": "quits its leaning",
+     "note": "The sun acts like a worker stopping a job."
+    },
+    {
+     "line": 9,
+     "words": "starts the long walk back",
+     "note": "A second action: the year turns toward light."
+    }
+   ],
+   "deeper": [
+    "A verb makes a thing do something, and a reader follows doing more closely than being. An adjective hands you a finished label. A verb hands you a change over time, so your mind runs it like a short scene. In line 9 the sun does not simply return. It [[quits its leaning]] and [[starts the long walk back]], and you feel the solstice as a job someone sets down and a road someone takes up.",
+    "The common beginner mistake is stacking adjectives: the cold, gray, quiet morning. Each word is true, and none of them moves. The other mistake is weak verbs like is, was, seemed and got, which are labels in disguise. Fix it by circling every adjective and every is or was. For each one, ask what the thing is doing that shows it. A gray sky could press down on the ridge. A quiet barn could hold its breath.",
+    "Verbs also feed the sound work from Tuesday. Short verbs like [[quits]] and [[starts]] land hard and quick. Notice too how [[hung low, going nowhere, holding]] slows down as the actions get quieter, so the verbs and the sounds agree."
+   ],
+   "examples": [
+    {
+     "poem": "sandburg-fog",
+     "lines": [
+      1,
+      6
+     ],
+     "note": "The fog is never called thick or gray. It [[comes]], [[sits]], and [[moves on]], and those three verbs make it an animal you can watch."
+    },
+    {
+     "poem": "dickinson-a-bird-came-down",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "Count the verbs: [[came]], [[bit]], [[ate]], [[drank]], [[hopped]]. There are almost no adjectives, yet you know exactly what kind of bird this is by what it does."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Frost grips the hay bales overnight,",
+     "lets go by nine, and the barn roof sweats.",
+     "The ewes shoulder in at the feeder,",
+     "shove, settle, chew the morning down."
+    ],
+    "note": "Every line runs on verbs, with barely one describing word in the whole thing."
+   },
+   "steps": [
+    {
+     "head": "Draft freely",
+     "detail": "Write the lines however they come, adjectives and all. Do not fix anything while you draft."
+    },
+    {
+     "head": "Circle the labels",
+     "detail": "Circle every adjective and every is, was, seemed or got."
+    },
+    {
+     "head": "Ask what it does",
+     "detail": "For each circled word, ask what the thing is doing that shows it, and write that verb."
+    },
+    {
+     "head": "Keep the best",
+     "detail": "Keep an adjective only if no verb can do its job, like a color you truly need."
+    }
+   ],
+   "exercise": "Write six lines about the sun coming up over the frozen hayfield. Use no describing words except colors. Give every line at least one strong verb doing the work.",
+   "checklist": [
+    "Every line has a verb that shows motion or effort.",
+    "No is, was or seemed where an action could stand.",
+    "No line stacks two adjectives before one noun.",
+    "Read aloud, you can picture each thing moving."
+   ],
+   "keep": "Show what it does, not what it is."
+  },
+  {
+   "morning": "2026-12-03",
+   "technique": "The second person",
+   "definition": "The poem says you, so the reader steps into the poem and does the action.",
+   "excerpt": [
+    5,
+    12
+   ],
+   "marks": [
+    {
+     "line": 6,
+     "words": "and you feed it",
+     "note": "You are the one tending the fire."
+    },
+    {
+     "line": 6,
+     "words": "the way a man feeds anything",
+     "note": "Widens [[you]] into any man who tends things."
+    },
+    {
+     "line": 7,
+     "words": "hands near",
+     "note": "Whose hands? Yours, because of the [[you]]."
+    },
+    {
+     "line": 12,
+     "words": "the day you'll build asks",
+     "note": "You now own the whole day ahead."
+    }
+   ],
+   "deeper": [
+    "When a poem says I, you watch someone else. When it says you, your body takes the part. In line 6 you are the one bent at the stove door, and by line 7, [[hands near]] needs no owner because the hands are already yours. Then the poem moves from [[you]] to [[a man]]. For a second you are yourself and every man who ever fed a fire, and the small act grows larger without any speech about it.",
+    "The common beginner mistake is using you to boss the reader around or to hide behind. Ten lines of you should and you must sound like a lecture. And sometimes you is really I, said by someone afraid to stand in the poem. Fix it by giving you plain physical things to do: split, feed, watch, carry. A reader will step in to do an action. He resists being told how to feel.",
+    "The second person also gives the turn from Sunday a voice to land in. Because the reader has been [[you]] all along, a last line like [[Rise and go see.]] does not sound like a stranger giving orders. It sounds like the next thing you were about to do anyway."
+   ],
+   "examples": [
+    {
+     "poem": "frost-the-pasture",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Three lines of I doing plain chores, then the last line turns to the reader: [[You come too.]] The invitation works because the chores are so ordinary you can picture yourself along."
+    },
+    {
+     "poem": "hughes-mother-to-son",
+     "lines": [
+      14,
+      20
+     ],
+     "note": "Here you is one person, a son, and the poem talks straight to him: [[don't you turn back]]. Notice that the orders come only after the mother has shown her own hard climb."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "You crack the barn door and the cold goes in ahead of you.",
+     "You count the ewes by their breath before you count their faces.",
+     "Eleven. Twelve. You lean on the gate a minute",
+     "because nobody is asking you not to."
+    ],
+    "note": "Every action belongs to the reader, so the reader is the one doing the counting."
+   },
+   "steps": [
+    {
+     "head": "Draft in I",
+     "detail": "If it is easier, write the first draft in I, about something you actually did with your hands."
+    },
+    {
+     "head": "Switch to you",
+     "detail": "Change each I to you. Read it aloud and listen for which lines now pull the listener in."
+    },
+    {
+     "head": "Give you work",
+     "detail": "Make sure you is doing physical things, not just feeling or being told what to feel."
+    },
+    {
+     "head": "Cut the lecture",
+     "detail": "Remove every should or must. Replace it with an action the reader can do inside the poem."
+    }
+   ],
+   "exercise": "Write six lines about checking the sheep at night with a flashlight. Write it all in you. Give you one plain action in every line.",
+   "checklist": [
+    "Every line has you doing something with hands, feet or eyes.",
+    "No line tells the reader how to feel.",
+    "The word should appears nowhere.",
+    "Read aloud, you could be anyone standing in that barn."
+   ],
+   "keep": "Give you something to do."
+  },
+  {
+   "morning": "2026-12-04",
+   "technique": "Withholding the name",
+   "definition": "Withholding means leaving out the main thing on purpose, so the reader waits and leans in.",
+   "excerpt": [
+    7,
+    14
+   ],
+   "marks": [
+    {
+     "line": 7,
+     "words": "their own plain work",
+     "note": "What work? The poem will not say yet."
+    },
+    {
+     "line": 12,
+     "words": "a thing you built to last",
+     "note": "A thing, not its name: the question sharpens."
+    },
+    {
+     "line": 13,
+     "words": "There's a bench out there now",
+     "note": "The name finally arrives and pays off the wait."
+    }
+   ],
+   "deeper": [
+    "A gap makes a question, and a question pulls a reader forward. For twelve lines this poem talks about green: the paint chip, the moss, the spruce. Then line 12 says [[a thing you built]], and you want to know what thing. When [[bench]] arrives in line 13, every green before it falls into place. You did not just learn a fact. You found the answer yourself, a beat before the poem gave it to you.",
+    "The common beginner mistake is withholding so much that the reader feels lost instead of curious. A riddle with no answer feels like a trick. The other mistake is the opposite: naming the bench in the title, so there is nothing left to wait for. Fix it by giving clues the reader can hold, like colors, tools, hands and weather, and making sure the thing you hide is the thing every line points at.",
+    "Withholding is the second person from Thursday working another way. The poem never tells you who [[you]] are or what your job is. It only says [[You've spent the week matching such things to walls]]. Because you fill in that gap yourself, the life in the poem starts to feel like yours."
+   ],
+   "examples": [
+    {
+     "poem": "rossetti-up-hill",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "The poem never says what the [[resting-place]] really is. The calm answer [[You cannot miss that inn]] lets you work out slowly that the road is a life and the inn is its end."
+    },
+    {
+     "poem": "wordsworth-the-solitary-reaper",
+     "lines": [
+      17,
+      24
+     ],
+     "note": "The speaker never learns the words of her song, and neither do you. He guesses [[old, unhappy, far-off things]] or [[Familiar matter of today]], and the not knowing is what keeps the song in his head."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "All fall it ate my evenings:",
+     "the drawknife, cedar curls in my cuffs,",
+     "hinges I ground down twice to sit flush.",
+     "Tonight the wind tries every board of it",
+     "and the hens sleep warm in the new coop."
+    ],
+    "note": "Four lines of work and wind come first, and the coop is named only in the last line."
+   },
+   "steps": [
+    {
+     "head": "Choose the thing",
+     "detail": "Decide what the poem is really about: one object or person you could name in a single word."
+    },
+    {
+     "head": "Hide the name",
+     "detail": "Draft the poem without that word. Use the work, tools, weather and hands around it."
+    },
+    {
+     "head": "Leave real clues",
+     "detail": "Check that each line points toward the hidden thing, so a careful reader could almost guess it."
+    },
+    {
+     "head": "Name it late",
+     "detail": "Put the name in the last line, or leave it out only if the clues are strong enough."
+    }
+   ],
+   "exercise": "Write seven lines about a gate, shelf, or tool you mended this fall. Show the work, the tools, and your hands. Name the mended thing only in the last line.",
+   "checklist": [
+    "The mended thing is not named until the last line.",
+    "Every line before it gives a clue a reader can hold.",
+    "A stranger reading it would feel curious, not lost.",
+    "The title does not give the answer away."
+   ],
+   "keep": "Make them wait, but leave a trail."
+  },
+  {
+   "morning": "2026-12-05",
+   "technique": "Ending on an image",
+   "definition": "The exit ends the poem on something a reader can see, not a sentence that explains it.",
+   "excerpt": [
+    6,
+    13
+   ],
+   "marks": [
+    {
+     "line": 7,
+     "words": "beads, then runnels, then clear",
+     "note": "Ice melting step by step: picture, not comment."
+    },
+    {
+     "line": 12,
+     "words": "in front of you plain:",
+     "note": "The colon opens a door to objects."
+    },
+    {
+     "line": 13,
+     "words": "A warm pan, a sharp knife",
+     "note": "Objects you could point to: the real exit."
+    },
+    {
+     "line": 13,
+     "words": "that's reason enough.",
+     "note": "A small statement tacked on after the image."
+    }
+   ],
+   "deeper": [
+    "An image at the end gives the reader something to hold after the words stop. A statement closes the case. An object stays open, and the mind keeps turning it over. The colon at the end of line 12 promises you the day itself, and line 13 delivers it as things: [[A warm pan, a sharp knife]], your [[own two hands]]. You do not need to be told the morning is good. You can see the knife.",
+    "Now look closely at the very end. After the objects, the poem adds [[that's reason enough.]] That is the most common beginner mistake with the exit: you get the image right, then you do not trust it, and you explain it one more time. Try reading line 13 and stopping at [[hands]]. Most readers find the line stronger. Fix your own drafts the same way: find your last image and cut whatever comes after it.",
+    "The exit and withholding from Friday work as a pair. Withholding makes the reader wait for the thing. The exit hands them the thing and then goes quiet, so the meaning is left for the reader to say."
+   ],
+   "examples": [
+    {
+     "poem": "williams-blizzard",
+     "lines": [
+      10,
+      15
+     ],
+     "note": "After all the snow and anger, the poem ends on a plain thing you can see: [[his solitary track stretched out]] across the white. No line tells you what the track means."
+    },
+    {
+     "poem": "toomer-reapers",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "The poem ends on the blade: [[Blood-stained, continue cutting weeds and shade.]] It never says the work is cruel or blind. The blade going on says it for you."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "Rain on the barn roof since noon,",
+     "the creek up over the low fence wire.",
+     "I came in soaked to the knees.",
+     "On the stove, the kettle. By the door, my boots,",
+     "steaming."
+    ],
+    "note": "The poem stops on the steaming boots, with no line after them to explain anything."
+   },
+   "steps": [
+    {
+     "head": "Find the last image",
+     "detail": "Read your draft and underline the last thing in it that a person could point to."
+    },
+    {
+     "head": "Cut what follows",
+     "detail": "Cover everything after that image. Read the poem aloud ending there and see if it holds."
+    },
+    {
+     "head": "Sharpen the object",
+     "detail": "Make the final object specific: not tools, but a splitting maul with a cracked handle."
+    },
+    {
+     "head": "Trust the silence",
+     "detail": "Do not add a summing-up line. If the image is right, the reader will finish the thought."
+    }
+   ],
+   "exercise": "Write six lines about driving the truck to the feed store on a frosty morning. End on two or three objects in the cab. Add nothing after them.",
+   "checklist": [
+    "The last line names something a person could point to.",
+    "No word after the final image explains it.",
+    "The final object is specific, not general.",
+    "Read aloud, the poem feels finished without a moral."
+   ],
+   "keep": "End on a thing, then stop."
+  }
+ ],
+ "end": "2026-12-05",
+ "model": "claude-opus-5-5",
+ "built": "2026-12-06T05:08",
+ "usage": {
+  "input_tokens": 24779,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 0,
+  "cache_creation": {
+   "ephemeral_5m_input_tokens": 0,
+   "ephemeral_1h_input_tokens": 0
+  },
+  "output_tokens": 27129,
+  "output_tokens_details": {
+   "thinking_tokens": 17931
+  },
+  "service_tier": "standard",
+  "inference_geo": "global",
+  "speed": "standard"
+ }
+}
