@@ -1,11 +1,13 @@
 # Session State
-**Updated:** 2026-12-06 22:45
+**Updated:** 2026-12-06 23:59
 **Chat:** daily-brief-alexa-morning-fix
 
 ## Currently Working On
 Nothing in progress. The bedroom Echo's 6:06 AM routine was rebuilt tonight; the first real run is Monday Dec 7, 6:06 AM.
 
 ## Done This Session
+- Bedtime prompt: whatever Ben types in the Sleep Log app at night (or in the console whisper box) now shapes the next morning poem, lesson and brief page. The endpoint is live with its own token; the app side was handed to the sleep-app session.
+- Ben is moving the wake-up to the phone. Sleep Log plays brief-sounds.bdmartel.workers.dev/latest/wakeup-echo.mp3.
 - Dec 6: rebuilt the Alexa routine "Morning Bluetooth Connect" (bedroom Echo, 6:06 AM daily): Antenna and Reciever plugs on, connect to B06 Pro, wait 10 seconds, then play the Flash Briefing (Ben's Daily Brief is its only source). The old "open sunrise verse" step was removed; it never reached the skill under Alexa+.
 - Nov 20 to 23: poem doors and currents, "how this poem was made" note, header names the morning, one-off poem page.
 
@@ -19,7 +21,6 @@ Nothing in progress. The bedroom Echo's 6:06 AM routine was rebuilt tonight; the
 
 ## Key Decisions / Context
 - Flash Briefing instead of the zero-speech Daily Garden skill: routines can't launch a private dev skill (not in the Skills picker, and the custom "open sunrise verse" action silently fails under Alexa+). Cost: Alexa speaks a brief intro.
-- Ben has a separate 6:00 routine "Daily Recording Playback" on the Bathroom Echo ("play my recording from YouTube"); left as is.
 - Poem doors and currents: see CLAUDE.md. One-off poetry pages live under poetry/one-off/<date>/.
 - Ben, Nov 15, 2026: keep all audio. Never purge or delete recordings.
 
