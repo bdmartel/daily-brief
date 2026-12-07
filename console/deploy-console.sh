@@ -22,6 +22,7 @@ CFG=$(mktemp)
 cat > "$CFG" << EOF
 <?php
 define('MORNING_TOKEN', '$BRIEF_CONSOLE_TOKEN');
+define('MORNING_APP_TOKEN', '${BRIEF_APP_TOKEN:-}');
 define('MORNING_ANTHROPIC_KEY', '${ANTHROPIC_API_KEY:-}');
 define('MORNING_OPENAI_KEY', '${OPENAI_API_KEY:-}');
 EOF

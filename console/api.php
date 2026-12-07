@@ -14,12 +14,13 @@ $PRIV = '/var/www/tasks-private';
 $STATE_FILE = $PRIV . '/morning-state.json';
 $VERSIONS_FILE = $PRIV . '/morning-versions.json';
 $CONFIG = $PRIV . '/morning-config.php';
-$TOKEN = ''; $ANTHROPIC = ''; $OPENAI = '';
+$TOKEN = ''; $APP_TOKEN = ''; $ANTHROPIC = ''; $OPENAI = '';
 if (is_file($CONFIG)) {
   require $CONFIG;
   $TOKEN = defined('MORNING_TOKEN') ? MORNING_TOKEN : '';
   $ANTHROPIC = defined('MORNING_ANTHROPIC_KEY') ? MORNING_ANTHROPIC_KEY : '';
   $OPENAI = defined('MORNING_OPENAI_KEY') ? MORNING_OPENAI_KEY : '';
+  $APP_TOKEN = defined('MORNING_APP_TOKEN') ? MORNING_APP_TOKEN : '';
 }
 
 header('Content-Type: application/json');
@@ -85,6 +86,38 @@ $body = json_decode((string)file_get_contents('php://input'), true) ?: [];
 if ($fn === 'login') {
   if (($body['pw'] ?? '') === 'm') { $_SESSION['morning_auth'] = true; echo json_encode(['ok' => true]); }
   else fail('wrong word', 403);
+  exit;
+}
+
+
+// ---------- Tonight's prompt (Sleep Log app, Dec 6 2026) ----------
+// Ben types a line in his sleep app at bedtime; it shapes the next morning's poem,
+// lesson and brief (stored as the console's whisper, so the console shows it too).
+// Own token (MORNING_APP_TOKEN, BRIEF_APP_TOKEN in ~/.claude/.env) that can only do this.
+// GET  ?fn=prompt            -> {prompt, morning, ready}
+// POST ?fn=prompt {text:""}  -> same; empty text clears it.
+if ($fn === 'prompt') {
+  $ok = ($APP_TOKEN !== '' && hash_equals($APP_TOKEN, bearer())) || $is_token || $is_session;
+  if (!$ok) fail('unauthorized', 401);
+  // Which morning a prompt lands on: the next one whose brief hasn't been built yet.
+  // Before 6 AM that's today, unless the Mac already built it (mac_last_run today).
+  $s = load_state($STATE_FILE);
+  $target = next_morning();
+  if ($target === date('Y-m-d') && substr((string)$s['mac_last_run'], 0, 10) === date('Y-m-d'))
+    $target = date('Y-m-d', strtotime('+1 day'));
+  if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if (!empty($s['hold'])) fail('held', 423);
+    $t = trim((string)($body['text'] ?? ''));
+    if (mb_strlen($t) > 1000) $t = mb_substr($t, 0, 1000);
+    $s['whisper'] = $t;
+    $s['whisper_date'] = $t !== '' ? $target : '';
+    $s['whisper_source'] = 'sleep-app';
+    $s['updated_at'] = date('c');
+    save_json($STATE_FILE, $s);
+  }
+  $live = $s['whisper'] !== '' && $s['whisper_date'] >= date('Y-m-d');
+  echo json_encode(['prompt' => $live ? $s['whisper'] : '', 'morning' => $live ? $s['whisper_date'] : $target,
+                    'ready' => true], JSON_UNESCAPED_SLASHES);
   exit;
 }
 
