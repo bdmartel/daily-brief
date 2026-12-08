@@ -112,6 +112,9 @@ Ben: "after listening for months I recognize them all and feel like I'm in Groun
 - **How this poem was made (Nov 21 to 27 only):** a note under the poem names the door, the two currents with their real facts, whether the notes counted, the 20-poem memory and the lesson (`poem_currents.py made`, date-gated in daily-dashboard.sh, so it stops by itself after Nov 27).
 - Add or change a door or current: edit the lists in `poem_currents.py`, then `python3 tools/poem_currents.py page --out ~/projects/lists/private/poem.html` and `~/projects/lists/deploy.sh`.
 
+## Strength Shown, Not Named (2026-12-08)
+Ben: "I want it to feel manly without saying man every poem. Every now and then maybe add it. But it feels almost insecure. Think more how Hemingway says it." 18 of 38 poems (Nov 1 to Dec 8) said "a man" or "men". `tools/plain_strength.py` now feeds the verse prompt a Hemingway clause (plain nouns and verbs, the feeling left under the surface, no "a man" standing in for him) and allows the word in at most one poem in any ten mornings. After the verse and the motivator are written, `check` catches a slip and only those lines are revised. Dec 8's poem was rewritten by hand and re-recorded (lines 4 to 6).
+
 ## Manual Run
 ```bash
 ~/.claude/scripts/daily-dashboard.sh          # full run, opens browser
