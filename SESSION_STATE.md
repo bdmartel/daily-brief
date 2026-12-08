@@ -1,11 +1,12 @@
 # Session State
-**Updated:** 2026-12-06 23:59
-**Chat:** daily-brief-alexa-morning-fix
+**Updated:** 2026-12-08 12:49
+**Chat:** brief-player-fix
 
 ## Currently Working On
 Nothing in progress. The bedroom Echo's 6:06 AM routine was rebuilt tonight; the first real run is Monday Dec 7, 6:06 AM.
 
 ## Done This Session
+- Dec 8: nothing played on the brief page. The recap reply hit its length limit mid-sentence and the cut-off text broke the page's players. The page is repaired and pushed. The morning script now drops any unfinished entry and has twice the room (8192 to 16000 tokens).
 - Bedtime prompt: whatever Ben types in the Sleep Log app at night (or in the console whisper box) now shapes the next morning poem, lesson and brief page. The endpoint is live with its own token; the app side was handed to the sleep-app session.
 - Ben is moving the wake-up to the phone. Sleep Log plays brief-sounds.bdmartel.workers.dev/latest/wakeup-echo.mp3.
 - Dec 6: rebuilt the Alexa routine "Morning Bluetooth Connect" (bedroom Echo, 6:06 AM daily): Antenna and Reciever plugs on, connect to B06 Pro, wait 10 seconds, then play the Flash Briefing (Ben's Daily Brief is its only source). The old "open sunrise verse" step was removed; it never reached the skill under Alexa+.
