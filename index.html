@@ -264,6 +264,12 @@
     .session { border-radius: 10px; padding: 1rem; }
   }
 </style>
+<script>
+// One sound at a time (Ben, 2026-12-08): starting any player pauses whatever else is playing.
+// The paused one gets a 'bumped' event so its button goes back to play.
+(function(){var cur=null,P=HTMLMediaElement.prototype,orig=P.play;
+P.play=function(){if(cur&&cur!==this&&!cur.paused){var o=cur;o.pause();try{o.dispatchEvent(new Event('bumped'));}catch(e){}}cur=this;return orig.apply(this,arguments);};})();
+</script>
 </head>
 <body>
 <div class="page-wrapper">
@@ -6268,6 +6274,7 @@ Here is the poem.</div>
   var pageNarration = false;
   if (!pageNarration) { var _lb = document.getElementById("listenBar"); if (_lb) _lb.style.display = "none"; document.querySelectorAll(".session-play").forEach(function(b) { b.style.display = "none"; }); }
   var audio = new Audio();
+  audio.addEventListener('bumped', function() { if (state === 'playing') { state = 'paused'; showPlay(); } });
   var state = 'idle';
   var currentSection = -1;
   var speeds = [1, 1.25, 1.5, 0.85];
@@ -6703,6 +6710,7 @@ Here is the poem.</div>
       memoAudio.playbackRate = speeds[speedIdx];
       memoAudio.play();
       memoGenBtn.innerHTML = pauseSvg + ' Stop';
+      memoAudio.addEventListener('bumped', function() { memoGenBtn.innerHTML = micSvg + ' Create Voice Memo'; memoAudio = null; });
       memoAudio.onended = function() {
         memoGenBtn.innerHTML = micSvg + ' Create Voice Memo';
         memoAudio = null;
@@ -6774,6 +6782,7 @@ Here is the poem.</div>
         .map(function(l) { return '<p>' + l + '</p>'; }).join('');
       askResponseBody.innerHTML = html;
       askAudio = new Audio('data:audio/mp3;base64,' + data.audio);
+      askAudio.addEventListener('bumped', function() { askPlayBtn.innerHTML = playSvg; askPlayBtn.classList.remove('playing'); });
       askAudio.playbackRate = speeds[speedIdx];
       askResponse.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     })
@@ -6824,6 +6833,7 @@ Here is the poem.</div>
       poemAudio = new Audio('https://brief-sounds.bdmartel.workers.dev/m/2026-12-08/poem.mp3');
       poemBtn.innerHTML = '&#10073;&#10073; stop';
       poemAudio.onended = function(){ poemBtn.innerHTML = '&#9654; hear it'; };
+      poemAudio.addEventListener('bumped', function(){ poemBtn.innerHTML = '&#9654; hear it'; });
       poemAudio.play().catch(function(){ poemBtn.innerHTML = '&#9654; hear it'; });
     });
   }
