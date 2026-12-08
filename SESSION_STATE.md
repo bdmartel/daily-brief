@@ -6,6 +6,7 @@
 Nothing in progress. The bedroom Echo's 6:06 AM routine was rebuilt tonight; the first real run is Monday Dec 7, 6:06 AM.
 
 ## Done This Session
+- Dec 8: the brief page plays one sound at a time. Starting any player (poem button, wake-up player, All the poems, ask or memo) pauses whatever else is playing and resets its button. This is in the morning script too, so every new page has it.
 - Dec 8: nothing played on the brief page. The recap reply hit its length limit mid-sentence and the cut-off text broke the page's players. The page is repaired and pushed. The morning script now drops any unfinished entry and has twice the room (8192 to 16000 tokens).
 - Bedtime prompt: whatever Ben types in the Sleep Log app at night (or in the console whisper box) now shapes the next morning poem, lesson and brief page. The endpoint is live with its own token; the app side was handed to the sleep-app session.
 - Ben is moving the wake-up to the phone. Sleep Log plays brief-sounds.bdmartel.workers.dev/latest/wakeup-echo.mp3.
