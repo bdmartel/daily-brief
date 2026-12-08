@@ -1,10 +1,9 @@
 # Session State
-**Updated:** 2026-12-08 12:49
+**Updated:** 2026-12-08 13:15
 **Chat:** brief-player-fix
 
 ## Currently Working On
 Nothing in progress. Watch tomorrow's (Dec 9) poem for any "a man" slip.
-<!-- prev: -->Nothing in progress. The bedroom Echo's 6:06 AM routine was rebuilt tonight; the first real run is Monday Dec 7, 6:06 AM.
 
 ## Done This Session
 - Dec 8: the poems stop saying "a man". Ben wants them to feel strong the Hemingway way, without naming it; the word is allowed in at most one poem in ten mornings. Today's poem was rewritten (lines 4 to 6) and re-recorded on the page and the Echo file.
