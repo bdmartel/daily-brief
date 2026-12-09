@@ -41,7 +41,7 @@ def morning_of(repo, name):
     """The morning an archive folder's audio played: its page title's date + 1 day."""
     try:
         with open(os.path.join(repo, 'archive', name + '.html'), encoding='utf-8') as f:
-            m = re.search(r'<title>Daily Brief - ([A-Za-z]+ \d{1,2}, \d{4})</title>', f.read(4096))
+            m = re.search(r'<title>(?:Daily Brief|Morning Poem) - ([A-Za-z]+ \d{1,2}, \d{4})</title>', f.read(4096))
         if m:
             return datetime.datetime.strptime(m.group(1), '%B %d, %Y').date() + datetime.timedelta(days=1)
     except (OSError, ValueError):

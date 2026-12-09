@@ -30,7 +30,7 @@ import argparse, datetime, glob, html, json, os, re
 BEGIN, END = '<!--all-poems-->', '<!--/all-poems-->'
 ANCHOR = '<!--/last-five-mornings-->'
 POEM = re.compile(r'<div style="font-family:Georgia[^"]*white-space:pre-line;">(.*?)</div>', re.S)
-TITLE = re.compile(r'<title>Daily Brief - ([A-Za-z]+ \d{1,2}, \d{4})</title>')
+TITLE = re.compile(r'<title>(?:Daily Brief|Morning Poem) - ([A-Za-z]+ \d{1,2}, \d{4})</title>')
 
 
 def read_poem(path):

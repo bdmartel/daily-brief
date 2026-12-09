@@ -70,7 +70,7 @@ def page_morning(page):
     """The morning a brief page played: its title's date + 1 day (the title names the day summarized)."""
     try:
         with open(page, encoding='utf-8') as f:
-            m = re.search(r'<title>Daily Brief - ([A-Za-z]+ \d{1,2}, \d{4})</title>', f.read(4096))
+            m = re.search(r'<title>(?:Daily Brief|Morning Poem) - ([A-Za-z]+ \d{1,2}, \d{4})</title>', f.read(4096))
         if m:
             return datetime.datetime.strptime(m.group(1), '%B %d, %Y').date() + datetime.timedelta(days=1)
     except (OSError, ValueError):
