@@ -1,5 +1,7 @@
 # Daily Brief
 
+**The page is titled "Morning Poem" since Dec 9, 2026** (Ben: "more aptly named based on current use"). `<title>` is `Morning Poem - <source date>`; the archive tools (`all_poems.py`, `recent_mornings.py`, `poem_roundup.py`, the archive step) accept both the old "Daily Brief - " and the new title. Home screen icon: `apple-touch-icon.png` and `icon-512.png` at the repo root (from ops `make_icons.py`, key `morningpoem`).
+
 Auto-generated daily audio briefing. Runs at 6 AM via macOS launchd. Deploys to GitHub Pages, opens in browser, plays intro audio.
 
 ## How It Works

@@ -1,11 +1,12 @@
 # Session State
-**Updated:** 2026-12-08 13:15
+**Updated:** 2026-12-09 10:52
 **Chat:** brief-player-fix
 
 ## Currently Working On
-Nothing in progress. Watch tomorrow's (Dec 9) poem for any "a man" slip.
+Nothing in progress. The page was renamed Morning Poem on Dec 9; ops was told so it can retake the deck screenshot.
 
 ## Done This Session
+- Dec 9: the page is now called Morning Poem (tab, heading, home screen icon), live and in the morning script. Dec 9's poem came out with no "a man".
 - Dec 8: the poems stop saying "a man". Ben wants them to feel strong the Hemingway way, without naming it; the word is allowed in at most one poem in ten mornings. Today's poem was rewritten (lines 4 to 6) and re-recorded on the page and the Echo file.
 - Dec 8: the brief page plays one sound at a time. Starting any player (poem button, wake-up player, All the poems, ask or memo) pauses whatever else is playing and resets its button. This is in the morning script too, so every new page has it.
 - Dec 8: nothing played on the brief page. The recap reply hit its length limit mid-sentence and the cut-off text broke the page's players. The page is repaired and pushed. The morning script now drops any unfinished entry and has twice the room (8192 to 16000 tokens).
@@ -16,11 +17,11 @@ Nothing in progress. Watch tomorrow's (Dec 9) poem for any "a man" slip.
 
 ## Next Steps
 ### For Ben
-- **Check that Monday's 6:06 wake-up played.** Tomorrow (Mon Dec 7) at 6:06 the bedroom Echo should turn on the receiver and antenna, connect to the B06 Pro and play the poem and lesson through the stereo, with a short Alexa intro first (a flash briefing always says one). To test before then, open the Alexa app, Routines, and press play on Morning Bluetooth Connect.
+- Nothing.
 ### Waiting on someone else
 - Nothing.
 ### For Claude
-- **Confirm the Dec 7 morning.** After 6:10 am Dec 7, check that the brief built (the run log) and ask Ben if it played; if it did not, look at the Alexa app's Routines › Activity tab through iPhone Mirroring.
+- Nothing.
 
 ## Key Decisions / Context
 - Flash Briefing instead of the zero-speech Daily Garden skill: routines can't launch a private dev skill (not in the Skills picker, and the custom "open sunrise verse" action silently fails under Alexa+). Cost: Alexa speaks a brief intro.
