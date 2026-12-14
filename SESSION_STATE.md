@@ -1,9 +1,9 @@
 # Session State
-**Updated:** 2026-12-13 23:10
+**Updated:** 2026-12-14 00:57
 **Chat:** poem-comments
 
 ## Currently Working On
-Nothing in progress. Comments on the poems were built, put live and tested on Dec 13; the first real comments will come from Ben.
+Nothing in progress; session closed by Ben on Dec 14. Comments on the poems were built, put live and tested on Dec 13; the first real comments will come from Ben. To resume: read what he has marked and check a morning's run log shows his reactions reached the poem prompt.
 
 ## Done This Session
 - Dec 13: Ben can comment on the poems on the Morning Poem page. Under this morning's poem and under every poem in All the poems: I like this one, Not this one, a comment box, and a tap on any line marks it good (once), not working (twice) or clears it (third). Saved on the server, so it shows on every device after one sign-in per device.
