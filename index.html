@@ -6851,5 +6851,191 @@ Here is the poem.</div>
   }
 })();
 </script>
+<!--poem-notes-->
+<style>.pn-box{margin:14px 0 4px;padding-top:12px;border-top:1px solid rgba(216,178,90,0.15);font-family:inherit;}.all-poems-card .pn-box{margin:0 0 12px 24px;}.pn-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;}button.pn-b{background:none;border:1px solid #d8b25a;color:#d8b25a;border-radius:14px;padding:5px 13px;font-size:12px;cursor:pointer;letter-spacing:0.04em;font-family:inherit;}button.pn-b.on{background:#d8b25a;color:#1a1814;}button.pn-b.no.on{background:#c97a6a;border-color:#c97a6a;color:#1a1814;}.pn-hint{flex:1 1 100%;font-size:11px;line-height:1.5;color:var(--text-muted,#9a948a);}.pn-write{display:flex;gap:8px;align-items:flex-end;margin-top:10px;}.pn-ta{flex:1 1 auto;min-width:0;box-sizing:border-box;background:rgba(255,255,255,0.04);border:1px solid rgba(216,178,90,0.35);border-radius:8px;color:var(--text,#e8e6e1);font-size:16px;line-height:1.45;font-family:inherit;padding:8px 10px;resize:vertical;}.pn-ta:focus{outline:none;border-color:#d8b25a;}.pn-list{margin-top:8px;}.pn-c{display:flex;gap:8px;align-items:baseline;padding:6px 0;font-size:14px;line-height:1.5;color:var(--text,#e8e6e1);border-top:1px solid rgba(216,178,90,0.1);}.pn-c .pn-ct{flex:0 0 auto;font-size:11px;color:var(--text-muted,#9a948a);min-width:44px;}.pn-c .pn-cx{flex:1 1 auto;white-space:pre-wrap;overflow-wrap:anywhere;}button.pn-x{flex:0 0 auto;background:none;border:none;color:var(--text-muted,#9a948a);font-size:11px;text-decoration:underline;cursor:pointer;padding:2px 0;font-family:inherit;}.pn-status{min-height:16px;margin-top:6px;font-size:12px;color:var(--text-muted,#9a948a);}.pn-status.bad{color:#e0907f;}.pn-status button.pn-b{margin-left:8px;}.pn-l{cursor:pointer;border-radius:3px;-webkit-tap-highlight-color:rgba(216,178,90,0.2);}.pn-l.like{background:rgba(216,178,90,0.22);box-shadow:0 0 0 3px rgba(216,178,90,0.22);color:#f0d595;}.pn-l.dislike{text-decoration:line-through;text-decoration-color:#c97a6a;color:var(--text-muted,#9a948a);}.pn-flag{font-size:11px;letter-spacing:0.04em;color:#d8b25a;white-space:nowrap;}.pn-flag.no{color:#c97a6a;}</style>
+<script>
+(function(){
+  var CFG = {"api": "https://tasks.benmartel.com/morning/poem-notes.php", "today": "2026-12-13"};
+  var LS = null; try { LS = window.localStorage; LS.getItem('pn_key'); } catch (e) { LS = null; }
+  function get(k){ try { return LS ? LS.getItem(k) : null; } catch (e) { return null; } }
+  function put(k, v){ try { if (!LS) return; if (v === null) LS.removeItem(k); else LS.setItem(k, v); } catch (e) {} }
+
+  // Back from the one-time sign-in: the device key rides in the #fragment. Keep it, clean the address.
+  var back = /[#&]pn=([A-Za-z0-9]{16,128})/.exec(location.hash || '');
+  if (back) { put('pn_key', back[1]); try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+
+  var key = get('pn_key'), notes = {}, boxes = {};
+  if (key) { try { notes = JSON.parse(get('pn_cache') || '{}') || {}; } catch (e) { notes = {}; } }
+
+  function rec(day){ var r = notes[day] || {}; return {first: r.first || '', verdict: r.verdict || '', lines: r.lines || {}, comments: r.comments || []}; }
+  function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function when(t){ try { return new Date(t * 1000).toLocaleDateString('en-US', {month:'short', day:'numeric'}); } catch (e) { return ''; } }
+  function say(b, msg, bad, signin){
+    b.status.textContent = msg || ''; b.status.classList.toggle('bad', !!bad);
+    if (signin) {
+      var s = el('button', 'pn-b', 'sign in'); s.type = 'button';
+      s.addEventListener('click', function(){ location.href = CFG.api + '?link=1'; });
+      b.status.appendChild(s);
+    }
+    if (msg && !bad && !signin) setTimeout(function(){ if (b.status.textContent === msg) b.status.textContent = ''; }, 2500);
+  }
+
+  function paintBox(b){
+    var r = rec(b.day);
+    b.like.classList.toggle('on', r.verdict === 'like');
+    b.no.classList.toggle('on', r.verdict === 'dislike');
+    b.spans.forEach(function(s){
+      var m = (r.lines[s.dataset.i] || {}).m || '';
+      s.classList.toggle('like', m === 'like'); s.classList.toggle('dislike', m === 'dislike');
+    });
+    b.list.textContent = '';
+    r.comments.forEach(function(c){
+      var row = el('div', 'pn-c'); row.appendChild(el('span', 'pn-ct', when(c.t))); row.appendChild(el('span', 'pn-cx', c.text));
+      var x = el('button', 'pn-x', 'remove'); x.type = 'button';
+      x.addEventListener('click', function(){ send(b, {del: c.id}, function(n){ n.comments = n.comments.filter(function(k){ return k.id !== c.id; }); }); });
+      row.appendChild(x); b.list.appendChild(row);
+    });
+  }
+  function paintFlags(){
+    document.querySelectorAll('details.poem-fold[data-day]').forEach(function(d){
+      var r = notes[d.dataset.day], sum = d.querySelector('summary'), f = sum && sum.querySelector('.pn-flag');
+      var n = r ? (r.comments || []).length + Object.keys(r.lines || {}).length : 0;
+      var words = r ? [r.verdict === 'like' ? 'liked' : r.verdict === 'dislike' ? 'not this one' : '', n ? n + (n === 1 ? ' note' : ' notes') : ''].filter(Boolean).join(' · ') : '';
+      if (!words) { if (f) f.remove(); return; }
+      if (!f && sum) { f = el('span', 'pn-flag'); var first = sum.querySelector('.pf-first'); if (first) first.insertAdjacentElement('afterend', f); else sum.appendChild(f); }
+      if (f) { f.textContent = words; f.classList.toggle('no', r.verdict === 'dislike'); }
+    });
+  }
+  function paint(day){ (boxes[day] || []).forEach(paintBox); paintFlags(); }
+  function keep(){ put('pn_cache', JSON.stringify(notes)); }
+
+  // Change one morning's notes: show it at once, save it on the server, put it back if the save fails.
+  function send(b, body, apply){
+    var day = b.day;
+    body.day = day; body.first = b.first;
+    if (!key) {
+      put('pn_pending', JSON.stringify(body));
+      say(b, 'Sign in once on this device and it will be saved.', false, true);
+      return;
+    }
+    var before = JSON.stringify(notes[day] || null), n = rec(day);
+    n.lines = JSON.parse(JSON.stringify(n.lines)); n.comments = n.comments.slice();
+    if (apply) apply(n);
+    notes[day] = n; paint(day);
+    say(b, 'Saving…');
+    fetch(CFG.api, {method: 'POST', headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().then(function(j){ return {s: r.status, j: j}; }); })
+      .then(function(x){
+        if (x.s === 401) {
+          key = null; put('pn_key', null); put('pn_cache', null); put('pn_pending', JSON.stringify(body));
+          notes[day] = JSON.parse(before); if (!notes[day]) delete notes[day]; paint(day);
+          say(b, 'This device needs to sign in again to save.', true, true); return;
+        }
+        if (!x.j || !x.j.ok) throw new Error((x.j && x.j.error) || 'not saved');
+        if (x.j.rec) notes[day] = x.j.rec; else delete notes[day];
+        keep(); paint(day); say(b, 'Saved.');
+        if (body.add) { b.ta.value = ''; put('pn_draft_' + day, null); }
+      })
+      .catch(function(){
+        notes[day] = JSON.parse(before); if (!notes[day]) delete notes[day]; paint(day);
+        say(b, 'Not saved. Check the connection and try again.', true);
+      });
+  }
+
+  function build(textEl, day){
+    if (!textEl || textEl.dataset.pn) return null;
+    textEl.dataset.pn = '1';
+    var raw = textEl.textContent.replace(/\r/g, '').split('\n'), spans = [], first = '';
+    textEl.textContent = '';
+    raw.forEach(function(line, i){
+      if (line.trim()) {
+        var s = el('span', 'pn-l', line); s.dataset.i = i; spans.push(s); textEl.appendChild(s);
+        if (!first) first = line.trim();
+      }
+      if (i < raw.length - 1) textEl.appendChild(document.createTextNode('\n'));
+    });
+    var b = {day: day, first: first, spans: spans};
+    var box = el('div', 'pn-box'), row = el('div', 'pn-row');
+    b.like = el('button', 'pn-b', 'I like this one'); b.like.type = 'button';
+    b.no = el('button', 'pn-b no', 'Not this one'); b.no.type = 'button';
+    row.appendChild(b.like); row.appendChild(b.no);
+    row.appendChild(el('span', 'pn-hint', 'Tap a line to mark it: once for good, twice for not working, a third time to clear.'));
+    b.list = el('div', 'pn-list');
+    var write = el('div', 'pn-write');
+    b.ta = el('textarea', 'pn-ta'); b.ta.rows = 2; b.ta.placeholder = 'What worked, what didn’t?';
+    b.ta.value = get('pn_draft_' + day) || '';
+    b.ta.addEventListener('input', function(){ put('pn_draft_' + day, b.ta.value || null); });
+    var save = el('button', 'pn-b', 'save'); save.type = 'button';
+    write.appendChild(b.ta); write.appendChild(save);
+    b.status = el('div', 'pn-status');
+    box.appendChild(row); box.appendChild(b.list); box.appendChild(write); box.appendChild(b.status);
+    textEl.insertAdjacentElement('afterend', box);
+
+    function verdict(v){
+      var next = rec(day).verdict === v ? '' : v;
+      send(b, {verdict: next}, function(n){ n.verdict = next; });
+    }
+    b.like.addEventListener('click', function(){ verdict('like'); });
+    b.no.addEventListener('click', function(){ verdict('dislike'); });
+    save.addEventListener('click', function(){
+      var text = b.ta.value.trim();
+      if (!text) { b.ta.focus(); return; }
+      send(b, {add: {text: text}}, function(n){ n.comments.push({id: 'new', t: Math.floor(Date.now() / 1000), text: text}); });
+    });
+    spans.forEach(function(s){
+      s.addEventListener('click', function(){
+        if (String(window.getSelection && window.getSelection()) !== '') return;   // selecting text is not a mark
+        var cur = (rec(day).lines[s.dataset.i] || {}).m || '', next = cur === '' ? 'like' : cur === 'like' ? 'dislike' : '';
+        var text = s.textContent.trim(), i = +s.dataset.i;
+        send(b, {line: {i: i, text: text, m: next}}, function(n){ if (next) n.lines[i] = {m: next, text: text}; else delete n.lines[i]; });
+      });
+    });
+    (boxes[day] = boxes[day] || []).push(b);
+    paintBox(b);
+    return b;
+  }
+
+  function buildRow(d){ return build(d.querySelector('.pf-text'), d.dataset.day); }
+  function start(){
+    var card = document.querySelector('.poem-card');
+    var today = card ? build(card.querySelector('div[style*="pre-line"]'), CFG.today) : null;
+    document.addEventListener('toggle', function(e){
+      var d = e.target;
+      if (d && d.classList && d.classList.contains('poem-fold') && d.open) buildRow(d);
+    }, true);
+    paintFlags();
+
+    // Something typed or tapped before signing in: save it now that the device has its key.
+    function replay(){
+      var p = null; try { p = JSON.parse(get('pn_pending') || 'null'); } catch (e) {}
+      if (!p || !key || !back) return;
+      put('pn_pending', null);
+      var b = (p.day === CFG.today && today) || null;
+      if (!b) {
+        var d = document.querySelector('details.poem-fold[data-day="' + p.day + '"]');
+        if (d) { d.open = true; b = buildRow(d) || (boxes[p.day] || [])[0]; }
+      }
+      if (!b) return;
+      var day = p.day; delete p.day; delete p.first;
+      send(b, p, function(n){
+        if ('verdict' in p) n.verdict = p.verdict;
+        if (p.line) { if (p.line.m) n.lines[p.line.i] = {m: p.line.m, text: p.line.text}; else delete n.lines[p.line.i]; }
+        if (p.add) n.comments.push({id: 'new', t: Math.floor(Date.now() / 1000), text: p.add.text});
+      });
+      try { b.status.scrollIntoView({block: 'center'}); } catch (e) {}
+    }
+    if (!key) return;
+    fetch(CFG.api, {headers: {'Authorization': 'Bearer ' + key}})
+      .then(function(r){ if (r.status === 401) { key = null; put('pn_key', null); put('pn_cache', null); notes = {}; } return r.json(); })
+      .then(function(j){
+        if (j && j.ok && j.notes) { notes = j.notes; keep(); }
+        Object.keys(boxes).forEach(paint); paintFlags(); replay();
+      })
+      .catch(function(){ replay(); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--/poem-notes-->
 </body>
 </html>
