@@ -84,7 +84,7 @@ $fn = $_GET['fn'] ?? '';
 $body = json_decode((string)file_get_contents('php://input'), true) ?: [];
 
 if ($fn === 'login') {
-  if (($body['pw'] ?? '') === 'm') { $_SESSION['morning_auth'] = true; echo json_encode(['ok' => true]); }
+  if (strtolower(trim((string)($body['pw'] ?? ''))) === 'm') { $_SESSION['morning_auth'] = true; echo json_encode(['ok' => true]); }
   else fail('wrong word', 403);
   exit;
 }
