@@ -32,7 +32,8 @@ function bearer(): string {
   return preg_match('/^Bearer\s+(\S+)$/i', $h, $m) ? $m[1] : '';
 }
 $is_token = $TOKEN !== '' && hash_equals($TOKEN, bearer());
-$is_session = !empty($_SESSION['morning_auth']);
+require_once '/var/www/signin/lib/bm.php';
+$is_session = bm_ok();   // the one sign-in, signin.benmartel.com
 
 // The next morning a change lands on: before 6 AM it's still "tonight's morning".
 function next_morning(): string {
@@ -83,11 +84,6 @@ function clamp_state(array $s): array {
 $fn = $_GET['fn'] ?? '';
 $body = json_decode((string)file_get_contents('php://input'), true) ?: [];
 
-if ($fn === 'login') {
-  if (strtolower(trim((string)($body['pw'] ?? ''))) === 'm') { $_SESSION['morning_auth'] = true; echo json_encode(['ok' => true]); }
-  else fail('wrong word', 403);
-  exit;
-}
 
 
 // ---------- Tonight's prompt (Sleep Log app, Dec 6 2026) ----------

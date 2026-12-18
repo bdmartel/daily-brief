@@ -1,4 +1,4 @@
-<?php session_start(); $authed = !empty($_SESSION['morning_auth']); ?>
+<?php require_once '/var/www/signin/lib/bm.php'; bm_gate(); $authed = true; ?>
 <!doctype html>
 <html lang="en">
 <head>
