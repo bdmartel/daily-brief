@@ -525,10 +525,74 @@ details[open] > summary .pm { transform: rotate(45deg); }
   .dock { display: block; }
 }
 @media (max-width: 480px) { .crumbs .wk { display: none; } }
+
+/* Two takes on one page (Ben, 2026-12-19: "try again and keep the previous iteration i can tap through").
+   Take 1 is the panels and folds above. Take 2, .b-*, is the annotated page: poem first, notes in the margin. */
+[data-v="1"] .v2, [data-v="2"] .v1 { display: none !important; }
+.flip { position: fixed; left: 1rem; bottom: 1rem; z-index: 35; display: flex; border: 1px solid var(--ink); background: var(--paper); }
+.flip button { min-width: 3rem; min-height: 2.75rem; border: 0; border-radius: 0; background: none; color: var(--ink); font-family: var(--mono); font-size: .9rem; cursor: pointer; }
+.flip button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.b { max-width: 68rem; margin: 0 auto; padding: 1.5rem 2rem 6rem; }
+.b-strip { display: flex; gap: .25rem; margin-left: -.8rem; }
+.b-strip a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); text-decoration: none; }
+.b-strip a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: .5em; }
+.b h1 { max-width: 15em; margin: 2.5rem 0 0; text-align: left; font-size: clamp(2.6rem, 1.2rem + 6vw, 5.25rem); line-height: 1; letter-spacing: -.025em; }
+.b-def { max-width: 32em; margin: 1.5rem 0 0; font-size: clamp(1.25rem, 1.1rem + .7vw, 1.6rem); line-height: 1.35; font-style: italic; color: var(--muted); }
+.b-bar { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--ink); }
+.b-bar .play-ctl { order: 0; }
+.b-jump { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-left: auto; }
+.b-jump a { display: inline-flex; align-items: center; min-height: 2.75rem; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.b-jump a:hover { color: var(--ink); }
+.b-poem { padding: 3rem 0 3.5rem; font-size: clamp(1.15rem, 1rem + .7vw, 1.45rem); line-height: 1.5; }
+.b-ln { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 0 2.5rem; align-items: baseline; color: var(--muted); }
+.b-ln.in { color: var(--ink); }
+.b-ln > span:first-child { padding-left: 1.2em; text-indent: -1.2em; }
+.b-ln.gap { height: 1.2rem; }
+.b-ln .mk { text-decoration-color: var(--muted); }
+.b-note { font-size: 1rem; line-height: 1.35; font-style: italic; color: var(--ink); padding-left: 1rem; border-left: 1px solid var(--ink); }
+.b-note + .b-note { display: block; margin-top: .35rem; }
+.b-notes { display: block; }
+.b-notes > span { display: block; }
+.b-sec { display: grid; grid-template-columns: 11rem minmax(0, 40rem); gap: 1rem 2.5rem; padding: 2.25rem 0 2.5rem; border-top: 1px solid var(--rule); }
+.b-sec > h2 { margin: .3rem 0 0; font-weight: 400; font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; line-height: 1.4; }
+.b-sec p { margin: 0 0 1rem; } .b-sec p:last-child { margin-bottom: 0; }
+.b-sec .in .note { margin-top: 1rem; }
+.b b { font-weight: 400; font-style: italic; } .b .note b, .b .b-note b, .b .b-def b { font-style: normal; }
+.b-big { font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem); line-height: 1.3; letter-spacing: -.01em; }
+.b-ex { border-bottom: 1px dashed var(--rule); }
+.b-ex > summary { display: flex; align-items: baseline; gap: 1rem; padding: .8rem 0; min-height: 2.75rem; }
+.b-ex:first-child > summary { padding-top: 0; }
+.b-ex summary i { color: var(--muted); }
+.b-ex .in { padding: .25rem 0 1.5rem; }
+.b-keep { margin: 0; padding: 4rem 0; border-top: 1px solid var(--ink); text-align: center; font-size: clamp(1.6rem, 1.3rem + 1.6vw, 2.5rem); line-height: 1.2; font-style: italic; }
+.b-next { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.b-next a { text-decoration: none; font-size: 1.4rem; line-height: 1.25; }
+.b-next a:last-child { margin-left: auto; text-align: right; }
+.b-next .lab { display: block; font-size: .75rem; }
+.b-toc a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 20rem); gap: .2rem 1rem; align-items: baseline; padding: 1.3rem 0; border-top: 1px solid var(--rule); text-decoration: none; }
+.b-toc strong { font-weight: 400; font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem); line-height: 1.1; letter-spacing: -.015em; }
+.b-toc a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+.b-toc em { color: var(--muted); line-height: 1.35; }
+.b-weeks { display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
+.b-weeks a { display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .25em; text-decoration-color: var(--rule); }
+.b-weeks a[aria-current] { text-decoration-color: var(--ink); }
+@media (max-width: 999px) { .flip { bottom: calc(4rem + env(safe-area-inset-bottom)); } .b-jump { display: none; } }
+@media (max-width: 760px) {
+  .b { padding: .5rem 1rem 4.5rem; }
+  .b h1 { margin-top: 1.5rem; }
+  .b-bar .play { flex: 1 1 100%; }
+  .b-poem { padding: 2rem 0 2.5rem; }
+  .b-ln { display: block; padding: .1rem 0; }
+  .b-ln > span:first-child { display: block; }
+  .b-notes { margin: .4rem 0 .9rem 1.2em; }
+  .b-sec { display: block; padding: 1.75rem 0; } .b-sec > h2 { margin-bottom: 1rem; }
+  .b-toc a { grid-template-columns: 2.25rem minmax(0, 1fr); } .b-toc em { grid-column: 2; }
+  .b-keep { padding: 3rem 0; }
+}
 @page { size: letter; margin: 0.6in; }
 @media print {
   :root:root:root { color-scheme: light; --paper: #fff; --panel: #fff; --ink: #000; --muted: #333; --rule: #999; }
-  .top, .rail, .pn, .dock, .playrow, .foot { display: none !important; }
+  .top, .rail, .pn, .dock, .playrow, .foot, .flip, .b-strip, .b-bar, .b-next { display: none !important; }
   .frame { display: block; } .main { border: 0; padding: 0; min-height: 0; } body { padding: 0; }
   .whole { display: block; }
 }
@@ -588,7 +652,7 @@ JS = """
   });
   document.querySelectorAll('.play').forEach(function (b) {
     b.addEventListener('click', function () {
-      if (btn !== b) whole(b.closest('.sec'), true);
+      if (btn !== b && b.closest('.sec')) whole(b.closest('.sec'), true);
       if (btn === b) {
         if (audio.paused) { audio.play().catch(function () {}); label(b, 'playing'); }
         else { audio.pause(); label(b, 'paused'); }
@@ -625,23 +689,47 @@ JS = """
   // current section marked in the list.
   var tog = document.querySelector('[data-sheet]'), sheet = document.getElementById('sheet');
   if (tog) tog.addEventListener('click', function () { sheet.hidden = !sheet.hidden; tog.setAttribute('aria-expanded', String(!sheet.hidden)); });
+  function take() { return document.documentElement.getAttribute('data-v'); }
+  function secFor(key) { return document.getElementById((take() === '2' ? 'b-' : '') + key); }
   document.querySelectorAll('.secnav a[href^="#"]').forEach(function (a) {
-    a.addEventListener('click', function () {
-      var el = document.getElementById(a.getAttribute('href').slice(1));
+    a.addEventListener('click', function (e) {
+      var el = secFor(a.getAttribute('href').slice(1));
+      e.preventDefault(); if (el) setTimeout(function () { el.scrollIntoView(); }, 0);
       if (el && el.tagName === 'DETAILS') el.open = true;
       if (sheet) { sheet.hidden = true; tog.setAttribute('aria-expanded', 'false'); }
     });
   });
-  var secs = [].slice.call(document.querySelectorAll('[data-sec]'));
-  function spy() {
-    if (!secs.length) return;
-    var cur = secs[0];
+  var all = [].slice.call(document.querySelectorAll('[data-sec]'));
+  function here() {
+    var secs = all.filter(function (x) { return x.getClientRects().length; }), cur = secs[0];
     secs.forEach(function (x) { if (x.getBoundingClientRect().top <= 110) cur = x; });
+    return cur;
+  }
+  function spy() {
+    var cur = here(); if (!cur) return;
     document.querySelectorAll('[data-nav]').forEach(function (a) {
-      if (a.getAttribute('data-nav') === cur.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      if (a.getAttribute('data-nav') === cur.id.replace(/^b-/, '')) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
     });
   }
   window.addEventListener('scroll', spy, { passive: true }); spy();
+  // The 1 / 2 switch: same lesson, same section, other take. Sound keeps playing across it.
+  function flip(v) {
+    if (v === take()) return;
+    var cur = here(), y = cur ? cur.getBoundingClientRect().top : 0, deep = cur && y <= 110;
+    document.documentElement.setAttribute('data-v', v);
+    try { localStorage.setItem('pw-take', v); } catch (e) {}
+    if (btn) {
+      var other = document.querySelector('.v' + v + ' .play');
+      if (other) { label(btn, null); btn = other; btn.insertAdjacentElement('afterend', stopBtn); label(btn, audio.paused ? 'paused' : 'playing'); }
+    }
+    var to = deep && secFor(cur.id.replace(/^b-/, ''));
+    if (to) to.scrollIntoView(); else if (!deep) window.scrollTo(0, Math.min(window.scrollY, 200));
+    press(); spy();
+  }
+  function press() { document.querySelectorAll('.flip button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-take') === take())); }); }
+  document.querySelectorAll('.flip button').forEach(function (b) { b.addEventListener('click', function () { flip(b.getAttribute('data-take')); }); });
+  document.addEventListener('keydown', function (e) { if ((e.key === '1' || e.key === '2') && !e.metaKey && !e.ctrlKey && !e.altKey) flip(e.key); });
+  press();
   // Claude session links: desktop Macs try the app first, then the web.
   var isMac = /Mac/.test(navigator.platform) && !('ontouchstart' in window);
   document.querySelectorAll('.foot a[href^="https://claude.ai"]').forEach(function (a) {
@@ -720,19 +808,19 @@ def tracks(day):
     return [[b + n for b in day['bases']] for n in names]
 
 
-def shell(title, desc, crumbs, left, body, sheet_label, sheet):
+def shell(title, desc, crumbs, left, body, body2, sheet_label, sheet):
     """The page around one thing: top bar, section list, reading column, phone bar."""
     dock = (f'<div class="dock"><div class="sheet" id="sheet" hidden>{sheet}</div>'
             f'<button type="button" data-sheet aria-expanded="false" aria-controls="sheet">{sheet_label}</button></div>')
     return f"""<!doctype html>
-<html lang="en">
+<html lang="en" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<script>try {{ var t = localStorage.getItem('pw-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); }} catch (e) {{}}</script>
+<script>try {{ var t = localStorage.getItem('pw-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); if (localStorage.getItem('pw-take') === '1') document.documentElement.setAttribute('data-v', '1'); }} catch (e) {{}}</script>
 <style>{CSS}</style>
 </head>
 <body>
@@ -741,13 +829,17 @@ def shell(title, desc, crumbs, left, body, sheet_label, sheet):
   <nav class="crumbs" aria-label="Where this page sits">{crumbs}</nav>
   <button type="button" class="btn theme-btn" aria-label="Switch between light and dark">Theme: light</button>
 </header>
-<div class="frame">
+<div class="frame v1">
   <aside class="rail" aria-label="On this page">{left}</aside>
   <main class="main"><div class="col">
 {body}
   </div></main>
   <aside></aside>
 </div>
+<main class="b v2">
+{body2}
+</main>
+<div class="flip" role="group" aria-label="Which take on the design"><button type="button" data-take="1" aria-label="Take 1">1</button><button type="button" data-take="2" aria-label="Take 2">2</button></div>
 <p class="foot">Built every Sunday from the lessons in the <a href="{BRIEF_URL}">daily brief</a>. The poems quoted from others are in the public domain. <a href="{SESSION_URL}">Claude session</a></p>
 {dock}
 <script>{JS}</script>
@@ -786,8 +878,21 @@ def render(data, days_by_date, anthology, editions, end):
 <div class="status"><div class="row"><span class="lab">This week</span><p>{prose(data.get('week_prompt'))}</p></div></div>
 <p class="intro">{prose(data.get('intro'))}</p>
 <nav class="list" aria-label="The lessons">{rows}</nav>"""
+    def teaser(p):
+        src = days_by_date.get(datetime.date.fromisoformat(p['morning']))
+        ls = (src or {}).get('poem', '').split('\n')
+        V = verse(ls)
+        k = p['marks'][0]['line'] if p['marks'] else p['excerpt'][0]
+        return ls[V[k - 1]].strip() if V and k and k <= len(V) else ''
+    rows2 = ''.join(f'<a href="{url(i)}"><span class="n">{i + 1:02d}</span><strong>{esc(p["technique"])}</strong><em>{esc(teaser(p))}</em></a>' for i, p in enumerate(parts))
+    weeks2 = ''.join(f'<a href="/weeks/{e}.html"{" aria-current=page" if e == end else ""}>{esc(lbl)}</a>' for e, lbl in editions)
+    body2 = f"""<h1>Poetry Workshop</h1>
+<p class="b-def">{prose(data.get('intro'))}</p>
+<nav class="b-toc" aria-label="The lessons" style="margin-top:3rem">{rows2}</nav>
+<section class="b-sec"><h2>Write this week</h2><div><p class="b-big">{prose(data.get('week_prompt'))}</p></div></section>
+<section class="b-sec"><h2>Past weeks</h2><div class="b-weeks">{weeks2}</div></section>"""
     pages = {f'{end}.html': shell('Poetry Workshop', f"Ben's weekly poetry workshop, {week_name}",
-                                  f'<span>{esc(week_name)}</span>', f'<h2 class="railhead">Past weeks</h2>{past}', body,
+                                  f'<span>{esc(week_name)}</span>', f'<h2 class="railhead">Past weeks</h2>{past}', body, body2,
                                   'Past weeks', f'<h2 class="railhead">Past weeks</h2>{past}')}
 
     for i, p in enumerate(parts):
@@ -850,8 +955,48 @@ def render(data, days_by_date, anthology, editions, end):
 {fold('use', 'How to use it', steps, f'{len(p["steps"])} steps')}
 {fold('check', 'Check your draft', f'<ul class="checks">{checks}</ul>')}
 <p class="keep">{esc(p['keep'])}</p>"""
+        # take 2: the whole poem with the lesson's lines in ink, the rest lighter, each note beside its line
+        V, rows2, k = verse(lines), [], 0
+        for t in (lines[V[0]:V[-1] + 1] if V else []):
+            if not t.strip():
+                rows2.append('<div class="b-ln gap"></div>')
+                continue
+            k += 1
+            on = [m for m in marks if m['line'] == k]
+            txt = marked(t, [(m['n'], m['words']) for m in on]) if on else esc(t)
+            if len(on) == 1:
+                txt = re.sub(r'<span class="dot">\d+</span>', '', txt)
+            notes = ''.join(f'<span class="b-note">{str(m["n"]) + ". " if len(on) > 1 else ""}{prose(m["note"])}</span>' for m in on)
+            rows2.append(f'<div class="b-ln{" in" if (a or 1) <= k <= (b or len(V)) else ""}"><span>{txt}</span>' + (f'<span class="b-notes">{notes}</span>' if notes else '') + '</div>')
+        ex2 = []
+        for e in p['examples']:
+            q = poems.get(e['poem'])
+            if q:
+                ex2.append((f'{esc(q["poet"])}, <i>{esc(q["title"])}</i>', poem_block(q['lines'], e['lines'][0], e['lines'][1]), e['note']))
+        if p['fresh']['lines']:
+            ex2.append(('Written for this lesson', '<div class="poem">' + ''.join(f'<div class="ln"><span class="n"></span><span>{esc(t)}</span></div>' if t.strip() else '<div class="ln gap"></div>' for t in p['fresh']['lines']) + '</div>', p['fresh']['note']))
+        ex2 = ''.join(f'<details class="b-ex"{" open" if j == 0 else ""}><summary><span>{h}</span><span class="pm"></span></summary><div class="in">{bl}<p class="note">{prose(nt)}</p></div></details>' for j, (h, bl, nt) in enumerate(ex2))
+
+        def sec2(key, title, inner):
+            return f'<section class="b-sec" id="b-{key}" data-sec><h2>{esc(title)}</h2><div>{inner}</div></section>' if filled[key] else ''
+        strip = ''.join(f'<a href="{url(j)}"{" aria-current=page" if j == i else ""} aria-label="Lesson {j + 1}, {esc(x["technique"])}">{j + 1:02d}</a>' for j, x in enumerate(parts))
+        jump = ''.join(f'<a href="#b-{key}">{t}</a>' for key, t in (('deeper', 'Deeper'), ('examples', 'Examples'), ('use', 'Use it'), ('check', 'Check')) if filled[key])
+        ends = [(url(i - 1), 'Previous', parts[i - 1]['technique']) if i else (cover_url, 'Back to', 'The week'),
+                (url(i + 1), 'Next', parts[i + 1]['technique']) if i + 1 < n else (cover_url, 'Back to', 'The week')]
+        body2 = f"""<nav class="b-strip" aria-label="Lessons this week">{strip}</nav>
+<h1>{esc(p['technique'])}</h1>
+<p class="b-def">{prose(p['definition'])}</p>
+<div class="b-bar">{play}<nav class="b-jump" aria-label="On this page">{jump}</nav></div>
+{f'<div class="b-poem" id="b-lines" data-sec>{"".join(rows2)}</div>' if rows2 else ''}
+<section class="b-sec"><h2>Try it, 15 minutes</h2><div><p class="b-big">{prose(p['exercise'])}</p></div></section>
+{sec2('deeper', 'Go deeper', ''.join(f'<p>{prose(t)}</p>' for t in p['deeper']))}
+{sec2('examples', 'Further examples', ex2)}
+{sec2('use', 'How to use it', steps)}
+{sec2('check', 'Check your draft', f'<ul class="checks">{checks}</ul>')}
+<p class="b-keep">{esc(p['keep'])}</p>
+<nav class="b-next" aria-label="Previous and next lesson">{''.join(f'<a href="{u}"><span class="lab">{l}</span>{esc(t)}</a>' for u, l, t in ends)}</nav>"""
         crumbs = f'<a class="wk" href="{cover_url}">{esc(week_name)}</a><span class="wk">&rsaquo;</span><span>{i + 1} of {n}</span>'
-        pages[f'{end}-{i + 1}.html'] = shell(f"{p['technique']}, Poetry Workshop", p['definition'], crumbs, side, body, 'Lesson contents', side)
+        pages[f'{end}-{i + 1}.html'] = shell(f"{p['technique']}, Poetry Workshop", p['definition'], crumbs, side, body, body2, 'Lesson contents', side)
     return pages
 
 
