@@ -99,7 +99,7 @@ Builds [poetry.benmartel.com](https://poetry.benmartel.com): once a week, one pa
 the morning's lines marked, go deeper, two real-poem examples plus a fresh one, steps, an
 exercise, a checklist). Claude writes the week as JSON; the tool checks every line number and
 marked word against the real poem, prints real-poet quotes only from `anthology.json`, renders
-the Utility-style pages into `poetry/site/` and runs `poetry/deploy.sh`.
+the Field Guide pages (a cover per week, a page per lesson) into `poetry/site/` and runs `poetry/deploy.sh`.
 
 ```bash
 python3 tools/poem_roundup.py --end 2026-10-15 --collect   # show the week's mornings, no API call

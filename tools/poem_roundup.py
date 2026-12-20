@@ -397,118 +397,140 @@ def check(raw, days, anthology):
     return out
 
 
-# ---------------------------------------------------------------- the page (Utility look)
+# ---------------------------------------------------------------- the page (Field Guide look)
 
 CSS = """
-/* Tokens: ~/.claude/design/tokens.css (utility), copied 2026-10-15. Classes: the utility section of
-   components.css plus a few for this page. Black and white only. */
-:root {
-  color-scheme: light;
-  --ink: #000000; --paper: #ffffff;
-  --font: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --frame: 3px; --rule: 1.5px;
-  --bg: #ffffff; --surface: #ffffff; --surface-2: #ffffff; --border: #000000; --text: #000000; --muted: #000000;
-  --accent: #000000; --accent-dim: #ffffff; --on-accent: #ffffff;
-  --th-bg: #000000; --th-fg: #ffffff;
-  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif; --font-display: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-  --font-mono: ui-monospace, Menlo, Consolas, monospace;
-  --fs: 14px; --lh: 1.3;
-  --label-transform: uppercase; --label-tracking: 0.02em; --label-weight: 700;
-  --radius: 0; --radius-sm: 0; --radius-pill: 0;
-  --border-w: 1.5px; --card-border-w: 3px; --shadow: none;
-}
-/* Dark mode (Ben, 2026-11-17: "add dark mode optionality"): the same Utility look inverted, white on
-   black. Auto follows the phone; the THEME button sets dark or light and remembers it. */
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --ink: #ffffff; --paper: #000000;
-  --bg: #000000; --surface: #000000; --surface-2: #000000; --border: #ffffff; --text: #ffffff; --muted: #ffffff;
-  --accent: #ffffff; --accent-dim: #000000; --on-accent: #000000; --th-bg: #ffffff; --th-fg: #000000;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-    --ink: #ffffff; --paper: #000000;
-    --bg: #000000; --surface: #000000; --surface-2: #000000; --border: #ffffff; --text: #ffffff; --muted: #ffffff;
-    --accent: #ffffff; --accent-dim: #000000; --on-accent: #000000; --th-bg: #ffffff; --th-fg: #000000;
-  }
-}
-.theme-row { display: flex; justify-content: flex-end; padding: 10px 12px 0; }
-.theme-btn { height: 32px; font-size: 11px; padding: 0 10px; }
-html, body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font-body); font-size: var(--fs); line-height: var(--lh); -webkit-font-smoothing: antialiased; }
-a { color: var(--ink); }
-.card { background: var(--surface); border: var(--card-border-w) solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); box-sizing: border-box; }
-.title { font-family: var(--font); font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase; text-align: center; margin: 16px 8px 12px; overflow-wrap: anywhere; }
-.band { background: var(--ink); color: var(--paper); font-weight: 700; text-transform: uppercase; text-align: center; font-size: 20px; line-height: 1.15; padding: 6px; }
-.subhead { font-weight: 700; text-align: center; font-size: 15px; margin: 10px; }
-.step { display: grid; grid-template-columns: 28px 1fr; gap: 8px; margin: 8px 16px; align-items: start; }
-.step b { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 700; }
-.step h4 { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.25; text-transform: uppercase; }
-.step p { margin: 2px 0 0; font-size: 14px; line-height: 1.3; }
-.check-group { margin: 8px 16px; }
-.check-group h4, .sec > h4 { display: flex; align-items: center; gap: 8px; margin: 0 0 6px; font-size: 13px; font-weight: 700; text-transform: uppercase; }
-.check-group h4::after, .sec > h4::after { content: ''; flex-grow: 1; border-top: var(--rule) solid var(--ink); }
-.check { display: grid; grid-template-columns: 22px 1fr; gap: 6px; align-items: start; font-size: 15px; line-height: 1.3; margin: 5px 0; }
-.check::before { content: ''; width: 14px; height: 14px; margin-top: 2px; border: var(--rule) solid var(--ink); box-sizing: border-box; }
-.warn { background: var(--ink); color: var(--paper); font-weight: 700; text-align: center; text-transform: uppercase; font-size: 15px; line-height: 1.2; padding: 8px; margin-top: 14px; }
-.btn { font: inherit; font-weight: 700; font-size: 14px; text-transform: uppercase; letter-spacing: var(--label-tracking); height: 44px; padding: 0 14px; border: var(--border-w) solid var(--ink); background: var(--paper); color: var(--ink); display: inline-flex; align-items: center; justify-content: center; gap: 10px; cursor: pointer; border-radius: 0; }
-.btn.primary { background: var(--ink); color: var(--paper); }
-.btn svg { width: 14px; height: 14px; fill: currentColor; }
-.claude-sessions { position: fixed; right: 12px; bottom: 12px; z-index: 50; display: flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 11px; }
-.claude-sessions .cs-label { text-transform: uppercase; letter-spacing: var(--label-tracking); background: var(--paper); padding: 2px 4px; }
-.claude-sessions a { color: var(--ink); border: var(--border-w) solid var(--ink); background: var(--paper); padding: 4px 10px; text-decoration: none; }
-.claude-sessions a.missing { opacity: .45; pointer-events: none; }
-/* this page */
-.wrap { max-width: 680px; margin: 0 auto; padding: 16px 16px 72px; box-sizing: border-box; }
-.wrap > .card { margin-bottom: 28px; }
-.label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; text-align: center; margin-top: 14px; }
-.lede { font-size: 16px; line-height: 1.45; margin: 12px 16px; }
-.sec { margin: 18px 16px; }
-.sec p { font-size: 16px; line-height: 1.5; margin: 0 0 10px; }
-.poem { font-size: 16px; line-height: 1.5; }
-.ln { display: grid; grid-template-columns: 30px 1fr; }
-.ln .n { font-size: 11px; font-variant-numeric: tabular-nums; text-align: right; padding: 4px 10px 0 0; }
-.ln.gap { height: 12px; }
-.mk { font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-.dot { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 10px; font-weight: 700; line-height: 1; vertical-align: 0.45em; margin-left: 2px; text-decoration: none; }
-.legend { list-style: none; margin: 10px 0 0; padding: 0; }
-.legend li { display: grid; grid-template-columns: 24px 1fr; gap: 6px; align-items: start; font-size: 15px; line-height: 1.35; margin: 5px 0; }
-.legend .dot { vertical-align: 0; margin: 1px 0 0; }
-details { margin-top: 10px; }
-summary { font-size: 12px; font-weight: 700; text-transform: uppercase; min-height: 44px; display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: '+'; font-size: 16px; }
-details[open] summary::after { content: '\2212'; }
-.play { width: 100%; margin-top: 12px; }
-.play-ctl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
-.play-ctl .btn { height: 40px; font-size: 12px; padding: 0 6px; }
-.play-ctl .chip.on, .play-ctl .rep.on { background: var(--ink); color: var(--paper); }
+/* Field Guide (~/.claude/design/field-guide.md), Ben 2026-12-19: "remake the poetry page with it".
+   One thing per page: a cover for the week, then a page for each lesson. */
+:root { color-scheme: light; --paper: #f8f6ef; --panel: #f1eee4; --ink: #1d1b18; --muted: #6a655b; --rule: #d8d3c5; --bar: 3.75rem;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+/* Dark (Ben, 2026-11-17: "add dark mode optionality"): the same page by lamplight, on the button only,
+   so the paper is what opens. */
+:root[data-theme="dark"] { color-scheme: dark; --paper: #181612; --panel: #22201a; --ink: #ece8dc; --muted: #a29c8d; --rule: #403c31; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--serif); font-size: 1.125rem; line-height: 1.5; overflow-wrap: break-word; -webkit-text-size-adjust: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.mono, .top, .pn, .lab, .count, .btn, .n, .cap b, .foot, .dock button { font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; font-weight: 400; }
+
+.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: .9rem; min-height: var(--bar); padding: 0 2rem; background: var(--paper); border-bottom: 1px solid var(--rule); }
+.top a { text-decoration: none; display: inline-flex; align-items: center; min-height: 2.75rem; }
+.brand { padding-right: 1rem; border-right: 1px dashed var(--rule); white-space: nowrap; }
+.crumbs { display: flex; align-items: center; gap: .7rem; flex: 1; min-width: 0; color: var(--muted); }
+.top .theme-btn { margin-left: auto; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 2.75rem; padding: 0 .8rem; border: 1px solid var(--rule); border-radius: 0; background: var(--panel); color: var(--ink); cursor: pointer; }
+.btn:hover { border-color: var(--ink); }
+.btn.primary { border-color: var(--ink); }
+.btn svg { width: .8rem; height: .8rem; fill: currentColor; }
+
+.frame { display: grid; grid-template-columns: 248px minmax(0, 1fr) 248px; }
+.rail { position: sticky; top: var(--bar); align-self: start; max-height: calc(100vh - var(--bar)); overflow: auto; padding: 1.75rem 1.25rem 2rem 1.5rem; }
+.main { min-width: 0; padding: 1.6rem 2rem 4.5rem; border-left: 1px solid var(--rule); border-right: 1px solid var(--rule); min-height: calc(100vh - var(--bar)); }
+.col { max-width: 42.5rem; margin: 0 auto; }
+.railhead { margin: 0 0 .7rem; padding-bottom: .45rem; border-bottom: 1px solid var(--ink); font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 400; line-height: 1.3; }
+ol + .railhead, .list + .railhead { margin-top: 2rem; }
+.secnav { list-style: none; margin: 0; padding: 0; }
+.secnav a { display: flex; align-items: baseline; gap: .8rem; padding: .45rem .5rem; text-decoration: none; font-size: 1rem; line-height: 1.3; }
+.secnav a:hover, .secnav a[aria-current] { background: var(--panel); }
+.n { color: var(--muted); letter-spacing: 0; }
+
+.pn { display: flex; justify-content: space-between; gap: 1rem; margin: 0 -1rem 2rem; }
+.pn a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: none; }
+h1 { max-width: 36rem; margin: 0 auto; font-weight: 400; font-size: clamp(2rem, 1.1rem + 3vw, 3rem); line-height: 1.1; letter-spacing: -.015em; text-align: center; text-wrap: balance; }
+.aside { margin: .9rem 0 0; text-align: center; font-style: italic; color: var(--muted); }
+.hr { width: 12.5rem; max-width: 60%; height: 1px; margin: 1.5rem auto 2rem; background: var(--ink); }
+.status { border: 1px solid var(--rule); background: var(--panel); }
+.row { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .2rem 1rem; align-items: baseline; padding: .95rem 1.5rem 1.05rem; }
+.row + .row { border-top: 1px dashed var(--rule); }
+.row p { margin: 0; line-height: 1.45; }
+.lab { color: var(--muted); }
+
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+.pm { position: relative; flex: none; align-self: center; width: .95rem; height: .95rem; margin-left: auto; transition: transform .2s; }
+.pm::before, .pm::after { content: ""; position: absolute; background: var(--ink); }
+.pm::before { left: 0; right: 0; top: calc(50% - .5px); height: 1px; }
+.pm::after { top: 0; bottom: 0; left: calc(50% - .5px); width: 1px; }
+details[open] > summary .pm { transform: rotate(45deg); }
+[data-sec] { scroll-margin-top: calc(var(--bar) + 1rem); }
+.lead { margin: 3rem 0 2rem; border-top: 1px dashed var(--rule); border-bottom: 1px dashed var(--rule); }
+.lead > summary { display: grid; grid-template-columns: .95rem 1fr .95rem; align-items: center; gap: .75rem; padding: 1.05rem 0 .95rem; }
+.lead h2 { grid-column: 2; margin: 0; font-weight: 400; font-size: .9rem; letter-spacing: .2em; text-transform: uppercase; text-align: center; line-height: 1.3; }
+.lead .body { padding: .4rem 0 1.5rem; }
+.fold { margin-top: .75rem; border: 1px solid var(--rule); background: var(--panel); }
+.fold > summary { display: flex; align-items: baseline; gap: .8rem; padding: 1.35rem 1.5rem; }
+.fold h2 { margin: 0; font-weight: 400; font-size: 1.6rem; line-height: 1.15; letter-spacing: -.01em; }
+.count { color: var(--muted); }
+.fold .body { padding: 0 1.5rem 1.5rem; }
+.fold .body > p { margin: 0 0 .9rem; }
+
+.poem { line-height: 1.6; }
+.ln { display: grid; grid-template-columns: 2.25rem 1fr; }
+.ln .n { text-align: right; padding: .35rem .9rem 0 0; }
+.ln.gap { height: .8rem; }
+.mk { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .22em; }
+.dot { font-family: var(--mono); font-size: .68rem; vertical-align: super; line-height: 1; margin-left: .15rem; color: var(--muted); }
+.legend { list-style: none; margin: 1.25rem 0 0; padding: .9rem 0 0; border-top: 1px dashed var(--rule); }
+.legend li { display: grid; grid-template-columns: 2.25rem 1fr; margin: .45rem 0; font-size: 1rem; line-height: 1.4; }
+.legend .dot { vertical-align: 0; text-align: right; padding: .25rem .9rem 0 0; margin: 0; }
+.playrow { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+.playrow > .btn { flex: 1 1 14rem; }
+.play-ctl { flex: 1 1 100%; order: 3; display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.play-ctl .btn { padding: 0 .4rem; }
+.play-ctl .chip.on, .play-ctl .rep.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .play-ctl .rep, .play-ctl .play-stop { grid-column: span 3; }
-.whole-toggle { width: 100%; margin-top: 6px; }
-.whole { display: none; margin-top: 12px; }
+.whole { display: none; margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px dashed var(--rule); }
 .whole.open { display: block; }
-.ex { border: var(--rule) solid var(--ink); margin: 10px 0; padding: 10px 12px; }
-.ex.fresh { border-style: dashed; }
-.ex .cap { font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 8px; }
-.ex .cap span { font-weight: 400; }
-.ex .note { font-size: 15px; line-height: 1.4; margin: 8px 0 0; }
-.try { border: 2.5px solid var(--ink); margin: 18px 16px 10px; padding: 10px 12px; }
-.try h4 { margin: 0 0 6px; font-size: 15px; font-weight: 700; text-transform: uppercase; }
-.try p { margin: 0; font-size: 16px; line-height: 1.45; }
-.toc a { color: var(--ink); text-decoration: none; display: block; }
-.toc .step p { font-size: 13px; }
-.past a { display: flex; align-items: center; min-height: 44px; border-top: var(--rule) solid var(--ink); font-weight: 700; text-transform: uppercase; font-size: 14px; text-decoration: none; }
-.past a.this { text-decoration: underline; }
-.foot { font-size: 13px; margin: 14px 16px; }
-@media (max-width: 480px) { .title { font-size: 34px; } .band { font-size: 17px; } }
-@page { size: letter; margin: 0.5in; }
+.ex + .ex { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px dashed var(--rule); }
+.cap b { display: block; margin-bottom: .1rem; color: var(--muted); }
+.cap i { display: block; margin-bottom: .8rem; }
+.note { margin: .8rem 0 0; font-style: italic; color: var(--muted); font-size: 1rem; line-height: 1.45; }
+.num { display: grid; grid-template-columns: 2.25rem 1fr; margin: 0 0 1rem; }
+.num .n { padding-top: .3rem; }
+.num h3 { margin: 0; font-weight: 400; font-size: 1.2rem; line-height: 1.3; }
+.num p { margin: .15rem 0 0; font-size: 1rem; }
+.checks { list-style: none; margin: 0; padding: 0; }
+.checks li { position: relative; padding: .55rem 0 .55rem 1.9rem; }
+.checks li + li { border-top: 1px dashed var(--rule); }
+.checks li::before { content: ""; position: absolute; left: 0; top: .9rem; width: .8rem; height: .8rem; border: 1px solid var(--ink); }
+.keep { margin: 2.5rem auto 0; max-width: 30rem; padding-top: 1.25rem; border-top: 1px solid var(--ink); text-align: center; font-style: italic; }
+
+.intro { margin: 2.25rem 0; }
+.list { border-top: 1px solid var(--rule); }
+.list a { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); align-items: baseline; padding: 1.05rem .25rem; border-bottom: 1px solid var(--rule); text-decoration: none; }
+.list a:hover { background: var(--panel); }
+.list strong { display: block; font-weight: 400; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
+.list small { display: block; margin-top: .15rem; font-size: 1rem; font-style: italic; color: var(--muted); }
+.foot { margin: 0; padding: 1.2rem 2rem; border-top: 1px solid var(--rule); color: var(--muted); line-height: 1.8; }
+
+.dock { display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--paper); border-top: 1px solid var(--rule); padding-bottom: env(safe-area-inset-bottom); }
+.dock > button { width: 100%; min-height: 3.25rem; border: 0; background: none; color: inherit; cursor: pointer; }
+.sheet { max-height: min(70vh, 34rem); overflow: auto; padding: 1rem 1rem 1.25rem; border-bottom: 1px solid var(--rule); }
+.sheet[hidden] { display: none; }
+.sheet .secnav a { padding: .7rem .5rem; }
+
+@media (max-width: 999px) {
+  .top { padding: 0 1rem; position: static; }
+  .frame { display: block; }
+  .rail { display: none; }
+  .main { padding: .9rem 1rem 3rem; border: 0; min-height: 0; }
+  .pn { margin: 0 0 1.6rem; }
+  .row { grid-template-columns: 1fr; padding-left: 1rem; padding-right: 1rem; }
+  .fold > summary { padding: 1.15rem 1rem; }
+  .fold .body { padding: 0 1rem 1.25rem; }
+  [data-sec] { scroll-margin-top: 1rem; }
+  .foot { padding: 1.2rem 1rem; }
+  body { padding-bottom: calc(3.25rem + env(safe-area-inset-bottom)); }
+  .dock { display: block; }
+}
+@media (max-width: 480px) { .crumbs .wk { display: none; } }
+@page { size: letter; margin: 0.6in; }
 @media print {
-  :root:root:root { color-scheme: light; --ink: #000000; --paper: #ffffff; --bg: #ffffff; --surface: #ffffff; --surface-2: #ffffff; --border: #000000; --text: #000000; --muted: #000000; --accent: #000000; --accent-dim: #ffffff; --on-accent: #ffffff; --th-bg: #000000; --th-fg: #ffffff; }
-  .wrap { max-width: none; padding: 0; }
-  .wrap > .card.part { break-before: page; }
-  .theme-row, .play, .play-ctl, .whole-toggle, .claude-sessions, .past-card { display: none; }
+  :root:root:root { color-scheme: light; --paper: #fff; --panel: #fff; --ink: #000; --muted: #333; --rule: #999; }
+  .top, .rail, .pn, .dock, .playrow, .foot { display: none !important; }
+  .frame { display: block; } .main { border: 0; padding: 0; min-height: 0; } body { padding: 0; }
   .whole { display: block; }
-  summary { display: none; }
 }
 """
 
@@ -589,19 +611,40 @@ JS = """
       load();
     });
   });
-  // Theme: auto (follow the phone) -> dark -> light.
-  var tb = document.querySelector('.theme-btn'), ORDER = ['auto', 'dark', 'light'];
-  function cur() { return document.documentElement.getAttribute('data-theme') || 'auto'; }
+  // Theme: light (the paper) or dark.
+  var tb = document.querySelector('.theme-btn'), ORDER = ['light', 'dark'];
+  function cur() { return document.documentElement.getAttribute('data-theme') || 'light'; }
   function setTheme(m) {
-    if (m === 'auto') document.documentElement.removeAttribute('data-theme'); else document.documentElement.setAttribute('data-theme', m);
-    try { if (m === 'auto') localStorage.removeItem('pw-theme'); else localStorage.setItem('pw-theme', m); } catch (e) {}
+    document.documentElement.setAttribute('data-theme', m);
+    try { localStorage.setItem('pw-theme', m); } catch (e) {}
     if (tb) tb.textContent = 'Theme: ' + m;
   }
   if (tb) { tb.textContent = 'Theme: ' + cur(); tb.addEventListener('click', function () { setTheme(ORDER[(ORDER.indexOf(cur()) + 1) %% 3]); }); }
   window.addEventListener('beforeprint', function () { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); });
+  // Field Guide: the phone bar's sheet, section links that unfold what they point at, and the
+  // current section marked in the list.
+  var tog = document.querySelector('[data-sheet]'), sheet = document.getElementById('sheet');
+  if (tog) tog.addEventListener('click', function () { sheet.hidden = !sheet.hidden; tog.setAttribute('aria-expanded', String(!sheet.hidden)); });
+  document.querySelectorAll('.secnav a[href^="#"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var el = document.getElementById(a.getAttribute('href').slice(1));
+      if (el && el.tagName === 'DETAILS') el.open = true;
+      if (sheet) { sheet.hidden = true; tog.setAttribute('aria-expanded', 'false'); }
+    });
+  });
+  var secs = [].slice.call(document.querySelectorAll('[data-sec]'));
+  function spy() {
+    if (!secs.length) return;
+    var cur = secs[0];
+    secs.forEach(function (x) { if (x.getBoundingClientRect().top <= 110) cur = x; });
+    document.querySelectorAll('[data-nav]').forEach(function (a) {
+      if (a.getAttribute('data-nav') === cur.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', spy, { passive: true }); spy();
   // Claude session links: desktop Macs try the app first, then the web.
   var isMac = /Mac/.test(navigator.platform) && !('ontouchstart' in window);
-  document.querySelectorAll('.claude-sessions a').forEach(function (a) {
+  document.querySelectorAll('.foot a[href^="https://claude.ai"]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       var href = a.href;
       if (!isMac || href.indexOf('https://claude.ai') !== 0) return;
@@ -625,7 +668,7 @@ def prose(s):
 
 
 def marked(line, marks):
-    """One poem line with its marked words in bold, underlined, numbered."""
+    """One poem line with its marked words underlined and numbered."""
     spans = []
     for n, words in marks:
         i = line.find(words)
@@ -677,27 +720,76 @@ def tracks(day):
     return [[b + n for b in day['bases']] for n in names]
 
 
+def shell(title, desc, crumbs, left, body, sheet_label, sheet):
+    """The page around one thing: top bar, section list, reading column, phone bar."""
+    dock = (f'<div class="dock"><div class="sheet" id="sheet" hidden>{sheet}</div>'
+            f'<button type="button" data-sheet aria-expanded="false" aria-controls="sheet">{sheet_label}</button></div>')
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<script>try {{ var t = localStorage.getItem('pw-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); }} catch (e) {{}}</script>
+<style>{CSS}</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/">Poetry Workshop</a>
+  <nav class="crumbs" aria-label="Where this page sits">{crumbs}</nav>
+  <button type="button" class="btn theme-btn" aria-label="Switch between light and dark">Theme: light</button>
+</header>
+<div class="frame">
+  <aside class="rail" aria-label="On this page">{left}</aside>
+  <main class="main"><div class="col">
+{body}
+  </div></main>
+  <aside></aside>
+</div>
+<p class="foot">Built every Sunday from the lessons in the <a href="{BRIEF_URL}">daily brief</a>. The poems quoted from others are in the public domain. <a href="{SESSION_URL}">Claude session</a></p>
+{dock}
+<script>{JS}</script>
+</body>
+</html>
+"""
+
+
 def render(data, days_by_date, anthology, editions, end):
+    """{file name under weeks/: page} for one week: the cover, then a page per lesson."""
     poems = {p['id']: p for p in anthology}
     parts = data['parts']
     first = datetime.date.fromisoformat(parts[0]['morning'])
     last = datetime.date.fromisoformat(parts[-1]['morning'])
     n = len(parts)
-    toc = '\n'.join(
-        f'<a href="#part-{i + 1}"><div class="step"><b>{i + 1}</b><div><h4>{esc(p["technique"])}</h4>'
-        f'<p>{esc(day_label(datetime.date.fromisoformat(p["morning"])))}</p></div></div></a>'
+    week_name = week_label(first, last)
+    cover_url = f'/weeks/{end}.html'
+    url = lambda i: f'/weeks/{end}-{i + 1}.html'
+
+    def lesson_list(here=None):
+        return '<ol class="secnav">' + ''.join(
+            f'<li><a href="{url(i)}"{" aria-current=page" if i == here else ""}><span class="n">{i + 1:02d}</span>{esc(p["technique"])}</a></li>'
+            for i, p in enumerate(parts)) + '</ol>'
+
+    past = '<ol class="secnav">' + ''.join(
+        f'<li><a href="/weeks/{e}.html"{" aria-current=page" if e == end else ""}>{esc(lbl)}</a></li>' for e, lbl in editions) + '</ol>'
+
+    # the cover
+    rows = ''.join(
+        f'<a href="{url(i)}"><span class="n">{i + 1:02d}</span><span><strong>{esc(p["technique"])}</strong>'
+        f'<small>{esc(day_label(datetime.date.fromisoformat(p["morning"])))}</small></span></a>'
         for i, p in enumerate(parts))
-    cover = f"""<section class="card cover">
-  <div class="title">Poetry<br>Workshop</div>
-  <div class="band">{esc(week_label(first, last))}</div>
-  <p class="lede">{prose(data.get('intro'))}</p>
-  <div class="sec toc"><h4>{'Seven' if n == 7 else n} tools, one per morning</h4>
-{toc}
-  </div>
-  <div class="try"><h4>This week's big prompt</h4><p>{prose(data.get('week_prompt'))}</p></div>
-  <div class="warn">One part per sitting.<br>Pen in hand.</div>
-</section>"""
-    blocks = [cover]
+    body = f"""<h1>Poetry Workshop</h1>
+<p class="aside">{esc(week_name)}</p>
+<div class="hr"></div>
+<div class="status"><div class="row"><span class="lab">This week</span><p>{prose(data.get('week_prompt'))}</p></div></div>
+<p class="intro">{prose(data.get('intro'))}</p>
+<nav class="list" aria-label="The lessons">{rows}</nav>"""
+    pages = {f'{end}.html': shell('Poetry Workshop', f"Ben's weekly poetry workshop, {week_name}",
+                                  f'<span>{esc(week_name)}</span>', f'<h2 class="railhead">Past weeks</h2>{past}', body,
+                                  'Past weeks', f'<h2 class="railhead">Past weeks</h2>{past}')}
+
     for i, p in enumerate(parts):
         day = datetime.date.fromisoformat(p['morning'])
         src = days_by_date.get(day)
@@ -706,77 +798,61 @@ def render(data, days_by_date, anthology, editions, end):
         marks = [dict(m, n=k + 1) for k, m in enumerate(p['marks'])]
         legend = ''.join(f'<li><span class="dot">{m["n"]}</span><span>{prose(m["note"])}</span></li>' for m in marks)
         tr = tracks(src) if src else None
-        play = (f'<button class="btn primary play" data-label="Hear it: poem, lesson, poem" data-tracks="{esc(json.dumps(tr))}">'
+        play = (f'<button type="button" class="btn primary play" data-label="Hear it: poem, lesson, poem" data-tracks="{esc(json.dumps(tr))}">'
                 f'{PLAY_SVG}<span>Hear it: poem, lesson, poem</span></button>') if tr else ''
         exs = []
         for e in p['examples']:
             q = poems.get(e['poem'])
             if not q:
                 continue
-            exs.append(f'<div class="ex"><div class="cap">{esc(q["poet"])} <span>&middot; {esc(q["title"])}, {q["year"]}</span></div>'
+            exs.append(f'<div class="ex"><div class="cap"><b>{esc(q["poet"])}, {q["year"]}</b><i>{esc(q["title"])}</i></div>'
                        f'{poem_block(q["lines"], e["lines"][0], e["lines"][1])}'
                        f'<p class="note">{prose(e["note"])}</p></div>')
         if p['fresh']['lines']:
-            exs.append('<div class="ex fresh"><div class="cap">Written for this lesson</div>'
+            exs.append('<div class="ex"><div class="cap"><b>Written for this lesson</b></div>'
                        + '<div class="poem">' + ''.join(f'<div class="ln"><span class="n"></span><span>{esc(t)}</span></div>' if t.strip() else '<div class="ln gap"></div>' for t in p['fresh']['lines']) + '</div>'
                        + f'<p class="note">{prose(p["fresh"]["note"])}</p></div>')
-        steps = ''.join(f'<div class="step"><b>{k + 1}</b><div><h4>{esc(s["head"])}</h4><p>{prose(s["detail"])}</p></div></div>'
-                        for k, s in enumerate(p['steps']))
-        checks = ''.join(f'<div class="check">{prose(c)}</div>' for c in p['checklist'])
-        blocks.append(f"""<section class="card part" id="part-{i + 1}">
-  <div class="label">Part {i + 1} of {n}</div>
-  <div class="title">{esc(p['technique'])}</div>
-  <div class="band">{esc(day_label(day))}</div>
-  <div class="subhead">{prose(p['definition'])}</div>
-  <div class="sec"><h4>The morning's lines</h4>
+        steps = ''.join(f'<div class="num"><span class="n">{k + 1:02d}</span><div><h3>{esc(x["head"])}</h3><p>{prose(x["detail"])}</p></div></div>'
+                        for k, x in enumerate(p['steps']))
+        checks = ''.join(f'<li>{prose(c)}</li>' for c in p['checklist'])
+
+        secs = [('lines', "The morning's lines"), ('deeper', 'Go deeper'), ('examples', 'Further examples'), ('use', 'How to use it'), ('check', 'Check your draft')]
+        filled = {'lines': bool(lines and lines != ['']), 'deeper': bool(p['deeper']), 'examples': bool(exs), 'use': bool(steps), 'check': bool(checks)}
+        secs = [x for x in secs if filled[x[0]]]
+        nav = '<ol class="secnav">' + ''.join(f'<li><a href="#{k}" data-nav="{k}"><span class="n">{j:02d}</span>{esc(t)}</a></li>' for j, (k, t) in enumerate(secs, 1)) + '</ol>'
+        side = f'<h2 class="railhead">On this page</h2>{nav}<h2 class="railhead">This week</h2>{lesson_list(i)}'
+
+        def fold(key, title, inner, count=''):
+            if not filled[key]:
+                return ''
+            c = f'<span class="count">{count}</span>' if count else ''
+            return f'<details class="fold" id="{key}" data-sec><summary><h2>{esc(title)}</h2>{c}<span class="pm"></span></summary><div class="body">{inner}</div></details>'
+
+        lead = f"""<details class="lead sec" id="lines" data-sec open><summary><h2>The morning's lines</h2><span class="pm"></span></summary><div class="body">
 {poem_block(lines, a, b, marks)}
-    <ol class="legend">{legend}</ol>
-    <div class="playrow">{play}<button type="button" class="btn whole-toggle" aria-expanded="false"><span>Show the whole poem</span></button></div>
-    <div class="whole">{poem_block(lines)}</div>
-  </div>
-  <div class="sec"><h4>Go deeper</h4>
-    {''.join(f'<p>{prose(t)}</p>' for t in p['deeper'])}
-  </div>
-  <div class="sec"><h4>Further examples</h4>
-    {''.join(exs)}
-  </div>
-  <div class="sec"><h4>How to use it</h4></div>
-  {steps}
-  <div class="try"><h4>Try it, 15 minutes</h4><p>{prose(p['exercise'])}</p></div>
-  <div class="check-group"><h4>Check your draft</h4>{checks}</div>
-  <div class="warn">{esc(p['keep'])}</div>
-</section>""")
-    past = ''.join('<a href="%s.html"%s>%s</a>' % (e, ' class="this"' if e == end else '', esc(lbl)) for e, lbl in editions)
-    blocks.append(f"""<section class="card past-card">
-  <div class="band">Past weeks</div>
-  <div class="sec past">{past}</div>
-  <p class="foot">Built every Sunday from the lessons in the <a href="{BRIEF_URL}">daily brief</a>. The other poems quoted here are in the public domain.</p>
-</section>""")
-    return f"""<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Poetry Workshop</title>
-<meta name="description" content="Ben's weekly poetry workshop, {esc(week_label(first, last))}">
-<script>try {{ var t = localStorage.getItem('pw-theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); }} catch (e) {{}}</script>
-<style>{CSS}</style>
-</head>
-<body>
-<div class="theme-row"><button type="button" class="btn theme-btn" aria-label="Switch between light and dark">Theme: auto</button></div>
-<main class="wrap">
-{chr(10).join(blocks)}
-</main>
-<div class="claude-sessions">
-  <span class="cs-label">claude</span>
-  <a href="{SESSION_URL}">code</a>
-  <a class="missing" href="#" title="cowork project link pending">cowork</a>
+<ol class="legend">{legend}</ol>
+<div class="playrow">{play}<button type="button" class="btn whole-toggle" aria-expanded="false"><span>Show the whole poem</span></button></div>
+<div class="whole">{poem_block(lines)}</div>
+</div></details>""" if filled['lines'] else '<div class="hr"></div>'
+        prev = f'<a href="{url(i - 1)}" rel="prev">&larr; {esc(parts[i - 1]["technique"])}</a>' if i else f'<a href="{cover_url}">&larr; The week</a>'
+        nxt = f'<a href="{url(i + 1)}" rel="next">{esc(parts[i + 1]["technique"])} &rarr;</a>' if i + 1 < n else f'<a href="{cover_url}">The week &rarr;</a>'
+        body = f"""<nav class="pn" aria-label="Previous and next lesson">{prev}{nxt}</nav>
+<h1>{esc(p['technique'])}</h1>
+<p class="aside">{esc(day_label(day))}</p>
+<div class="hr"></div>
+<div class="status">
+<div class="row"><span class="lab">The tool</span><p>{prose(p['definition'])}</p></div>
+<div class="row"><span class="lab">Try it, 15 min</span><p>{prose(p['exercise'])}</p></div>
 </div>
-<script>{JS}</script>
-</body>
-</html>
-"""
+{lead}
+{fold('deeper', 'Go deeper', ''.join(f'<p>{prose(t)}</p>' for t in p['deeper']))}
+{fold('examples', 'Further examples', ''.join(exs), f'{len(exs)} poem' + ('' if len(exs) == 1 else 's'))}
+{fold('use', 'How to use it', steps, f'{len(p["steps"])} steps')}
+{fold('check', 'Check your draft', f'<ul class="checks">{checks}</ul>')}
+<p class="keep">{esc(p['keep'])}</p>"""
+        crumbs = f'<a class="wk" href="{cover_url}">{esc(week_name)}</a><span class="wk">&rsaquo;</span><span>{i + 1} of {n}</span>'
+        pages[f'{end}-{i + 1}.html'] = shell(f"{p['technique']}, Poetry Workshop", p['definition'], crumbs, side, body, 'Lesson contents', side)
+    return pages
 
 
 # ---------------------------------------------------------------- site, deploy, schedule
@@ -811,14 +887,13 @@ def render_all():
         editions.append((end, week_label(a, b)))
     for k, (end, data) in enumerate(weeks):
         days = {d['date']: d for d in week(datetime.date.fromisoformat(end))}
-        page = render(data, days, anthology, editions, end)
-        with open(os.path.join(SITE, 'weeks', end + '.html'), 'w', encoding='utf-8') as f:
-            f.write(page)
+        pages = render(data, days, anthology, editions, end)
+        for name, page in pages.items():
+            with open(os.path.join(SITE, 'weeks', name), 'w', encoding='utf-8') as f:
+                f.write(page)
         if k == 0:
-            idx = page.replace('href="' + end + '.html"', 'href="weeks/' + end + '.html"')
-            idx = re.sub(r'href="(\d{4}-\d{2}-\d{2})\.html"', r'href="weeks/\1.html"', idx)
             with open(os.path.join(SITE, 'index.html'), 'w', encoding='utf-8') as f:
-                f.write(idx)
+                f.write(pages[end + '.html'])
     return len(weeks)
 
 
