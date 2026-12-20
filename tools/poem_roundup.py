@@ -532,97 +532,90 @@ details[open] > summary .pm { transform: rotate(45deg); }
 .flip { position: fixed; left: 1rem; bottom: 1rem; z-index: 35; display: flex; border: 1px solid var(--ink); background: var(--paper); }
 .flip button { min-width: 3rem; min-height: 2.75rem; border: 0; border-radius: 0; background: none; color: var(--ink); font-family: var(--mono); font-size: .9rem; cursor: pointer; }
 .flip button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-/* Ben, 2026-12-19: the sidebar from take 1, the full page from take 2, and no bigger text on a bigger screen. */
+/* Take 2 as Ben shaped it, 2026-12-19: the sidebar from take 1; title hard left with another part on the
+   right; a wider screen shows more, not bigger type; and the structure stays ("we lost the structure on that
+   edit"): ruled columns top to bottom, numbered sections that match the sidebar, a panel for the tool. */
 .b-frame { display: grid; grid-template-columns: 248px minmax(0, 1fr); }
-.b-frame > .rail { min-height: calc(100vh - var(--bar)); border-right: 1px solid var(--rule); }
 .rail { padding-bottom: 5.5rem; }
-.b { width: 100%; margin: 0; padding: 1.5rem 2.5rem 6rem; }
-/* Ben, 2026-12-19: "left align scale near and far and put another part right". Title hard left by the
-   sidebar; the definition and the sound on the right, over the same column the notes use. */
-.b-head { display: grid; grid-template-columns: minmax(0, 1fr) 36%; gap: 1rem 2.5rem; align-items: start; padding: 1rem 0 2rem; border-bottom: 1px solid var(--ink); }
-.b-head .play { width: 100%; margin-top: 1.25rem; }
-.b-head .play-ctl { margin-top: .5rem; }
-.b-strip { display: flex; gap: .25rem; margin-left: -.8rem; }
+.b { min-width: 0; border-left: 1px solid var(--rule); min-height: calc(100vh - var(--bar)); --px: 2.5rem; }
+.b b { font-weight: 400; font-style: italic; } .b .note b, .b .b-note b, .b .b-def b { font-style: normal; }
+.b-strip { display: none; }
 .b-strip a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); text-decoration: none; }
 .b-strip a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: .5em; }
-.b h1 { max-width: none; margin: 0; text-align: left; font-size: clamp(2rem, 1.1rem + 3vw, 3rem); line-height: 1.1; letter-spacing: -.015em; }
-.b-def { margin: .55rem 0 0; font-size: 1.125rem; line-height: 1.45; font-style: italic; color: var(--muted); }
-.b-jump { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
-.b-jump a { display: inline-flex; align-items: center; min-height: 2.75rem; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
-.b-jump a:hover { color: var(--ink); }
-.b-poem { padding: 3rem 0 3.5rem; font-size: 1.125rem; line-height: 1.6; }
-.b-ln { display: grid; grid-template-columns: minmax(0, 1fr) 36%; gap: 0 2.5rem; align-items: baseline; color: var(--muted); }
-.b-ln.in { color: var(--ink); }
-.b-ln > span:first-child { padding-left: 1.2em; text-indent: -1.2em; }
-.b-ln.gap { height: 1.2rem; }
-.b-notes { position: relative; }
-.b-ln .mk { text-decoration-color: var(--muted); }
-.b-note { font-size: 1rem; line-height: 1.35; font-style: italic; color: var(--ink); padding-left: 1rem; border-left: 1px solid var(--ink); }
-.b-note + .b-note { display: block; margin-top: .35rem; }
-.b-notes { display: block; }
-.b-notes > span { display: block; }
-.b-sec { display: grid; grid-template-columns: 11rem minmax(0, 40rem); gap: 1rem 2.5rem; padding: 2.25rem 0 2.5rem; border-top: 1px solid var(--rule); }
-.b-sec > h2 { margin: .3rem 0 0; font-weight: 400; font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; line-height: 1.4; }
+.b-two { display: flex; flex-direction: column; }
+.b-two > div { display: contents; }
+.b-head { order: 1; padding: 1.75rem var(--px) 1.6rem; }
+.b-side { order: 2; padding: 0 var(--px) 2rem; }
+#b-lines { order: 3; } #b-deeper { order: 4; } #b-examples { order: 5; } #b-use { order: 6; } #b-check { order: 7; } .b-toc { order: 3; } .b-more { order: 4; } .b-keep { order: 8; } .b-next { order: 9; }
+.b h1 { max-width: none; margin: 0; text-align: left; }
+.b-date { margin: .5rem 0 0; font-style: italic; color: var(--muted); }
+.b-side .status + .btn { width: 100%; margin-top: .75rem; }
+.b-side .play-ctl { margin-top: .5rem; }
+.b-side .row { grid-template-columns: 1fr; padding: 1rem 1.25rem 1.1rem; }
+.b-sec { padding: 1.5rem var(--px) 2rem; border-top: 1px solid var(--rule); }
+.b-sec > h2 .n { flex: 0 0 2.25rem; }
+.b-sec > h2 { display: flex; align-items: baseline; margin: 0 0 1.1rem; font-weight: 400; font-size: 1.6rem; line-height: 1.15; letter-spacing: -.01em; }
 .b-sec p { margin: 0 0 1rem; } .b-sec p:last-child { margin-bottom: 0; }
 .b-sec .in .note { margin-top: 1rem; }
-.b b { font-weight: 400; font-style: italic; } .b .note b, .b .b-note b, .b .b-def b { font-style: normal; }
-.b-ex { border-bottom: 1px dashed var(--rule); }
-.b-ex > summary { display: flex; align-items: baseline; gap: 1rem; padding: .8rem 0; min-height: 2.75rem; }
-.b-ex:first-child > summary { padding-top: 0; }
+.b-prose { max-width: 42.5rem; }
+.b-poem { line-height: 1.6; }
+.b-ln { display: grid; grid-template-columns: 2.25rem minmax(0, 32rem) minmax(11rem, 1fr); gap: 0 0; align-items: baseline; color: var(--muted); }
+.b-ln.in { color: var(--ink); }
+.b-ln .t { padding: 0 1.25rem 0 1.2em; text-indent: -1.2em; }
+.b-ln.gap { height: 1.2rem; }
+.b-ln .mk { text-decoration-color: var(--muted); }
+.b-notes { position: relative; display: block; }
+.b-note { display: block; padding-left: 1rem; border-left: 1px solid var(--ink); font-size: 1rem; line-height: 1.35; font-style: italic; color: var(--ink); text-indent: 0; }
+.b-note + .b-note { margin-top: .35rem; }
+.b-ex { border: 1px solid var(--rule); background: var(--panel); }
+.b-ex + .b-ex { margin-top: .5rem; }
+.b-ex > summary { display: flex; align-items: center; gap: 1rem; min-height: 3.25rem; padding: .6rem 1.25rem; }
 .b-ex summary i { color: var(--muted); }
-.b-ex .in { padding: .25rem 0 1.5rem; }
-.b-keep { margin: 0; padding: 2.5rem 0; border-top: 1px solid var(--ink); text-align: center; font-size: 1.25rem; line-height: 1.4; font-style: italic; }
-.b-next { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
-.b-next a { text-decoration: none; line-height: 1.35; }
-.b-next a:last-child { margin-left: auto; text-align: right; }
-.b-next .lab { display: block; font-size: .75rem; }
-.b-toc a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) 36%; gap: .2rem 0; align-items: baseline; padding: 1.05rem 0; border-top: 1px solid var(--rule); text-decoration: none; }
-.b-toc strong { padding-right: 2.5rem; font-weight: 400; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
+.b-ex .in { padding: .25rem 1.25rem 1.4rem; }
+.b-sec .checks li:first-child { padding-top: 0; } .b-sec .checks li:first-child::before { top: .35rem; }
+.b-keep { margin: 0; padding: 1.75rem var(--px); border-top: 1px solid var(--rule); max-width: none; text-align: center; font-size: 1.25rem; line-height: 1.4; font-style: italic; }
+.b-next { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.b-next a { padding: 1.1rem var(--px); text-decoration: none; line-height: 1.35; }
+.b-next a:hover { background: var(--panel); }
+.b-next a + a { border-left: 1px solid var(--rule); text-align: right; }
+.b-next .lab { display: block; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; font-family: var(--mono); }
+.b-toc a { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr) 38%; align-items: baseline; padding: 1rem var(--px); border-top: 1px solid var(--rule); text-decoration: none; }
+.b-toc a:hover { background: var(--panel); }
+.b-toc strong { padding-right: 2rem; font-weight: 400; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
 .b-toc small { display: block; margin-top: .25rem; font-size: 1rem; line-height: 1.4; letter-spacing: 0; }
-.b-toc a:first-child { border-top: 0; }
-.b-toc a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 .b-toc em { color: var(--muted); line-height: 1.35; }
+.b-list { list-style: none; margin: 0; padding: 0; }
+.b-list li { display: grid; grid-template-columns: 2.25rem 1fr; align-items: baseline; padding: .5rem 0; }
+.b-list li + li { border-top: 1px dashed var(--rule); }
 .b-weeks { display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
 .b-weeks a { display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .25em; text-decoration-color: var(--rule); }
 .b-weeks a[aria-current] { text-decoration-color: var(--ink); }
-@media (max-width: 1299px) {
-  /* one column: the two halves fold back into reading order */
-  .b-two { display: flex; flex-direction: column; } .b-two > div { display: contents; }
-  .b-try { order: 1; } #b-deeper { order: 2; } #b-examples { order: 3; } #b-use { order: 4; } #b-check { order: 5; }
-}
 @media (min-width: 761px) { .b-notes { height: 0; } }
-/* Ben, 2026-12-19: "i want to see more content on the page the wider screen". Width buys columns, not bigger type. */
+@media (min-width: 1000px) { .b-past { display: none; } }
 @media (min-width: 1300px) {
-  .b { padding: 1.25rem 2.5rem 4rem; }
-  .b-head { padding: .75rem 0 1.5rem; }
-  .b-head, .b-two { grid-template-columns: minmax(0, 1fr) 35%; gap: 0 3rem; }
-  .b-two { display: grid; align-items: start; }
-  .b-two .b-ln { grid-template-columns: minmax(0, 1fr) minmax(14.5rem, 30%); gap: 0 1.25rem; }
-  .b-steps { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem 2rem; }
-  .b-poem { padding: 1.75rem 0 2.5rem; }
-  .b-sec { display: block; padding: 1.75rem 0; }
-  .b-sec > h2 { margin: 0 0 .9rem; }
-  .b-two .b-sec:first-child { border-top: 0; }
-  .b-toc a { grid-template-columns: 2.5rem minmax(0, 1fr) 40%; padding: .85rem 0; }
-  .b-keep { padding: 1.75rem 0; }
+  .b-two { display: grid; grid-template-columns: minmax(0, 1fr) 31%; min-height: inherit; }
+  .b-two > div { display: block; }
+  .b-two > div + div { border-left: 1px solid var(--rule); --px: 1.75rem; }
+  .b-side { padding-top: 1.75rem; }
 }
-@media (min-width: 1000px) { .b-strip, .b-jump, .b-past { display: none; } }
-@media (max-width: 999px) { .b-frame { display: block; } .flip { bottom: calc(4rem + env(safe-area-inset-bottom)); } .b-jump { display: none; } }
+@media (min-width: 1700px) { .b-ln { grid-template-columns: 2.25rem minmax(0, 36rem) minmax(11rem, 1fr); } .b-prose { max-width: none; columns: 2; column-gap: 3rem; } .b-prose p { break-inside: avoid; } }
+@media (max-width: 999px) {
+  .b-frame { display: block; } .b { border: 0; min-height: 0; }
+  .flip { bottom: calc(4rem + env(safe-area-inset-bottom)); }
+}
 @media (max-width: 760px) {
-  .b { padding: .5rem 1rem 4.5rem; }
-  .b-head { display: block; padding: .75rem 0 1.5rem; }
-  .b-poem { padding: 2rem 0 2.5rem; }
-  .b-ln { display: block; padding: .1rem 0; }
-  .b-ln > span:first-child { display: block; }
-  .b-notes { margin: .4rem 0 .9rem 1.2em; }
-  .b-sec { display: block; padding: 1.75rem 0; } .b-sec > h2 { margin-bottom: 1rem; }
-  .b-toc a { grid-template-columns: 2.25rem minmax(0, 1fr); } .b-toc em { grid-column: 2; }
-  .b-keep { padding: 3rem 0; }
+  .b { --px: 1rem; }
+  .b-strip { display: flex; padding: .4rem .2rem 0; }
+  .b-head { padding-top: .6rem; padding-bottom: 1.25rem; }
+  .b-ln { grid-template-columns: 2rem minmax(0, 1fr); }
+  .b-ln .t { padding-right: 0; }
+  .b-notes { grid-column: 2; margin: .35rem 0 .8rem 1.2em; }
+  .b-toc a { grid-template-columns: 2.25rem minmax(0, 1fr); } .b-toc strong { padding-right: 0; } .b-toc em { grid-column: 2; margin-top: .3rem; }
 }
 @page { size: letter; margin: 0.6in; }
 @media print {
   :root:root:root { color-scheme: light; --paper: #fff; --panel: #fff; --ink: #000; --muted: #333; --rule: #999; }
-  .top, .rail, .pn, .dock, .playrow, .foot, .flip, .b-strip, .b-jump, .b .play, .b-next { display: none !important; }
+  .top, .rail, .pn, .dock, .playrow, .foot, .flip, .b-strip, .b .play, .b-next { display: none !important; }
   .frame, .b-frame { display: block; } .main { border: 0; padding: 0; min-height: 0; } body { padding: 0; }
   .whole { display: block; }
 }
@@ -933,11 +926,16 @@ def render(data, days_by_date, anthology, editions, end):
         return ls[V[k - 1]].strip() if V and k and k <= len(V) else ''
     rows2 = ''.join(f'<a href="{url(i)}"><span class="n">{i + 1:02d}</span><strong>{esc(p["technique"])}<small>{prose(p["definition"])}</small></strong><em>{esc(teaser(p))}</em></a>' for i, p in enumerate(parts))
     weeks2 = ''.join(f'<a href="/weeks/{e}.html"{" aria-current=page" if e == end else ""}>{esc(lbl)}</a>' for e, lbl in editions)
-    body2 = f"""<header class="b-head"><h1>Poetry Workshop</h1><div><p class="b-def">{prose(data.get('intro'))}</p></div></header>
-<div class="b-two"><nav class="b-toc" aria-label="The lessons">{rows2}</nav>
-<div><section class="b-sec"><h2>Write this week</h2><div><p>{prose(data.get('week_prompt'))}</p></div></section>
-<section class="b-sec"><h2>To keep</h2><div>{''.join(f'<p>{esc(p["keep"])}</p>' for p in parts)}</div></section></div></div>
-<section class="b-sec b-past"><h2>Past weeks</h2><div class="b-weeks">{weeks2}</div></section>"""
+    body2 = f"""<div class="b-two">
+<div><header class="b-head"><h1>Poetry Workshop</h1><p class="b-date">{esc(week_name)}</p></header>
+<nav class="b-toc" aria-label="The lessons">{rows2}</nav></div>
+<div><div class="b-side"><div class="status">
+<div class="row"><span class="lab">This week</span><p>{prose(data.get('intro'))}</p></div>
+<div class="row"><span class="lab">Write</span><p>{prose(data.get('week_prompt'))}</p></div>
+</div></div>
+<section class="b-sec b-more"><h2>To keep</h2><ol class="b-list">{''.join(f'<li><span class="n">{i + 1:02d}</span>{esc(p["keep"])}</li>' for i, p in enumerate(parts))}</ol></section>
+<section class="b-sec b-more b-past"><h2>Past weeks</h2><div class="b-weeks">{weeks2}</div></section></div>
+</div>"""
     pages = {f'{end}.html': shell('Poetry Workshop', f"Ben's weekly poetry workshop, {week_name}",
                                   f'<span>{esc(week_name)}</span>', f'<h2 class="railhead">Past weeks</h2>{past}', body, body2,
                                   'Past weeks', f'<h2 class="railhead">Past weeks</h2>{past}')}
@@ -1014,7 +1012,7 @@ def render(data, days_by_date, anthology, editions, end):
             if len(on) == 1:
                 txt = re.sub(r'<span class="dot">\d+</span>', '', txt)
             notes = ''.join(f'<span class="b-note">{str(m["n"]) + ". " if len(on) > 1 else ""}{prose(m["note"])}</span>' for m in on)
-            rows2.append(f'<div class="b-ln{" in" if (a or 1) <= k <= (b or len(V)) else ""}"><span>{txt}</span>' + (f'<span class="b-notes">{notes}</span>' if notes else '') + '</div>')
+            rows2.append(f'<div class="b-ln{" in" if (a or 1) <= k <= (b or len(V)) else ""}"><span class="n">{k}</span><span class="t">{txt}</span>' + (f'<span class="b-notes">{notes}</span>' if notes else '') + '</div>')
         ex2 = []
         for e in p['examples']:
             q = poems.get(e['poem'])
@@ -1024,25 +1022,28 @@ def render(data, days_by_date, anthology, editions, end):
             ex2.append(('Written for this lesson', '<div class="poem">' + ''.join(f'<div class="ln"><span class="n"></span><span>{esc(t)}</span></div>' if t.strip() else '<div class="ln gap"></div>' for t in p['fresh']['lines']) + '</div>', p['fresh']['note']))
         ex2 = ''.join(f'<details class="b-ex"{" open" if j == 0 else ""}><summary><span>{h}</span><span class="pm"></span></summary><div class="in">{bl}<p class="note">{prose(nt)}</p></div></details>' for j, (h, bl, nt) in enumerate(ex2))
 
+        number = {key: f'{j:02d}' for j, (key, t) in enumerate(secs, 1)}
+
         def sec2(key, title, inner):
-            return f'<section class="b-sec" id="b-{key}" data-sec><h2>{esc(title)}</h2><div>{inner}</div></section>' if filled[key] else ''
+            return f'<section class="b-sec" id="b-{key}" data-sec><h2><span class="n">{number[key]}</span>{esc(title)}</h2>{inner}</section>' if filled[key] else ''
         strip = ''.join(f'<a href="{url(j)}"{" aria-current=page" if j == i else ""} aria-label="Lesson {j + 1}, {esc(x["technique"])}">{j + 1:02d}</a>' for j, x in enumerate(parts))
-        jump = ''.join(f'<a href="#b-{key}">{t}</a>' for key, t in (('deeper', 'Deeper'), ('examples', 'Examples'), ('use', 'Use it'), ('check', 'Check')) if filled[key])
         ends = [(url(i - 1), 'Previous', parts[i - 1]['technique']) if i else (cover_url, 'Back to', 'The week'),
                 (url(i + 1), 'Next', parts[i + 1]['technique']) if i + 1 < n else (cover_url, 'Back to', 'The week')]
         body2 = f"""<nav class="b-strip" aria-label="Lessons this week">{strip}</nav>
-<header class="b-head"><h1>{esc(p['technique'])}</h1><div><p class="b-def">{prose(p['definition'])}</p>{play}</div></header>
-<nav class="b-jump" aria-label="On this page">{jump}</nav>
 <div class="b-two">
-<div>{f'<div class="b-poem" id="b-lines" data-sec>{"".join(rows2)}</div>' if rows2 else ''}
+<div><header class="b-head"><h1>{esc(p['technique'])}</h1><p class="b-date">{esc(day_label(day))}</p></header>
+{sec2('lines', "The morning's lines", f'<div class="b-poem">{"".join(rows2)}</div>')}
+{sec2('deeper', 'Go deeper', '<div class="b-prose">' + ''.join(f'<p>{prose(t)}</p>' for t in p['deeper']) + '</div>')}
 {sec2('examples', 'Further examples', ex2)}
-{sec2('use', 'How to use it', f'<div class="b-steps">{steps}</div>')}</div>
-<div><section class="b-sec b-try"><h2>Try it, 15 minutes</h2><div><p>{prose(p['exercise'])}</p></div></section>
-{sec2('deeper', 'Go deeper', ''.join(f'<p>{prose(t)}</p>' for t in p['deeper']))}
-{sec2('check', 'Check your draft', f'<ul class="checks">{checks}</ul>')}</div>
-</div>
 <p class="b-keep">{esc(p['keep'])}</p>
-<nav class="b-next" aria-label="Previous and next lesson">{''.join(f'<a href="{u}"><span class="lab">{l}</span>{esc(t)}</a>' for u, l, t in ends)}</nav>"""
+<nav class="b-next" aria-label="Previous and next lesson">{''.join(f'<a href="{u}"><span class="lab">{l}</span>{esc(t)}</a>' for u, l, t in ends)}</nav></div>
+<div><div class="b-side"><div class="status">
+<div class="row"><span class="lab">The tool</span><p>{prose(p['definition'])}</p></div>
+<div class="row"><span class="lab">Try it, 15 min</span><p>{prose(p['exercise'])}</p></div>
+</div>{play}</div>
+{sec2('use', 'How to use it', steps)}
+{sec2('check', 'Check your draft', f'<ul class="checks">{checks}</ul>')}</div>
+</div>"""
         crumbs = f'<a class="wk" href="{cover_url}">{esc(week_name)}</a><span class="wk">&rsaquo;</span><span>{i + 1} of {n}</span>'
         pages[f'{end}-{i + 1}.html'] = shell(f"{p['technique']}, Poetry Workshop", p['definition'], crumbs, side, body, body2, 'Lesson contents', side)
     return pages
