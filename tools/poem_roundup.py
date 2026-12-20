@@ -532,18 +532,22 @@ details[open] > summary .pm { transform: rotate(45deg); }
 .flip { position: fixed; left: 1rem; bottom: 1rem; z-index: 35; display: flex; border: 1px solid var(--ink); background: var(--paper); }
 .flip button { min-width: 3rem; min-height: 2.75rem; border: 0; border-radius: 0; background: none; color: var(--ink); font-family: var(--mono); font-size: .9rem; cursor: pointer; }
 .flip button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
-.b { max-width: 68rem; margin: 0 auto; padding: 1.5rem 2rem 6rem; }
+/* Ben, 2026-12-19: the sidebar from take 1, the full page from take 2, and no bigger text on a bigger screen. */
+.b-frame { display: grid; grid-template-columns: 248px minmax(0, 1fr); }
+.b-frame > .rail { min-height: calc(100vh - var(--bar)); border-right: 1px solid var(--rule); }
+.rail { padding-bottom: 5.5rem; }
+.b { width: 100%; max-width: 62rem; margin: 0 auto; padding: 1.5rem 2.5rem 6rem; }
 .b-strip { display: flex; gap: .25rem; margin-left: -.8rem; }
 .b-strip a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); text-decoration: none; }
 .b-strip a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: .5em; }
-.b h1 { max-width: 15em; margin: 2.5rem 0 0; text-align: left; font-size: clamp(2.6rem, 1.2rem + 6vw, 5.25rem); line-height: 1; letter-spacing: -.025em; }
-.b-def { max-width: 32em; margin: 1.5rem 0 0; font-size: clamp(1.25rem, 1.1rem + .7vw, 1.6rem); line-height: 1.35; font-style: italic; color: var(--muted); }
+.b h1 { max-width: none; margin: 1rem 0 0; text-align: left; font-size: clamp(2rem, 1.1rem + 3vw, 3rem); line-height: 1.1; letter-spacing: -.015em; }
+.b-def { max-width: 32em; margin: .9rem 0 0; font-size: 1.125rem; line-height: 1.45; font-style: italic; color: var(--muted); }
 .b-bar { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--ink); }
 .b-bar .play-ctl { order: 0; }
 .b-jump { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-left: auto; }
 .b-jump a { display: inline-flex; align-items: center; min-height: 2.75rem; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
 .b-jump a:hover { color: var(--ink); }
-.b-poem { padding: 3rem 0 3.5rem; font-size: clamp(1.15rem, 1rem + .7vw, 1.45rem); line-height: 1.5; }
+.b-poem { padding: 3rem 0 3.5rem; font-size: 1.125rem; line-height: 1.6; }
 .b-ln { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 0 2.5rem; align-items: baseline; color: var(--muted); }
 .b-ln.in { color: var(--ink); }
 .b-ln > span:first-child { padding-left: 1.2em; text-indent: -1.2em; }
@@ -558,28 +562,28 @@ details[open] > summary .pm { transform: rotate(45deg); }
 .b-sec p { margin: 0 0 1rem; } .b-sec p:last-child { margin-bottom: 0; }
 .b-sec .in .note { margin-top: 1rem; }
 .b b { font-weight: 400; font-style: italic; } .b .note b, .b .b-note b, .b .b-def b { font-style: normal; }
-.b-big { font-size: clamp(1.4rem, 1.2rem + 1vw, 1.9rem); line-height: 1.3; letter-spacing: -.01em; }
 .b-ex { border-bottom: 1px dashed var(--rule); }
 .b-ex > summary { display: flex; align-items: baseline; gap: 1rem; padding: .8rem 0; min-height: 2.75rem; }
 .b-ex:first-child > summary { padding-top: 0; }
 .b-ex summary i { color: var(--muted); }
 .b-ex .in { padding: .25rem 0 1.5rem; }
-.b-keep { margin: 0; padding: 4rem 0; border-top: 1px solid var(--ink); text-align: center; font-size: clamp(1.6rem, 1.3rem + 1.6vw, 2.5rem); line-height: 1.2; font-style: italic; }
+.b-keep { margin: 0; padding: 2.5rem 0; border-top: 1px solid var(--ink); text-align: center; font-size: 1.25rem; line-height: 1.4; font-style: italic; }
 .b-next { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
-.b-next a { text-decoration: none; font-size: 1.4rem; line-height: 1.25; }
+.b-next a { text-decoration: none; line-height: 1.35; }
 .b-next a:last-child { margin-left: auto; text-align: right; }
 .b-next .lab { display: block; font-size: .75rem; }
-.b-toc a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 20rem); gap: .2rem 1rem; align-items: baseline; padding: 1.3rem 0; border-top: 1px solid var(--rule); text-decoration: none; }
-.b-toc strong { font-weight: 400; font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.2rem); line-height: 1.1; letter-spacing: -.015em; }
+.b-toc a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 20rem); gap: .2rem 1rem; align-items: baseline; padding: 1.05rem 0; border-top: 1px solid var(--rule); text-decoration: none; }
+.b-toc strong { font-weight: 400; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
 .b-toc a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 .b-toc em { color: var(--muted); line-height: 1.35; }
 .b-weeks { display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
 .b-weeks a { display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .25em; text-decoration-color: var(--rule); }
 .b-weeks a[aria-current] { text-decoration-color: var(--ink); }
-@media (max-width: 999px) { .flip { bottom: calc(4rem + env(safe-area-inset-bottom)); } .b-jump { display: none; } }
+@media (min-width: 1000px) { .b-strip, .b-jump, .b-past { display: none; } }
+@media (max-width: 999px) { .b-frame { display: block; } .flip { bottom: calc(4rem + env(safe-area-inset-bottom)); } .b-jump { display: none; } }
 @media (max-width: 760px) {
   .b { padding: .5rem 1rem 4.5rem; }
-  .b h1 { margin-top: 1.5rem; }
+  .b h1 { margin-top: 1rem; }
   .b-bar .play { flex: 1 1 100%; }
   .b-poem { padding: 2rem 0 2.5rem; }
   .b-ln { display: block; padding: .1rem 0; }
@@ -593,7 +597,7 @@ details[open] > summary .pm { transform: rotate(45deg); }
 @media print {
   :root:root:root { color-scheme: light; --paper: #fff; --panel: #fff; --ink: #000; --muted: #333; --rule: #999; }
   .top, .rail, .pn, .dock, .playrow, .foot, .flip, .b-strip, .b-bar, .b-next { display: none !important; }
-  .frame { display: block; } .main { border: 0; padding: 0; min-height: 0; } body { padding: 0; }
+  .frame, .b-frame { display: block; } .main { border: 0; padding: 0; min-height: 0; } body { padding: 0; }
   .whole { display: block; }
 }
 """
@@ -836,9 +840,12 @@ def shell(title, desc, crumbs, left, body, body2, sheet_label, sheet):
   </div></main>
   <aside></aside>
 </div>
-<main class="b v2">
+<div class="b-frame v2">
+<aside class="rail" aria-label="On this page">{left}</aside>
+<main class="b">
 {body2}
 </main>
+</div>
 <div class="flip" role="group" aria-label="Which take on the design"><button type="button" data-take="1" aria-label="Take 1">1</button><button type="button" data-take="2" aria-label="Take 2">2</button></div>
 <p class="foot">Built every Sunday from the lessons in the <a href="{BRIEF_URL}">daily brief</a>. The poems quoted from others are in the public domain. <a href="{SESSION_URL}">Claude session</a></p>
 {dock}
@@ -889,8 +896,8 @@ def render(data, days_by_date, anthology, editions, end):
     body2 = f"""<h1>Poetry Workshop</h1>
 <p class="b-def">{prose(data.get('intro'))}</p>
 <nav class="b-toc" aria-label="The lessons" style="margin-top:3rem">{rows2}</nav>
-<section class="b-sec"><h2>Write this week</h2><div><p class="b-big">{prose(data.get('week_prompt'))}</p></div></section>
-<section class="b-sec"><h2>Past weeks</h2><div class="b-weeks">{weeks2}</div></section>"""
+<section class="b-sec"><h2>Write this week</h2><div><p>{prose(data.get('week_prompt'))}</p></div></section>
+<section class="b-sec b-past"><h2>Past weeks</h2><div class="b-weeks">{weeks2}</div></section>"""
     pages = {f'{end}.html': shell('Poetry Workshop', f"Ben's weekly poetry workshop, {week_name}",
                                   f'<span>{esc(week_name)}</span>', f'<h2 class="railhead">Past weeks</h2>{past}', body, body2,
                                   'Past weeks', f'<h2 class="railhead">Past weeks</h2>{past}')}
@@ -988,7 +995,7 @@ def render(data, days_by_date, anthology, editions, end):
 <p class="b-def">{prose(p['definition'])}</p>
 <div class="b-bar">{play}<nav class="b-jump" aria-label="On this page">{jump}</nav></div>
 {f'<div class="b-poem" id="b-lines" data-sec>{"".join(rows2)}</div>' if rows2 else ''}
-<section class="b-sec"><h2>Try it, 15 minutes</h2><div><p class="b-big">{prose(p['exercise'])}</p></div></section>
+<section class="b-sec"><h2>Try it, 15 minutes</h2><div><p>{prose(p['exercise'])}</p></div></section>
 {sec2('deeper', 'Go deeper', ''.join(f'<p>{prose(t)}</p>' for t in p['deeper']))}
 {sec2('examples', 'Further examples', ex2)}
 {sec2('use', 'How to use it', steps)}
