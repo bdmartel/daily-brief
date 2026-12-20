@@ -89,7 +89,93 @@
     "A clear word marks the return to now.",
     "No line hurries the moment along."
    ],
-   "keep": "Stay in now. Step back once."
+   "keep": "Stay in now. Step back once.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "A crow works the stubble field"
+      ],
+      [
+       3,
+       "lifting once to settle"
+      ],
+      [
+       4,
+       "already back at it"
+      ]
+     ],
+     [
+      [
+       11,
+       "your knees, your weight"
+      ],
+      [
+       12,
+       "slow hands moving level with the day"
+      ]
+     ],
+     [
+      [
+       7,
+       "a patch you'd marked for something taller"
+      ],
+      [
+       8,
+       "a cool green shade"
+      ]
+     ],
+     [
+      [
+       8,
+       "in your head"
+      ],
+      [
+       9,
+       "For now the plan is humbler"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       7,
+       "you'd marked"
+      ],
+      [
+       8,
+       "you carried in your head"
+      ]
+     ],
+     [
+      [
+       7,
+       "something taller once"
+      ],
+      [
+       8,
+       "a cool green shade"
+      ]
+     ],
+     [
+      [
+       9,
+       "For now"
+      ]
+     ],
+     [
+      [
+       3,
+       "unhurried, certain"
+      ],
+      [
+       13,
+       "patient for your hands"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-10",
@@ -179,7 +265,81 @@
     "The order follows from what the lines showed.",
     "Read aloud, the last line sounds louder than the rest."
    ],
-   "keep": "Earn the order with stillness first."
+   "keep": "Earn the order with stillness first.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The fog came down the hillside overnight"
+      ],
+      [
+       2,
+       "and lay in the low field"
+      ],
+      [
+       10,
+       "Now the cold air stands clean"
+      ]
+     ],
+     [
+      [
+       12,
+       "the whole year drawn in bars"
+      ],
+      [
+       13,
+       "the light's coming up now"
+      ]
+     ],
+     [
+      [
+       14,
+       "up!"
+      ]
+     ],
+     [
+      [
+       14,
+       "So"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       5,
+       "Wind took the maples next"
+      ],
+      [
+       11,
+       "named, shelved, and still"
+      ]
+     ],
+     [
+      [
+       14,
+       "So — up!"
+      ]
+     ],
+     [
+      [
+       13,
+       "sorted and holding its place"
+      ],
+      [
+       14,
+       "up!"
+      ]
+     ],
+     [
+      [
+       14,
+       "So — up!"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-11",
@@ -268,7 +428,81 @@
     "No line names an emotion.",
     "One detail shows the object has been used."
    ],
-   "keep": "Hand them the thing, not the feeling."
+   "keep": "Hand them the thing, not the feeling.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The axe stands leaned against the block"
+      ]
+     ],
+     [
+      [
+       2,
+       "handle cold"
+      ],
+      [
+       5,
+       "that honest pull"
+      ]
+     ],
+     [
+      [
+       6,
+       "asks for nothing but an even swing"
+      ],
+      [
+       8,
+       "plenty that is only work"
+      ]
+     ],
+     [
+      [
+       2,
+       "exactly as you left it"
+      ],
+      [
+       7,
+       "split wood stacked"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "The axe"
+      ],
+      [
+       3,
+       "the bit gone dark"
+      ]
+     ],
+     [
+      [
+       4,
+       "the weight of it before you lift"
+      ],
+      [
+       5,
+       "settles in the shoulder"
+      ]
+     ],
+     [
+      [
+       13,
+       "your hands feel rested, ready"
+      ]
+     ],
+     [
+      [
+       2,
+       "as you left it"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-12",
@@ -353,7 +587,77 @@
     "The last picture leans toward the turn.",
     "The turn line is short."
    ],
-   "keep": "Pictures first. Then change the job."
+   "keep": "Pictures first. Then change the job.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "Breath comes first"
+      ],
+      [
+       4,
+       "a stone lies settled in a field"
+      ]
+     ],
+     [
+      [
+       11,
+       "when your feet swing down to meet it"
+      ],
+      [
+       12,
+       "boards you know by heart"
+      ]
+     ],
+     [
+      [
+       14,
+       "So — up!"
+      ]
+     ],
+     [
+      [
+       13,
+       "just waiting for your feet"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       14,
+       "So — up!"
+      ]
+     ],
+     [
+      [
+       8,
+       "the cool edge of the room"
+      ],
+      [
+       9,
+       "the smell of it like apples"
+      ]
+     ],
+     [
+      [
+       12,
+       "their grain, their give"
+      ],
+      [
+       13,
+       "warming the floor where you'll stand"
+      ]
+     ],
+     [
+      [
+       14,
+       "So — up!"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-13",
@@ -444,7 +748,93 @@
     "Read aloud, the pauses fall where you want them.",
     "The last words, read alone, still tell the story."
    ],
-   "keep": "The last word in a line weighs most."
+   "keep": "The last word in a line weighs most.",
+   "links": {
+    "steps": [
+     [
+      [
+       14,
+       "There are seeds waiting to be tucked"
+      ]
+     ],
+     [
+      [
+       3,
+       "haven't spent"
+      ],
+      [
+       13,
+       "hands, not hope"
+      ]
+     ],
+     [
+      [
+       9,
+       "gives you back the hills"
+      ],
+      [
+       10,
+       "half-turned, half-stubborn"
+      ]
+     ],
+     [
+      [
+       8,
+       "waits for you"
+      ],
+      [
+       12,
+       "a list half-kept"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       10,
+       "neither one nor other"
+      ],
+      [
+       11,
+       "the shape of most honest work"
+      ]
+     ],
+     [
+      [
+       7,
+       "a debt you've chosen not to pay"
+      ],
+      [
+       8,
+       "sits quiet in a drawer"
+      ]
+     ],
+     [
+      [
+       9,
+       "You stand."
+      ],
+      [
+       13,
+       "counts on hands, not hope"
+      ]
+     ],
+     [
+      [
+       1,
+       "caught between its colors"
+      ],
+      [
+       4,
+       "can't settle what it is"
+      ],
+      [
+       5,
+       "leans close each night"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-14",
@@ -532,7 +922,53 @@
     "No line sounds like a tongue twister.",
     "One sound pattern ties two or three words together."
    ],
-   "keep": "Say it aloud before you keep it."
+   "keep": "Say it aloud before you keep it.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       1,
+       "Woodsmoke sits low in the cold"
+      ],
+      [
+       10,
+       "a root to check"
+      ]
+     ],
+     [
+      [
+       3,
+       "apples somewhere soft"
+      ],
+      [
+       13,
+       "kettle's cold"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [],
+     [
+      [
+       8,
+       "the hills resolving slow"
+      ],
+      [
+       14,
+       "So — up!"
+      ]
+     ],
+     [],
+     [
+      [
+       2,
+       "gone brown and done"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-15",
@@ -620,7 +1056,93 @@
     "No is or was where an action could go.",
     "You can picture motion in every line."
    ],
-   "keep": "Let the verb do the lifting."
+   "keep": "Let the verb do the lifting.",
+   "links": {
+    "steps": [
+     [
+      [
+       9,
+       "The stove's gone cold"
+      ],
+      [
+       13,
+       "got that first cool bite"
+      ]
+     ],
+     [
+      [
+       1,
+       "A crow throws two rough notes"
+      ],
+      [
+       9,
+       "The floor will test your feet"
+      ]
+     ],
+     [
+      [
+       4,
+       "the gold of them come loose"
+      ],
+      [
+       5,
+       "drifting down to lie among the roots"
+      ]
+     ],
+     [
+      [
+       2,
+       "gets no answer back"
+      ],
+      [
+       10,
+       "a kettle waiting to be filled"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "A crow throws"
+      ],
+      [
+       9,
+       "test your feet"
+      ]
+     ],
+     [
+      [
+       1,
+       "two rough notes"
+      ],
+      [
+       13,
+       "that first cool bite"
+      ]
+     ],
+     [
+      [
+       10,
+       "But there's a kettle waiting"
+      ],
+      [
+       13,
+       "The air out there's got"
+      ]
+     ],
+     [
+      [
+       7,
+       "and stays still"
+      ],
+      [
+       8,
+       "counting the quiet cost"
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-10-15",

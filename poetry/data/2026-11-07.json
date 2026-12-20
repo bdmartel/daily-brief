@@ -83,7 +83,89 @@
     "Is the last change bigger than the first?",
     "Read aloud: does the end word land hard?"
    ],
-   "keep": "Same shape, new word, bigger each time."
+   "keep": "Same shape, new word, bigger each time.",
+   "links": {
+    "steps": [
+     [
+      [
+       6,
+       "the full sack from the hollow"
+      ],
+      [
+       6,
+       "the sound board from the split"
+      ]
+     ],
+     [
+      [
+       5,
+       "the true from the false"
+      ]
+     ],
+     [
+      [
+       9,
+       "a yes you can lean"
+      ],
+      [
+       9,
+       "a no that holds"
+      ]
+     ],
+     [
+      [
+       7,
+       "the clean pull of a latch"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       5,
+       "the true from the false"
+      ],
+      [
+       6,
+       "the full sack from the hollow"
+      ],
+      [
+       6,
+       "the sound board from the split"
+      ]
+     ],
+     [
+      [
+       6,
+       "the full sack from the hollow"
+      ],
+      [
+       6,
+       "the sound board from the split"
+      ]
+     ],
+     [
+      [
+       5,
+       "the true from the false"
+      ],
+      [
+       9,
+       "a no that holds"
+      ]
+     ],
+     [
+      [
+       9,
+       "a no that holds"
+      ],
+      [
+       7,
+       "that's been kept honest"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-02",
@@ -168,7 +250,93 @@
     "Is there one place where time holds still?",
     "Is the last line also the last action?"
    ],
-   "keep": "One action per line, in order."
+   "keep": "One action per line, in order.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "A jay comes down hard"
+      ],
+      [
+       2,
+       "works a seed"
+      ],
+      [
+       11,
+       "the jay lifts off"
+      ]
+     ],
+     [
+      [
+       3,
+       "turns it, drops it, swears"
+      ],
+      [
+       10,
+       "goes bright all at once"
+      ]
+     ],
+     [
+      [
+       7,
+       "There's a lesson in it"
+      ],
+      [
+       10,
+       "Now the frost on the rails"
+      ]
+     ],
+     [
+      [
+       4,
+       "tries again from a different angle"
+      ],
+      [
+       12,
+       "you're already stamping warmth"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "comes down hard to the split-rail post"
+      ],
+      [
+       4,
+       "tries again from a different angle"
+      ]
+     ],
+     [
+      [
+       1,
+       "A jay comes down hard"
+      ],
+      [
+       11,
+       "the jay lifts off"
+      ]
+     ],
+     [
+      [
+       7,
+       "There's a lesson in it"
+      ],
+      [
+       9,
+       "the morning asks only"
+      ]
+     ],
+     [
+      [
+       12,
+       "stamping warmth back into your boots"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-03",
@@ -256,7 +424,75 @@
     "Is there a verb pointing backward, like came or gone?",
     "Did you cut every warm-up line?"
    ],
-   "keep": "Start after it happened."
+   "keep": "Start after it happened.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The fog came down overnight"
+      ],
+      [
+       8,
+       "The rain's gone east"
+      ]
+     ],
+     [
+      [
+       1,
+       "hasn't left"
+      ],
+      [
+       8,
+       "left everything dark and sure"
+      ]
+     ],
+     [
+      [
+       2,
+       "it lies along the low field"
+      ]
+     ],
+     [
+      [
+       5,
+       "watch a gust walk through"
+      ],
+      [
+       6,
+       "each branch taking its turn"
+      ],
+      [
+       12,
+       "a boot across the sill"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "and hasn't left"
+      ]
+     ],
+     [
+      [
+       1,
+       "came down overnight"
+      ],
+      [
+       8,
+       "gone east"
+      ]
+     ],
+     [
+      [
+       1,
+       "The fog came down overnight"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-04",
@@ -339,7 +575,79 @@
     "Did you cut every word naming a feeling?",
     "Could a stranger guess the mood from the facts?"
    ],
-   "keep": "Show the cup. Never say tired."
+   "keep": "Show the cup. Never say tired.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The coffee cup you set down"
+      ]
+     ],
+     [
+      [
+       2,
+       "a cold ring in the bottom"
+      ],
+      [
+       3,
+       "the spoon gone dull beside it"
+      ],
+      [
+       2,
+       "is right there still"
+      ]
+     ],
+     [
+      [
+       6,
+       "the long math of strangers"
+      ],
+      [
+       6,
+       "names stacked against names"
+      ]
+     ],
+     [
+      [
+       8,
+       "one fence that needs its wire"
+      ],
+      [
+       9,
+       "one bucket, one boot"
+      ],
+      [
+       11,
+       "the hills resolving back into themselves"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "The coffee cup"
+      ]
+     ],
+     [
+      [
+       4,
+       "a thing he settled"
+      ]
+     ],
+     [
+      [
+       2,
+       "a cold ring in the bottom"
+      ],
+      [
+       3,
+       "the spoon gone dull beside it"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-05",
@@ -429,7 +737,77 @@
     "Would the turn line feel true without explanation?",
     "Does a plain thing come after the turn?"
    ],
-   "keep": "Earn the meaning. Say it once."
+   "keep": "Earn the meaning. Say it once.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "the long pull of it"
+      ],
+      [
+       2,
+       "the chest filling like a bucket"
+      ],
+      [
+       6,
+       "finding the plank floor cold"
+      ]
+     ],
+     [
+      [
+       10,
+       "the day asks plainer things"
+      ]
+     ],
+     [
+      [
+       9,
+       "No column waits out here"
+      ]
+     ],
+     [
+      [
+       11,
+       "Pale light now at the sill"
+      ],
+      [
+       12,
+       "its gray hand flat across the hills"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       3,
+       "the honest weight of you pressed down"
+      ],
+      [
+       5,
+       "Warmth under the blanket"
+      ]
+     ],
+     [
+      [
+       9,
+       "No column waits out here"
+      ]
+     ],
+     [
+      [
+       10,
+       "the day asks plainer things"
+      ]
+     ],
+     [
+      [
+       11,
+       "the frost drawn thin"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-06",
@@ -518,7 +896,74 @@
     "Do the key words start lines, not hide mid-line?",
     "Read aloud: does each pause have a reason?"
    ],
-   "keep": "Break just before the word that matters."
+   "keep": "Break just before the word that matters.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       4,
+       "asking to be lifted true"
+      ],
+      [
+       10,
+       "soft and bead and run"
+      ]
+     ],
+     [
+      [
+       3,
+       "just a thing"
+      ],
+      [
+       9,
+       "will go"
+      ]
+     ],
+     [
+      [
+       11,
+       "animals that know"
+      ],
+      [
+       12,
+       "your step before the door"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       9,
+       "will go"
+      ],
+      [
+       10,
+       "soft and bead and run"
+      ]
+     ],
+     [
+      [
+       4,
+       "asking to be lifted true"
+      ],
+      [
+       12,
+       "your step before the door"
+      ]
+     ],
+     [
+      [
+       3,
+       "just a thing"
+      ],
+      [
+       11,
+       "animals that know"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-07",
@@ -606,7 +1051,67 @@
     "Is any line a tongue twister? Thin it.",
     "Do the sounds fall on words that matter?"
    ],
-   "keep": "Say it out loud. Trust your mouth."
+   "keep": "Say it out loud. Trust your mouth.",
+   "links": {
+    "steps": [
+     [
+      [
+       11,
+       "a phone will buzz"
+      ],
+      [
+       9,
+       "the kettle waits"
+      ]
+     ],
+     [
+      [
+       6,
+       "sharp at the window-crack"
+      ]
+     ],
+     [
+      [
+       1,
+       "The cold has a smell"
+      ],
+      [
+       1,
+       "before it has a shape"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [],
+     [
+      [
+       11,
+       "a phone will buzz"
+      ],
+      [
+       6,
+       "sharp at the window-crack"
+      ]
+     ],
+     [
+      [
+       6,
+       "where the sash won't seat"
+      ]
+     ],
+     [
+      [
+       1,
+       "a smell before it has a shape"
+      ],
+      [
+       9,
+       "the kettle waits"
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-11-07",

@@ -90,7 +90,101 @@
     "With the last line covered, the pictures still lean toward it.",
     "The turn is one plain sentence, not a speech."
    ],
-   "keep": "Show long, then say it once."
+   "keep": "Show long, then say it once.",
+   "links": {
+    "steps": [
+     [
+      [
+       2,
+       "two frayed ends worked"
+      ],
+      [
+       8,
+       "The chickadees are still here"
+      ],
+      [
+       10,
+       "clustered close in the dark"
+      ],
+      [
+       13,
+       "Steam off the kettle."
+      ]
+     ],
+     [
+      [
+       15,
+       "morning's where the finding happens."
+      ]
+     ],
+     [
+      [
+       13,
+       "The house keeps what you've gathered."
+      ],
+      [
+       15,
+       "Get in on it."
+      ]
+     ],
+     [
+      [
+       1,
+       "A name scratched soft"
+      ],
+      [
+       5,
+       "the long undoing"
+      ],
+      [
+       6,
+       "the patient teasing-out"
+      ],
+      [
+       14,
+       "a voice on a tape"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       9,
+       "working the seed-heads"
+      ],
+      [
+       11,
+       "shivering warmth into the center"
+      ],
+      [
+       12,
+       "holding their own against the cold"
+      ]
+     ],
+     [
+      [
+       15,
+       "morning's where the finding happens."
+      ]
+     ],
+     [
+      [
+       7,
+       "of strands somebody knotted shut"
+      ],
+      [
+       14,
+       "a cake someone meant to leave you"
+      ]
+     ],
+     [
+      [
+       15,
+       "Get in on it."
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-30",
@@ -180,7 +274,75 @@
     "Read aloud, the blank line feels like a real pause.",
     "No break is there only for looks."
    ],
-   "keep": "Break where you want them to wait."
+   "keep": "Break where you want them to wait.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The hills keep their fog"
+      ],
+      [
+       3,
+       "You only have to be here."
+      ]
+     ],
+     [
+      [
+       1,
+       "like a held breath"
+      ],
+      [
+       2,
+       "tests the air and decides"
+      ]
+     ],
+     [
+      [
+       2,
+       "decides it's worth it"
+      ],
+      [
+       3,
+       "You don't have to be ready."
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "like a held breath"
+      ],
+      [
+       4,
+       "is still becoming"
+      ]
+     ],
+     [
+      [
+       2,
+       "Somewhere the first bird"
+      ],
+      [
+       3,
+       "You don't have to be ready."
+      ]
+     ],
+     [
+      [
+       2,
+       "decides it's worth it"
+      ],
+      [
+       3,
+       "You only have to be here."
+      ]
+     ],
+     []
+    ]
+   }
   },
   {
    "morning": "2026-12-01",
@@ -269,7 +431,84 @@
     "No line sounds like a tongue twister.",
     "The words still make plain sense without the sound."
    ],
-   "keep": "Say every line out loud."
+   "keep": "Say every line out loud.",
+   "links": {
+    "steps": [
+     [
+      [
+       4,
+       "the honest fact of its planks"
+      ],
+      [
+       6,
+       "that small nasal yank it makes"
+      ]
+     ],
+     [
+      [
+       5,
+       "a nuthatch works the trunk headfirst"
+      ],
+      [
+       9,
+       "set face-down to take the heat slow"
+      ],
+      [
+       10,
+       "The ridge stands bare and plain"
+      ]
+     ],
+     [
+      [
+       1,
+       "Put the kettle on"
+      ],
+      [
+       8,
+       "apples gone soft-sweet"
+      ],
+      [
+       10,
+       "the oaks still rusted and holding"
+      ]
+     ],
+     [
+      [
+       14,
+       "pour the coffee"
+      ]
+     ]
+    ],
+    "checks": [
+     [],
+     [
+      [
+       9,
+       "to take the heat slow"
+      ],
+      [
+       7,
+       "in their steady twos"
+      ]
+     ],
+     [
+      [
+       12,
+       "a thing you can lay a hand to"
+      ]
+     ],
+     [
+      [
+       8,
+       "There's cabbage still firm in the cellar"
+      ],
+      [
+       14,
+       "go stand in front of it"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-02",
@@ -358,7 +597,85 @@
     "No line stacks two adjectives before one noun.",
     "Read aloud, you can picture each thing moving."
    ],
-   "keep": "Show what it does, not what it is."
+   "keep": "Show what it does, not what it is.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "one flat reach of it"
+      ],
+      [
+       4,
+       "A single cloud hung low"
+      ]
+     ],
+     [
+      [
+       7,
+       "the ground gone soft"
+      ],
+      [
+       5,
+       "against the cooling turn"
+      ]
+     ],
+     [
+      [
+       9,
+       "the sun quits its leaning"
+      ],
+      [
+       11,
+       "the one green that holds a wall"
+      ]
+     ],
+     [
+      [
+       13,
+       "Birch and berry, slate and green"
+      ],
+      [
+       3,
+       "so he settles for slate"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       6,
+       "came and went"
+      ],
+      [
+       10,
+       "fitting other people's rooms"
+      ],
+      [
+       14,
+       "Go turn some of it loose."
+      ]
+     ],
+     [
+      [
+       4,
+       "going nowhere, holding"
+      ]
+     ],
+     [
+      [
+       9,
+       "the long walk back"
+      ]
+     ],
+     [
+      [
+       12,
+       "the pale comes honest"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-03",
@@ -447,7 +764,72 @@
     "The word should appears nowhere.",
     "Read aloud, you could be anyone standing in that barn."
    ],
-   "keep": "Give you something to do."
+   "keep": "Give you something to do.",
+   "links": {
+    "steps": [
+     [
+      [
+       3,
+       "the kindling you split thin"
+      ]
+     ],
+     [
+      [
+       6,
+       "and you feed it"
+      ],
+      [
+       12,
+       "the day you'll build"
+      ]
+     ],
+     [
+      [
+       7,
+       "slow, and watching, hands near"
+      ],
+      [
+       16,
+       "Rise and go see."
+      ]
+     ],
+     [
+      [
+       15,
+       "by standing in it"
+      ],
+      [
+       14,
+       "a thing you can stand inside of"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "Match in the dark"
+      ],
+      [
+       3,
+       "the flame cupped low"
+      ]
+     ],
+     [
+      [
+       9,
+       "Out the window the sky's been swept"
+      ]
+     ],
+     [],
+     [
+      [
+       6,
+       "the way a man feeds anything"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-04",
@@ -532,7 +914,84 @@
     "A stranger reading it would feel curious, not lost.",
     "The title does not give the answer away."
    ],
-   "keep": "Make them wait, but leave a trail."
+   "keep": "Make them wait, but leave a trail.",
+   "links": {
+    "steps": [
+     [
+      [
+       13,
+       "There's a bench out there now"
+      ]
+     ],
+     [
+      [
+       12,
+       "a thing you built to last"
+      ],
+      [
+       7,
+       "the hands want their own plain work"
+      ]
+     ],
+     [
+      [
+       1,
+       "The green a paint chip holds"
+      ],
+      [
+       4,
+       "the color sits right"
+      ],
+      [
+       12,
+       "the deep still green"
+      ]
+     ],
+     [
+      [
+       13,
+       "the color of deep green pines"
+      ],
+      [
+       14,
+       "go sit in the morning you made"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       13,
+       "a bench out there"
+      ],
+      [
+       12,
+       "a thing you built"
+      ]
+     ],
+     [
+      [
+       9,
+       "needles holding green"
+      ],
+      [
+       10,
+       "a color that doesn't argue"
+      ]
+     ],
+     [
+      [
+       4,
+       "until a name comes clean"
+      ],
+      [
+       11,
+       "finds it there, unchanged"
+      ]
+     ],
+     []
+    ]
+   }
   },
   {
    "morning": "2026-12-05",
@@ -622,7 +1081,72 @@
     "The final object is specific, not general.",
     "Read aloud, the poem feels finished without a moral."
    ],
-   "keep": "End on a thing, then stop."
+   "keep": "End on a thing, then stop.",
+   "links": {
+    "steps": [
+     [
+      [
+       12,
+       "But the cab is warm now"
+      ],
+      [
+       12,
+       "the day in front of you plain"
+      ]
+     ],
+     [
+      [
+       13,
+       "with your own two hands"
+      ],
+      [
+       13,
+       "that's reason enough"
+      ]
+     ],
+     [
+      [
+       13,
+       "A warm pan, a sharp knife"
+      ],
+      [
+       2,
+       "ferns of it the night drew"
+      ]
+     ],
+     [
+      [
+       7,
+       "then runnels, then clear"
+      ],
+      [
+       4,
+       "white breath at the tailpipe"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       13,
+       "a sharp knife"
+      ]
+     ],
+     [
+      [
+       13,
+       "that's reason enough"
+      ]
+     ],
+     [
+      [
+       13,
+       "A warm pan"
+      ]
+     ],
+     []
+    ]
+   }
   }
  ],
  "end": "2026-12-05",

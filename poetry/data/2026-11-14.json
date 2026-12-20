@@ -89,7 +89,100 @@
     "Each verb names one exact action",
     "Read alone, the verbs tell the story"
    ],
-   "keep": "Let the verb do the work."
+   "keep": "Let the verb do the work.",
+   "links": {
+    "steps": [
+     [
+      [
+       12,
+       "The coffee's still where you left it"
+      ],
+      [
+       11,
+       "Downstairs the stove's gone low"
+      ]
+     ],
+     [
+      [
+       8,
+       "Frost has laid"
+      ],
+      [
+       10,
+       "The floor is cold."
+      ],
+      [
+       12,
+       "the quiet's still yours"
+      ]
+     ],
+     [
+      [
+       2,
+       "dragging its voice"
+      ],
+      [
+       3,
+       "pulled over gravel"
+      ],
+      [
+       5,
+       "steadies someone's hand"
+      ]
+     ],
+     [
+      [
+       1,
+       "A crow goes over"
+      ],
+      [
+       4,
+       "You lie there counting"
+      ],
+      [
+       13,
+       "So — up!"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       10,
+       "The floor is cold."
+      ],
+      [
+       8,
+       "Frost has laid"
+      ]
+     ],
+     [],
+     [
+      [
+       2,
+       "dragging its voice"
+      ],
+      [
+       5,
+       "steadies someone's hand"
+      ]
+     ],
+     [
+      [
+       1,
+       "A crow goes over"
+      ],
+      [
+       4,
+       "You lie there counting"
+      ],
+      [
+       13,
+       "So — up!"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-09",
@@ -178,7 +271,80 @@
     "No you should or you must",
     "Only the last line gives an order"
    ],
-   "keep": "Put the work in their hands."
+   "keep": "Put the work in their hands.",
+   "links": {
+    "steps": [
+     [
+      [
+       4,
+       "You've carried this bucket"
+      ],
+      [
+       12,
+       "the water you've hauled"
+      ]
+     ],
+     [
+      [
+       6,
+       "a weight you've made peace with"
+      ],
+      [
+       9,
+       "waits on you"
+      ],
+      [
+       10,
+       "the figures you tallied"
+      ]
+     ],
+     [
+      [
+       1,
+       "the shape of your thumb"
+      ],
+      [
+       2,
+       "cold iron that gives"
+      ]
+     ],
+     [
+      [
+       14,
+       "go meet it while it's still new."
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       3,
+       "and the door swings out"
+      ],
+      [
+       7,
+       "a thousand plain mornings"
+      ],
+      [
+       8,
+       "The barn breathes its warm animal dark."
+      ]
+     ],
+     [
+      [
+       1,
+       "your thumb"
+      ]
+     ],
+     [],
+     [
+      [
+       14,
+       "go meet it while it's still new."
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-10",
@@ -267,7 +433,88 @@
     "No fog words like somehow or a certain feeling",
     "At least one line points straight at the gap"
    ],
-   "keep": "Leave one thing out. Name the rest."
+   "keep": "Leave one thing out. Name the rest.",
+   "links": {
+    "steps": [
+     [
+      [
+       10,
+       "counting what the day asks"
+      ],
+      [
+       11,
+       "the long list"
+      ]
+     ],
+     [
+      [
+       2,
+       "the frost-stiff field"
+      ],
+      [
+       5,
+       "turning each cold clod"
+      ],
+      [
+       10,
+       "You stand in the doorway"
+      ]
+     ],
+     [
+      [
+       13,
+       "good work with your name on it"
+      ],
+      [
+       14,
+       "go put your hands to it."
+      ]
+     ],
+     [
+      [
+       11,
+       "only shortens by the hand"
+      ],
+      [
+       12,
+       "and it is willing"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       10,
+       "counting what the day asks"
+      ],
+      [
+       11,
+       "the long list"
+      ]
+     ],
+     [
+      [
+       2,
+       "lands heavy on the frost-stiff field"
+      ],
+      [
+       5,
+       "turning each cold clod"
+      ]
+     ],
+     [],
+     [
+      [
+       13,
+       "There's good work with your name on it"
+      ],
+      [
+       14,
+       "rise and go put your hands to it."
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-11",
@@ -351,7 +598,59 @@
     "No order or advice at the end",
     "The final object comes from your own garden"
    ],
-   "keep": "End on a thing, not a thought."
+   "keep": "End on a thing, not a thought.",
+   "links": {
+    "steps": [
+     [
+      [
+       10,
+       "the ledger squared"
+      ],
+      [
+       12,
+       "The day's already leaning toward you—"
+      ]
+     ],
+     [
+      [
+       13,
+       "get out there and let it."
+      ]
+     ],
+     [
+      [
+       11,
+       "a coal banked for Friday"
+      ],
+      [
+       9,
+       "the brush set down for the year"
+      ]
+     ],
+     [
+      [
+       13,
+       "get out there"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       13,
+       "get out there and let it."
+      ]
+     ],
+     [],
+     [
+      [
+       13,
+       "get out there"
+      ]
+     ],
+     []
+    ]
+   }
   },
   {
    "morning": "2026-11-12",
@@ -435,7 +734,69 @@
     "The large thing sits inside an object",
     "The last line returns to something close"
    ],
-   "keep": "Let a small thing hold a big one."
+   "keep": "Let a small thing hold a big one.",
+   "links": {
+    "steps": [
+     [
+      [
+       4,
+       "the row of jars catches the window"
+      ],
+      [
+       5,
+       "each one numbered now"
+      ]
+     ],
+     [
+      [
+       6,
+       "the summer made you earn"
+      ],
+      [
+       9,
+       "A long day leans"
+      ]
+     ],
+     [
+      [
+       6,
+       "glass holding"
+      ]
+     ],
+     [
+      [
+       12,
+       "a line waiting in your hands today"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       4,
+       "the row of jars"
+      ]
+     ],
+     [
+      [
+       6,
+       "what the summer made you earn"
+      ]
+     ],
+     [
+      [
+       6,
+       "glass holding what the summer"
+      ]
+     ],
+     [
+      [
+       13,
+       "rise, and go set it flowing."
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-13",
@@ -519,7 +880,89 @@
     "At least three lines sit between them",
     "No other words repeat by accident"
    ],
-   "keep": "Repeat the word. Change what it does."
+   "keep": "Repeat the word. Change what it does.",
+   "links": {
+    "steps": [
+     [
+      [
+       3,
+       "the house holding its own cold"
+      ]
+     ],
+     [
+      [
+       10,
+       "bare trees holding their posts"
+      ]
+     ],
+     [
+      [
+       3,
+       "and the house holding"
+      ],
+      [
+       10,
+       "bare trees holding"
+      ]
+     ],
+     [
+      [
+       3,
+       "around your sleep"
+      ],
+      [
+       10,
+       "against the hard of the season"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       3,
+       "holding its own cold"
+      ],
+      [
+       10,
+       "holding their posts"
+      ]
+     ],
+     [
+      [
+       10,
+       "bare trees holding their posts"
+      ]
+     ],
+     [
+      [
+       3,
+       "the house holding"
+      ],
+      [
+       10,
+       "bare trees holding"
+      ]
+     ],
+     [
+      [
+       1,
+       "the slow pull of it"
+      ],
+      [
+       13,
+       "pull on your boots"
+      ],
+      [
+       11,
+       "You stand, and the day stands"
+      ],
+      [
+       4,
+       "a thing finds its level"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-14",
@@ -608,7 +1051,92 @@
     "One time word breaks the stillness",
     "The poem ends within two lines of the break"
    ],
-   "keep": "Hold still first. Then move once."
+   "keep": "Hold still first. Then move once.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The barn door hangs"
+      ],
+      [
+       3,
+       "a thing waits"
+      ],
+      [
+       4,
+       "the hills sit patient"
+      ]
+     ],
+     [
+      [
+       2,
+       "swung to the day"
+      ],
+      [
+       6,
+       "fussing a small thing to its finish"
+      ],
+      [
+       8,
+       "turning it under the lamp"
+      ]
+     ],
+     [
+      [
+       11,
+       "Now"
+      ]
+     ],
+     [
+      [
+       11,
+       "the pale is firming into something like light"
+      ],
+      [
+       14,
+       "go put your own hands on it."
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "hangs on its hinge"
+      ],
+      [
+       4,
+       "sit patient"
+      ],
+      [
+       5,
+       "holding the gray"
+      ]
+     ],
+     [],
+     [
+      [
+       11,
+       "Now the pale"
+      ],
+      [
+       13,
+       "is close now"
+      ]
+     ],
+     [
+      [
+       11,
+       "Now the pale is firming"
+      ],
+      [
+       14,
+       "go put your own hands on it."
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-11-14",

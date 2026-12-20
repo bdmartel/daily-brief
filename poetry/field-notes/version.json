@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "pulled": "2026-12-19T19:34",
+ "files": {
+  "field-notes.css": "a33274e42a266205027e4a5d2cd36507402a227de00d640749024803a772438c",
+  "field-notes.js": "629caad597bf38a3cea33fda9851fd2ae08f7b90a0623fabeff9ae6586fb694a",
+  "example.html": "eac192916c279188d73ee07a6f9b54283a8384ae24e36c44ef586644727d9acf",
+  "SPEC.md": "44df104764ab20030de0b2b54456f5a99bedd24a26ecee7ea03a03671148b74f",
+  "plates/exit.webp": "7a93ce43e84c9a22ab75b63a9cfcc7953ca5ecdba313f13ec35a8f9d008c988c",
+  "plates/line-breaks.webp": "d6d322c823bcc118322b3c6c0a27bb8c17bbb70eba749716438a5f1b85ceea63",
+  "plates/mid-action.webp": "385cc35f05c33c387b11b00aec4648b0d34bc7d3a3cc881495ca92f87309af50",
+  "plates/plain-object.webp": "e025dc6df6de6048a569e21d5190c5610a7efe02f9d2ff32734b1d9769676f33",
+  "plates/repetition.webp": "c9f2e6d070ff79d7f63e8c1ff37a22267b3820ee444069692d05810633706cc6",
+  "plates/scale.webp": "67bdcd10fd6743aab720ec06804e23018235a2d66590d210f778f6153c850ec8",
+  "plates/second-person.webp": "a83d2093f4f73324b8994bf05f18f10366d3c2b54226148a1b124e62ffa35d70",
+  "plates/sound.webp": "f28c9161707c737bc475f7427417992a8dd0ef6e18832f2b78bb12b35a74bff6",
+  "plates/time.webp": "ed421dbe2e803139cf522e3375fd5ec86e0d1a4633b95e99a6de332f26c83603",
+  "plates/turn.webp": "49ea33e521b3f40c399df29d48500934be12f94095427b9f82472cc3377e7d9c",
+  "plates/verbs.webp": "43fdeef34b0545b94b02935240ad527ce74deccd2baa27dbef12e959b4f06b8d",
+  "plates/withholding.webp": "bba2d01330e2d5e7fd7e4aa969ea39f2005789fa3eaf0f364619a7a1564c982f"
+ }
+}

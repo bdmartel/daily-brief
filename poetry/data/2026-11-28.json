@@ -90,7 +90,84 @@
     "Can a reader guess something without being told?",
     "Did you cut every line that explains?"
    ],
-   "keep": "Say everything except the one thing."
+   "keep": "Say everything except the one thing.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       13,
+       "think of her"
+      ],
+      [
+       14,
+       "the ache she's carrying"
+      ]
+     ],
+     [
+      [
+       7,
+       "somewhere to be by four"
+      ],
+      [
+       15,
+       "counting the hours till you turn up"
+      ]
+     ],
+     [
+      [
+       14,
+       "small and real as weather"
+      ],
+      [
+       6,
+       "You butter it standing up, no plate"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       13,
+       "think of her"
+      ],
+      [
+       14,
+       "the ache she's carrying"
+      ]
+     ],
+     [
+      [
+       3,
+       "the heel end, going dry"
+      ],
+      [
+       4,
+       "the black pan"
+      ],
+      [
+       5,
+       "yesterday's fat still remembers heat"
+      ]
+     ],
+     [
+      [
+       7,
+       "somewhere to be by four"
+      ],
+      [
+       14,
+       "small and real as weather"
+      ]
+     ],
+     [
+      [
+       15,
+       "a little under the weather"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-23",
@@ -179,7 +256,67 @@
     "Did you cut any line that explains the poem?",
     "Is a body moving at the end?"
    ],
-   "keep": "End on a hand, not a moral."
+   "keep": "End on a hand, not a moral.",
+   "links": {
+    "steps": [
+     [
+      [
+       12,
+       "not made by what you've stored"
+      ],
+      [
+       13,
+       "There's something good to go gather today"
+      ]
+     ],
+     [
+      [
+       11,
+       "You pull the one jar close"
+      ],
+      [
+       11,
+       "thumb its rim"
+      ]
+     ],
+     [
+      [
+       14,
+       "pull on your boots"
+      ]
+     ],
+     [
+      [
+       14,
+       "go find it fresh"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       14,
+       "pull on your boots"
+      ]
+     ],
+     [
+      [
+       12,
+       "not made by what you've stored"
+      ]
+     ],
+     [
+      [
+       14,
+       "pull on your boots"
+      ],
+      [
+       11,
+       "thumb its rim"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-24",
@@ -268,7 +405,101 @@
     "Did you switch sizes more than once?",
     "Does the poem land small?"
    ],
-   "keep": "Go close, go wide, come home."
+   "keep": "Go close, go wide, come home.",
+   "links": {
+    "steps": [
+     [
+      [
+       8,
+       "a skin of ice"
+      ],
+      [
+       11,
+       "people grieving"
+      ]
+     ],
+     [
+      [
+       2,
+       "the catch of the latch"
+      ],
+      [
+       3,
+       "turning three times in her straw"
+      ]
+     ],
+     [
+      [
+       5,
+       "one paw up"
+      ],
+      [
+       5,
+       "reading the wind off the northwest"
+      ],
+      [
+       6,
+       "held the ground dry a whole month"
+      ]
+     ],
+     [
+      [
+       12,
+       "somebody else's sorrow"
+      ],
+      [
+       14,
+       "the fire fed"
+      ],
+      [
+       14,
+       "the kettle on"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       9,
+       "thin as a held breath"
+      ],
+      [
+       2,
+       "the catch of the latch"
+      ]
+     ],
+     [
+      [
+       6,
+       "a whole month now"
+      ],
+      [
+       11,
+       "people grieving"
+      ]
+     ],
+     [
+      [
+       8,
+       "a skin of ice"
+      ],
+      [
+       10,
+       "Tomorrow the house fills"
+      ],
+      [
+       14,
+       "the kettle on"
+      ]
+     ],
+     [
+      [
+       14,
+       "the dog let out, the kettle on"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-25",
@@ -352,7 +583,79 @@
     "Are several lines between the two uses?",
     "Does the second use touch a different thing?"
    ],
-   "keep": "Same word, new job."
+   "keep": "Same word, new job.",
+   "links": {
+    "steps": [
+     [
+      [
+       5,
+       "the house still holding"
+      ]
+     ],
+     [
+      [
+       6,
+       "its one lit stove, its ember banked"
+      ]
+     ],
+     [
+      [
+       7,
+       "the full moon's going down"
+      ],
+      [
+       8,
+       "a coin laid flat on the dark"
+      ],
+      [
+       11,
+       "seed to go in the cleared strip"
+      ]
+     ],
+     [
+      [
+       14,
+       "go make one that holds"
+      ],
+      [
+       13,
+       "whatever mark you give it"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       5,
+       "still holding"
+      ],
+      [
+       14,
+       "one that holds"
+      ]
+     ],
+     [
+      [
+       5,
+       "the house still holding"
+      ],
+      [
+       14,
+       "go make one that holds"
+      ]
+     ],
+     [
+      [
+       13,
+       "whatever mark you give it"
+      ],
+      [
+       14,
+       "one that holds"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-26",
@@ -441,7 +744,83 @@
     "Can you point to the exact line where it turns?",
     "Does the opening read differently after the turn?"
    ],
-   "keep": "Look first. Turn late."
+   "keep": "Look first. Turn late.",
+   "links": {
+    "steps": [
+     [
+      [
+       2,
+       "one dark fold, then the next"
+      ],
+      [
+       4,
+       "A dog three farms over"
+      ],
+      [
+       6,
+       "hanging rust-brown and rattling"
+      ],
+      [
+       7,
+       "the maples stand already stripped"
+      ]
+     ],
+     [
+      [
+       11,
+       "thrift can be a stinginess"
+      ]
+     ],
+     [
+      [
+       10,
+       "and was told: more"
+      ],
+      [
+       11,
+       "You learned it late"
+      ]
+     ],
+     [
+      [
+       3,
+       "what's still left in the sack"
+      ],
+      [
+       6,
+       "slow to let loose"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "a ridge gives up its line"
+      ],
+      [
+       7,
+       "the maples stand already stripped and plain"
+      ]
+     ],
+     [
+      [
+       11,
+       "You learned it late"
+      ]
+     ],
+     [
+      [
+       2,
+       "the way a man counts"
+      ],
+      [
+       5,
+       "The oaks are the stubborn ones"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-27",
@@ -529,7 +908,70 @@
     "Did you cut every line that sets the scene?",
     "Is any backstory still explained? Cut it."
    ],
-   "keep": "Start where the work already is."
+   "keep": "Start where the work already is.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       2,
+       "has dropped its leaves and its keys"
+      ]
+     ],
+     [
+      [
+       1,
+       "The one ash left standing"
+      ]
+     ],
+     [
+      [
+       1,
+       "the stone wall"
+      ],
+      [
+       4,
+       "the oaks down the line"
+      ],
+      [
+       12,
+       "The pile out back"
+      ],
+      [
+       13,
+       "the first real cold"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "The one ash"
+      ]
+     ],
+     [
+      [
+       3,
+       "the way ash goes, sudden"
+      ]
+     ],
+     [
+      [
+       6,
+       "You know the feeling, a little"
+      ],
+      [
+       7,
+       "the tending ran on without you"
+      ],
+      [
+       9,
+       "the small accounts of care"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-28",
@@ -619,7 +1061,93 @@
     "Are there zero feeling words?",
     "Could a reader tell how you feel anyway?"
    ],
-   "keep": "Let the thing hold the feeling."
+   "keep": "Let the thing hold the feeling.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The jar of bitters"
+      ]
+     ],
+     [
+      [
+       1,
+       "stands on the sill"
+      ],
+      [
+       2,
+       "amber behind glass"
+      ],
+      [
+       2,
+       "the gentian and ginger"
+      ]
+     ],
+     [
+      [
+       4,
+       "You bought it for the throat"
+      ],
+      [
+       4,
+       "that clean burn"
+      ]
+     ],
+     [
+      [
+       3,
+       "gone to work in the dark"
+      ],
+      [
+       5,
+       "a man reaches for"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "The jar of bitters"
+      ],
+      [
+       14,
+       "coffee, a warm pan"
+      ]
+     ],
+     [
+      [
+       4,
+       "You bought it for the throat"
+      ]
+     ],
+     [
+      [
+       5,
+       "the cold gets honest"
+      ],
+      [
+       10,
+       "a little grace"
+      ]
+     ],
+     [
+      [
+       3,
+       "gone to work in the dark"
+      ],
+      [
+       11,
+       "tending the far ends of other lives"
+      ],
+      [
+       14,
+       "nobody to answer to"
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-11-28",

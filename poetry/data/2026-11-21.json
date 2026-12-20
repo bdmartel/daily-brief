@@ -83,7 +83,65 @@
     "Did you cut every line that only explains?",
     "Can a reader tell where and when by line four?"
    ],
-   "keep": "Start where the work already is."
+   "keep": "Start where the work already is.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       1,
+       "that resin smell"
+      ]
+     ],
+     [
+      [
+       1,
+       "Cold pine in the shop"
+      ]
+     ],
+     [
+      [
+       3,
+       "sawdust gone sweet"
+      ],
+      [
+       3,
+       "the unheated dark"
+      ],
+      [
+       4,
+       "the stove hasn't caught yet"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "that resin smell"
+      ],
+      [
+       1,
+       "Cold pine"
+      ]
+     ],
+     [],
+     [
+      [
+       1,
+       "in the shop"
+      ],
+      [
+       3,
+       "the unheated dark"
+      ],
+      [
+       4,
+       "the stove hasn't caught yet"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-16",
@@ -166,7 +224,57 @@
     "Did you cut every feeling word like sad or proud?",
     "Does a hand touch the object at least once?"
    ],
-   "keep": "Let the thing hold the feeling."
+   "keep": "Let the thing hold the feeling.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       3,
+       "the stiff boots by the door"
+      ]
+     ],
+     [
+      [
+       4,
+       "cold enough to ache the finger"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [
+      [
+       3,
+       "the stiff boots by the door"
+      ],
+      [
+       8,
+       "a bag set on a porch"
+      ]
+     ],
+     [
+      [
+       7,
+       "the small ache"
+      ],
+      [
+       8,
+       "it steadies you"
+      ]
+     ],
+     [
+      [
+       4,
+       "the finger that threads them"
+      ],
+      [
+       3,
+       "pulling on the stiff boots"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-17",
@@ -256,7 +364,71 @@
     "Does the turn reach back to something from the picture?",
     "Did you stop within two lines after the turn?"
    ],
-   "keep": "Earn the meaning, then say it once."
+   "keep": "Earn the meaning, then say it once.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "has worn smooth"
+      ],
+      [
+       2,
+       "iron gone the color"
+      ],
+      [
+       5,
+       "the kindling laid crosswise"
+      ]
+     ],
+     [],
+     [
+      [
+       6,
+       "Cold mornings teach a man"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [
+      [
+       3,
+       "of river stone"
+      ],
+      [
+       4,
+       "the little resistance, then the swing"
+      ]
+     ],
+     [
+      [
+       6,
+       "teach a man to be exact"
+      ]
+     ],
+     [
+      [
+       7,
+       "the one latch that must catch"
+      ],
+      [
+       1,
+       "The handle of the stove door"
+      ]
+     ],
+     [
+      [
+       6,
+       "teach a man to be exact"
+      ],
+      [
+       14,
+       "rise and meet it"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-18",
@@ -339,7 +511,74 @@
     "Is the most important word held until a new line?",
     "Read aloud: do the pauses match your breath?"
    ],
-   "keep": "Break just before the word that matters."
+   "keep": "Break just before the word that matters.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       14,
+       "half-made"
+      ]
+     ],
+     [
+      [
+       13,
+       "someone you love is still"
+      ],
+      [
+       14,
+       "half-made until you wake"
+      ]
+     ],
+     [
+      [
+       3,
+       "the patient theft of something"
+      ],
+      [
+       7,
+       "and the barn cat"
+      ],
+      [
+       11,
+       "The day asks little"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "found the seed sack in the dark"
+      ],
+      [
+       2,
+       "that small, dry industry"
+      ],
+      [
+       10,
+       "a thing they can hold whole"
+      ]
+     ],
+     [
+      [
+       4,
+       "you meant to plant"
+      ],
+      [
+       14,
+       "half-made"
+      ]
+     ],
+     [
+      [
+       11,
+       "Pull the sack shut. Tie it off."
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-19",
@@ -426,7 +665,60 @@
     "Does the pace of the sounds match the moment?",
     "Can you say each line without tripping?"
    ],
-   "keep": "Say it aloud before you keep it."
+   "keep": "Say it aloud before you keep it.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       7,
+       "just waiting, the way a thought waits"
+      ],
+      [
+       12,
+       "this close and ordinary hour"
+      ]
+     ],
+     [
+      [
+       1,
+       "all night along the low ground"
+      ],
+      [
+       2,
+       "going where the wind tells it"
+      ],
+      [
+       8,
+       "The kettle wants watching."
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [],
+     [
+      [
+       9,
+       "the slow heat is building"
+      ],
+      [
+       8,
+       "The dog wants out."
+      ]
+     ],
+     [
+      [
+       3,
+       "one dark ridge at a time"
+      ],
+      [
+       5,
+       "that patient creaking"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-20",
@@ -514,7 +806,83 @@
     "Did you count your adjectives and keep two or fewer?",
     "Did you replace at least one is or was?"
    ],
-   "keep": "Show the doing, not the done."
+   "keep": "Show the doing, not the done.",
+   "links": {
+    "steps": [
+     [
+      [
+       2,
+       "same bar, same iron"
+      ],
+      [
+       2,
+       "worn smooth on the one side"
+      ],
+      [
+       6,
+       "careful, unsure"
+      ]
+     ],
+     [
+      [
+       3,
+       "from all the mornings you've lifted it"
+      ]
+     ],
+     [
+      [
+       4,
+       "the frost has stiffened the grass"
+      ]
+     ],
+     [
+      [
+       11,
+       "The kettle's on."
+      ],
+      [
+       11,
+       "The latch is waiting for your thumb"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       9,
+       "can warm all the way"
+      ],
+      [
+       10,
+       "and come back changed."
+      ],
+      [
+       13,
+       "The soup went warm"
+      ]
+     ],
+     [
+      [
+       4,
+       "gray wire"
+      ],
+      [
+       5,
+       "the long dry of this fall"
+      ],
+      [
+       6,
+       "careful, unsure"
+      ]
+     ],
+     [
+      [
+       1,
+       "The gate latch sits cold"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-11-21",
@@ -602,7 +970,74 @@
     "Does you have a body doing something real?",
     "Did you avoid preaching with you should or you must?"
    ],
-   "keep": "Put the reader's own hand on it."
+   "keep": "Put the reader's own hand on it.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       1,
+       "your bare hand"
+      ],
+      [
+       9,
+       "You stand there a breath"
+      ]
+     ],
+     [
+      [
+       9,
+       "hand flat to the metal"
+      ],
+      [
+       1,
+       "Cold iron of the truck door"
+      ]
+     ],
+     [
+      [
+       13,
+       "the fire you build"
+      ],
+      [
+       14,
+       "go strike it."
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "your bare hand"
+      ],
+      [
+       10,
+       "letting the cold tell you plainly"
+      ],
+      [
+       13,
+       "the fire you build"
+      ]
+     ],
+     [
+      [
+       2,
+       "takes it anyway, that first bright shock"
+      ],
+      [
+       9,
+       "hand flat to the metal"
+      ]
+     ],
+     [
+      [
+       14,
+       "go strike it."
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-11-21",

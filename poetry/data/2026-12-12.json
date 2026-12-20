@@ -89,7 +89,81 @@
     "Does the jump happen within three lines?",
     "Does the poem end close, near the body?"
    ],
-   "keep": "Go far, then come back to the hand."
+   "keep": "Go far, then come back to the hand.",
+   "links": {
+    "steps": [
+     [
+      [
+       14,
+       "A pan to warm, a knife"
+      ]
+     ],
+     [
+      [
+       9,
+       "the thin old moon"
+      ],
+      [
+       10,
+       "east of the black ridge"
+      ]
+     ],
+     [
+      [
+       7,
+       "No frost on the glass today"
+      ],
+      [
+       9,
+       "the thin old moon long up"
+      ]
+     ],
+     [
+      [
+       14,
+       "A pan to warm, a knife"
+      ],
+      [
+       15,
+       "rise and take the quiet first"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       14,
+       "A pan to warm, a knife"
+      ]
+     ],
+     [
+      [
+       9,
+       "the thin old moon"
+      ],
+      [
+       10,
+       "the black ridge"
+      ]
+     ],
+     [
+      [
+       7,
+       "No frost on the glass today"
+      ],
+      [
+       9,
+       "the thin old moon long up"
+      ]
+     ],
+     [
+      [
+       14,
+       "A pan to warm, a knife"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-07",
@@ -178,7 +252,85 @@
     "Are there at least three lines between the two?",
     "Can you feel time passing between them?"
    ],
-   "keep": "Bring it back, but changed."
+   "keep": "Bring it back, but changed.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "the compost pile"
+      ]
+     ],
+     [
+      [
+       5,
+       "Snow holds thin on the north sides"
+      ],
+      [
+       9,
+       "Nothing blooms but witch hazel"
+      ]
+     ],
+     [
+      [
+       13,
+       "the black gold spread"
+      ],
+      [
+       13,
+       "where another man's ground waits"
+      ]
+     ],
+     [
+      [
+       2,
+       "sunk to its last black cartloads"
+      ],
+      [
+       13,
+       "of the black gold spread"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       2,
+       "last black cartloads"
+      ],
+      [
+       13,
+       "the black gold"
+      ]
+     ],
+     [
+      [
+       13,
+       "where another man's ground waits"
+      ]
+     ],
+     [
+      [
+       2,
+       "last black cartloads"
+      ],
+      [
+       13,
+       "the black gold spread"
+      ]
+     ],
+     [
+      [
+       3,
+       "boot prints you left yesterday gone hard"
+      ],
+      [
+       11,
+       "You've a day of your own hands"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-08",
@@ -267,7 +419,77 @@
     "Is there exactly one glance backward?",
     "Did slowing down let you notice small things?"
    ],
-   "keep": "Stay in one hour. Look closer."
+   "keep": "Stay in one hour. Look closer.",
+   "links": {
+    "steps": [
+     [
+      [
+       14,
+       "only this hour yet quiet"
+      ]
+     ],
+     [
+      [
+       1,
+       "A single jay starts it"
+      ]
+     ],
+     [
+      [
+       7,
+       "last night let up near freezing"
+      ]
+     ],
+     [
+      [
+       4,
+       "The sky has leaned gray all week"
+      ],
+      [
+       15,
+       "before the sky changes its mind"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       14,
+       "only this hour yet quiet"
+      ]
+     ],
+     [
+      [
+       4,
+       "The sky has leaned gray all week"
+      ],
+      [
+       13,
+       "before the first fire takes"
+      ]
+     ],
+     [
+      [
+       7,
+       "last night let up near freezing"
+      ],
+      [
+       4,
+       "gray all week"
+      ]
+     ],
+     [
+      [
+       2,
+       "one harsh bar of sound"
+      ],
+      [
+       9,
+       "impatient at the empty feeder"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-09",
@@ -356,7 +578,76 @@
     "Does setting arrive inside the action, not before it?",
     "Can a reader work out the rest alone?"
    ],
-   "keep": "Start with the hands already moving."
+   "keep": "Start with the hands already moving.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       3,
+       "gone to grit between your fingers"
+      ],
+      [
+       9,
+       "You crumble the clod back"
+      ]
+     ],
+     [
+      [
+       1,
+       "A handful lifted"
+      ]
+     ],
+     [
+      [
+       1,
+       "black against the barn"
+      ],
+      [
+       4,
+       "Smell comes up through the frost"
+      ],
+      [
+       6,
+       "Last night went to twenty-four"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "A handful lifted"
+      ]
+     ],
+     [
+      [
+       1,
+       "A handful lifted"
+      ]
+     ],
+     [
+      [
+       4,
+       "Smell comes up through the frost"
+      ],
+      [
+       8,
+       "The ground takes the cold and holds it"
+      ]
+     ],
+     [
+      [
+       10,
+       "A heat you cooked up"
+      ],
+      [
+       11,
+       "a scholarship waits on a word"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-10",
@@ -446,7 +737,85 @@
     "Are there zero words that name a feeling?",
     "Does the last line stay with the object?"
    ],
-   "keep": "Let the thing feel it for you."
+   "keep": "Let the thing feel it for you.",
+   "links": {
+    "steps": [
+     [
+      [
+       3,
+       "a spine"
+      ],
+      [
+       4,
+       "of ice grown down"
+      ]
+     ],
+     [
+      [
+       5,
+       "built in the dark while you slept"
+      ],
+      [
+       6,
+       "You break one off and hold it"
+      ],
+      [
+       12,
+       "going back to water"
+      ]
+     ],
+     [
+      [
+       7,
+       "a thing made slow and made right"
+      ]
+     ],
+     [
+      [
+       12,
+       "The ice drips in your fist"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       4,
+       "of ice grown down"
+      ]
+     ],
+     [
+      [
+       5,
+       "link by link"
+      ],
+      [
+       12,
+       "going back to water"
+      ]
+     ],
+     [
+      [
+       6,
+       "Clear as glass"
+      ],
+      [
+       7,
+       "heavy"
+      ]
+     ],
+     [
+      [
+       12,
+       "The ice drips in your fist"
+      ],
+      [
+       13,
+       "rise and put your mark on one more."
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-11",
@@ -536,7 +905,77 @@
     "Is the turn line plain, without fancy words?",
     "Does the But line push against the lesson?"
    ],
-   "keep": "Earn the turn with pictures first."
+   "keep": "Earn the turn with pictures first.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "worn smooth and warm"
+      ],
+      [
+       4,
+       "a drop of oil, a slow test"
+      ],
+      [
+       9,
+       "hearts slowed to almost nothing"
+      ]
+     ],
+     [
+      [
+       4,
+       "patience in the wrist"
+      ]
+     ],
+     [
+      [
+       10,
+       "the way a thing bides"
+      ]
+     ],
+     [
+      [
+       11,
+       "But the barn's got work"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       4,
+       "patience in the wrist"
+      ],
+      [
+       7,
+       "the ground not hard yet"
+      ],
+      [
+       9,
+       "to sleep the cold out"
+      ]
+     ],
+     [
+      [
+       10,
+       "You could learn from that"
+      ]
+     ],
+     [
+      [
+       10,
+       "the way a thing bides"
+      ]
+     ],
+     [
+      [
+       11,
+       "work that won't wait on spring"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-12-12",
@@ -625,7 +1064,57 @@
     "Did you read it aloud, pausing at each break?",
     "Does each break make the reader wait for something?"
    ],
-   "keep": "Break the line before the word that matters."
+   "keep": "Break the line before the word that matters.",
+   "links": {
+    "steps": [
+     [],
+     [
+      [
+       11,
+       "a woman you've thought of"
+      ]
+     ],
+     [
+      [
+       10,
+       "You'll eat"
+      ],
+      [
+       11,
+       "standing"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [],
+     [
+      [
+       3,
+       "through wet leaf"
+      ],
+      [
+       5,
+       "still blanketed"
+      ],
+      [
+       11,
+       "standing"
+      ]
+     ],
+     [],
+     [
+      [
+       4,
+       "two more lengths of wall"
+      ],
+      [
+       5,
+       "still blanketed"
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-12-12",

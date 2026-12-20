@@ -89,7 +89,81 @@
     "Is the last image one object, not a list?",
     "Does any line name a feeling outright?"
    ],
-   "keep": "End on a thing, not a thought."
+   "keep": "End on a thing, not a thought.",
+   "links": {
+    "steps": [
+     [
+      [
+       13,
+       "The kettle, the window"
+      ]
+     ],
+     [
+      [
+       13,
+       "that only wait for hands like yours"
+      ],
+      [
+       14,
+       "they're ready whenever you are."
+      ]
+     ],
+     [
+      [
+       13,
+       "the small warm tasks"
+      ],
+      [
+       9,
+       "loose on its latch"
+      ]
+     ],
+     [
+      [
+       15,
+       "So — up!"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       15,
+       "So — up!"
+      ]
+     ],
+     [
+      [
+       13,
+       "that only wait for hands like yours"
+      ],
+      [
+       14,
+       "they're ready whenever you are."
+      ]
+     ],
+     [
+      [
+       13,
+       "The kettle, the window"
+      ],
+      [
+       13,
+       "the small warm tasks"
+      ]
+     ],
+     [
+      [
+       11,
+       "unhurried, unbothered"
+      ],
+      [
+       4,
+       "patient"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-19",
@@ -178,7 +252,109 @@
     "Does the eye change size at least three times?",
     "Did I choose the ending size on purpose?"
    ],
-   "keep": "Name the far thing as exactly as near."
+   "keep": "Name the far thing as exactly as near.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The boots stand"
+      ],
+      [
+       5,
+       "Mud's gone to crust on them"
+      ],
+      [
+       2,
+       "laces still looped mid-knot"
+      ]
+     ],
+     [
+      [
+       6,
+       "every row you walked"
+      ],
+      [
+       12,
+       "The light's out there already"
+      ]
+     ],
+     [
+      [
+       7,
+       "a cold in the floorboards"
+      ],
+      [
+       11,
+       "The kettle's not far."
+      ],
+      [
+       11,
+       "The window's nearer still."
+      ]
+     ],
+     [
+      [
+       12,
+       "patient on the wall"
+      ],
+      [
+       13,
+       "come stand in it"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       2,
+       "tongues fallen open"
+      ],
+      [
+       1,
+       "The boots"
+      ]
+     ],
+     [
+      [
+       12,
+       "The light's out there already"
+      ],
+      [
+       6,
+       "every row you walked"
+      ]
+     ],
+     [
+      [
+       1,
+       "The boots"
+      ],
+      [
+       6,
+       "every row you walked"
+      ],
+      [
+       11,
+       "The window's nearer still."
+      ],
+      [
+       12,
+       "The light's out there already"
+      ]
+     ],
+     [
+      [
+       12,
+       "patient on the wall"
+      ],
+      [
+       14,
+       "So — up!"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-20",
@@ -263,7 +439,89 @@
     "Does the change show that time passed?",
     "Is the middle different enough to make the return feel earned?"
    ],
-   "keep": "Repeat the frame, change one piece."
+   "keep": "Repeat the frame, change one piece.",
+   "links": {
+    "steps": [
+     [
+      [
+       4,
+       "the heel finds the cold board"
+      ]
+     ],
+     [
+      [
+       6,
+       "counting the small debts"
+      ],
+      [
+       7,
+       "a bed of stone"
+      ],
+      [
+       8,
+       "a fistful of seed"
+      ]
+     ],
+     [
+      [
+       11,
+       "set the other foot down"
+      ],
+      [
+       11,
+       "beside the first"
+      ]
+     ],
+     [
+      [
+       10,
+       "You lie there one breath more"
+      ],
+      [
+       10,
+       "honest about the warmth"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       4,
+       "the heel finds the cold board"
+      ],
+      [
+       11,
+       "set the other foot down"
+      ]
+     ],
+     [
+      [
+       4,
+       "and the cold board answers"
+      ]
+     ],
+     [
+      [
+       10,
+       "one breath more"
+      ],
+      [
+       11,
+       "beside the first"
+      ]
+     ],
+     [
+      [
+       6,
+       "counting the small debts"
+      ],
+      [
+       9,
+       "a thing planted now flowers"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-21",
@@ -348,7 +606,93 @@
     "Does line seven begin with Now?",
     "Does the action happen to the same object?"
    ],
-   "keep": "Make them wait, then say Now."
+   "keep": "Make them wait, then say Now.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "its lid propped half-up"
+      ],
+      [
+       3,
+       "a hinge caught thinking"
+      ]
+     ],
+     [
+      [
+       2,
+       "the way you left it, undecided"
+      ],
+      [
+       5,
+       "weights they carried yesterday"
+      ],
+      [
+       9,
+       "You are not behind."
+      ]
+     ],
+     [
+      [
+       11,
+       "Now the hinge decides."
+      ],
+      [
+       11,
+       "The lid goes up"
+      ]
+     ],
+     [
+      [
+       1,
+       "The cold frame stands"
+      ],
+      [
+       10,
+       "sleeps on it"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       4,
+       "breathes slow"
+      ],
+      [
+       5,
+       "your hands remember"
+      ]
+     ],
+     [
+      [
+       3,
+       "a hinge caught thinking"
+      ],
+      [
+       1,
+       "its lid propped half-up"
+      ]
+     ],
+     [
+      [
+       11,
+       "Now"
+      ]
+     ],
+     [
+      [
+       11,
+       "The lid goes up"
+      ],
+      [
+       1,
+       "its lid propped half-up"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-22",
@@ -432,7 +776,84 @@
     "Could a stranger tell where this is by line four?",
     "Is there at least one sound or smell early?"
    ],
-   "keep": "Start on the third sentence."
+   "keep": "Start on the third sentence.",
+   "links": {
+    "steps": [
+     [
+      [
+       3,
+       "means the year has turned its back"
+      ],
+      [
+       8,
+       "That's honest math"
+      ]
+     ],
+     [
+      [
+       1,
+       "Woodsmoke first"
+      ]
+     ],
+     [],
+     [
+      [
+       5,
+       "the apple no one picked"
+      ],
+      [
+       6,
+       "still pale at the cut"
+      ],
+      [
+       10,
+       "The light finds the frost on everything"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "Woodsmoke"
+      ]
+     ],
+     [
+      [
+       2,
+       "your own from last night"
+      ],
+      [
+       3,
+       "means the year has turned its back"
+      ],
+      [
+       6,
+       "a dead tree you took down yesterday"
+      ]
+     ],
+     [
+      [
+       1,
+       "somebody's chimney two hills over"
+      ],
+      [
+       4,
+       "wet leaf"
+      ]
+     ],
+     [
+      [
+       3,
+       "the smell of burning"
+      ],
+      [
+       4,
+       "Then the sweeter rot"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-23",
@@ -516,7 +937,93 @@
     "Does the object do something, not just sit?",
     "Would a reader sense the mood anyway?"
    ],
-   "keep": "Watch one thing. Name no feeling."
+   "keep": "Watch one thing. Name no feeling.",
+   "links": {
+    "steps": [
+     [
+      [
+       11,
+       "The frost on the fence rail"
+      ]
+     ],
+     [
+      [
+       11,
+       "holds its edge"
+      ],
+      [
+       11,
+       "a while longer"
+      ]
+     ],
+     [
+      [
+       13,
+       "The quiet before anyone needs anything"
+      ],
+      [
+       13,
+       "still soft"
+      ]
+     ],
+     [
+      [
+       1,
+       "A crow somewhere downhill, two notes"
+      ],
+      [
+       2,
+       "that wants an answer it won't get"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "A crow"
+      ],
+      [
+       4,
+       "coffee going lukewarm"
+      ],
+      [
+       5,
+       "the small ticking of a house"
+      ],
+      [
+       11,
+       "the fence rail"
+      ]
+     ],
+     [
+      [
+       13,
+       "is yours alone"
+      ]
+     ],
+     [
+      [
+       6,
+       "a rafter easing"
+      ],
+      [
+       7,
+       "water in a pipe remembering"
+      ]
+     ],
+     [
+      [
+       10,
+       "none of that has teeth out here"
+      ],
+      [
+       3,
+       "keep their counsel"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-24",
@@ -605,7 +1112,85 @@
     "Does my turn line still name an object?",
     "Did I avoid big words like hope standing alone?"
    ],
-   "keep": "Earn the meaning with plain work first."
+   "keep": "Earn the meaning with plain work first.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The handle of the spade"
+      ],
+      [
+       4,
+       "You carry it out past the fence"
+      ],
+      [
+       9,
+       "the flat of the blade"
+      ]
+     ],
+     [
+      [
+       10,
+       "a season's worth of small faith"
+      ],
+      [
+       12,
+       "nothing about it shows yet"
+      ]
+     ],
+     [
+      [
+       14,
+       "bulbs you tucked into the dark"
+      ]
+     ],
+     [
+      [
+       14,
+       "the light you're about to let in"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       2,
+       "worn smooth where the grain gave way"
+      ],
+      [
+       5,
+       "the ground gone hard enough overnight"
+      ],
+      [
+       7,
+       "There's a satisfaction in a hole"
+      ]
+     ],
+     [
+      [
+       10,
+       "You've put a season's worth"
+      ],
+      [
+       14,
+       "counting on the light"
+      ]
+     ],
+     [
+      [
+       14,
+       "There are bulbs"
+      ]
+     ],
+     [
+      [
+       10,
+       "small faith underground"
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-10-24",

@@ -85,7 +85,109 @@
     "At least one break holds back a surprise.",
     "Read aloud, the pauses fall where you want them."
    ],
-   "keep": "End the line on the word that matters."
+   "keep": "End the line on the word that matters.",
+   "links": {
+    "steps": [
+     [
+      [
+       13,
+       "learning the same old steps"
+      ]
+     ],
+     [
+      [
+       2,
+       "hammering an acorn"
+      ],
+      [
+       3,
+       "splitting the shell"
+      ],
+      [
+       11,
+       "a dog is answering a dog"
+      ]
+     ],
+     [
+      [
+       1,
+       "field's edge, loud"
+      ],
+      [
+       4,
+       "all racket"
+      ],
+      [
+       2,
+       "one black foot,"
+      ],
+      [
+       6,
+       "the cold in your collar"
+      ]
+     ],
+     [
+      [
+       9,
+       "color they take on"
+      ],
+      [
+       8,
+       "nobody keeping score."
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       6,
+       "the cold in your collar"
+      ],
+      [
+       11,
+       "Enough of the window."
+      ],
+      [
+       9,
+       "they take on"
+      ]
+     ],
+     [
+      [
+       1,
+       "field's edge, loud"
+      ],
+      [
+       5,
+       "and no more."
+      ],
+      [
+       8,
+       "nobody keeping score."
+      ]
+     ],
+     [
+      [
+       3,
+       "with a patience"
+      ],
+      [
+       4,
+       "that doesn't sound like patience at all"
+      ]
+     ],
+     [
+      [
+       12,
+       "while you lean here—"
+      ],
+      [
+       14,
+       "So — up!"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-26",
@@ -169,7 +271,62 @@
     "The stacking lines let your breath run.",
     "No line sounds like a tongue twister."
    ],
-   "keep": "Say it aloud. Your mouth knows."
+   "keep": "Say it aloud. Your mouth knows.",
+   "links": {
+    "steps": [
+     [
+      [
+       12,
+       "a list that won't read itself"
+      ]
+     ],
+     [
+      [
+       11,
+       "wood to split and a cold stove"
+      ],
+      [
+       2,
+       "catching on the fence wire"
+      ]
+     ],
+     [
+      [
+       4,
+       "has a working sound to it"
+      ],
+      [
+       3,
+       "and letting go"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [],
+     [
+      [
+       11,
+       "There's wood to split"
+      ],
+      [
+       5,
+       "it just leans on the maples"
+      ]
+     ],
+     [
+      [
+       10,
+       "all the morning long"
+      ],
+      [
+       1,
+       "The fog comes off the low field"
+      ]
+     ],
+     []
+    ]
+   }
   },
   {
    "morning": "2026-10-27",
@@ -259,7 +416,104 @@
     "No is, was or were doing the main work.",
     "A reader could see the feeding without being told."
    ],
-   "keep": "Show the hands moving, not the mood."
+   "keep": "Show the hands moving, not the mood.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "The boots stand by the door"
+      ],
+      [
+       5,
+       "There's always that"
+      ],
+      [
+       8,
+       "The kettle's business now is water"
+      ]
+     ],
+     [
+      [
+       2,
+       "one tipped against the other"
+      ],
+      [
+       11,
+       "Pull the laces slow"
+      ],
+      [
+       7,
+       "names you turned over"
+      ]
+     ],
+     [
+      [
+       2,
+       "mud gone stiff and gray"
+      ],
+      [
+       9,
+       "the dull pewter"
+      ],
+      [
+       6,
+       "its own cold count"
+      ]
+     ],
+     [
+      [
+       3,
+       "holding the shape of the day"
+      ],
+      [
+       10,
+       "waiting on their edges"
+      ],
+      [
+       4,
+       "laid down whole for morning"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "you stepped out of them"
+      ],
+      [
+       11,
+       "Pull the laces slow"
+      ]
+     ],
+     [
+      [
+       2,
+       "mud gone stiff and gray"
+      ],
+      [
+       9,
+       "the dull pewter"
+      ],
+      [
+       11,
+       "The cold's honest"
+      ]
+     ],
+     [
+      [
+       8,
+       "The kettle's business now is water"
+      ],
+      [
+       5,
+       "There's always that"
+      ]
+     ],
+     []
+    ]
+   }
   },
   {
    "morning": "2026-10-28",
@@ -344,7 +598,84 @@
     "Each you is doing something physical.",
     "The question is short enough to say in one breath."
    ],
-   "keep": "Put the reader in your boots."
+   "keep": "Put the reader in your boots.",
+   "links": {
+    "steps": [
+     [
+      [
+       5,
+       "You lie a moment longer"
+      ],
+      [
+       12,
+       "a man can give by standing up"
+      ]
+     ],
+     [
+      [
+       1,
+       "a body sunk in blankets"
+      ],
+      [
+       13,
+       "the day's got your name on it"
+      ]
+     ],
+     [
+      [
+       8,
+       "find the floorboards"
+      ],
+      [
+       3,
+       "the shoulder, the bad knee"
+      ]
+     ],
+     [
+      [
+       10,
+       "Are you in this or not?"
+      ],
+      [
+       10,
+       "The hills say the same thing"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       5,
+       "You lie a moment longer"
+      ],
+      [
+       7,
+       "you let swing shut easy"
+      ],
+      [
+       10,
+       "Are you in this or not?"
+      ]
+     ],
+     [],
+     [
+      [
+       5,
+       "You lie a moment longer"
+      ],
+      [
+       7,
+       "you let swing shut easy"
+      ]
+     ],
+     [
+      [
+       10,
+       "Are you in this or not?"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-29",
@@ -434,7 +765,75 @@
     "At least two objects show what's left to do.",
     "A reader could still guess the feeling."
    ],
-   "keep": "Show the job. Keep the reason."
+   "keep": "Show the job. Keep the reason.",
+   "links": {
+    "steps": [
+     [
+      [
+       13,
+       "better to meet it awake"
+      ]
+     ],
+     [
+      [
+       6,
+       "to set it right instead of fast"
+      ],
+      [
+       4,
+       "Nothing out there finishes itself"
+      ]
+     ],
+     [
+      [
+       3,
+       "the maul leaned where you left it"
+      ],
+      [
+       7,
+       "their loose white heap"
+      ],
+      [
+       2,
+       "the rest still rounds"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [],
+     [
+      [
+       5,
+       "half-mended, waiting on a staple"
+      ],
+      [
+       3,
+       "the maul leaned where you left it"
+      ]
+     ],
+     [
+      [
+       2,
+       "the rest still rounds"
+      ],
+      [
+       4,
+       "The fence sags"
+      ],
+      [
+       7,
+       "the cloves wait"
+      ]
+     ],
+     [
+      [
+       3,
+       "the handle gone to dew"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-30",
@@ -523,7 +922,77 @@
     "Any statement of meaning sits earlier, or is gone.",
     "Reading the last line, you see something."
    ],
-   "keep": "End on a thing, not a thought."
+   "keep": "End on a thing, not a thought.",
+   "links": {
+    "steps": [
+     [
+      [
+       6,
+       "are furred with frost"
+      ],
+      [
+       4,
+       "apples going soft in the grass"
+      ]
+     ],
+     [
+      [
+       11,
+       "The kettle's close to singing."
+      ],
+      [
+       12,
+       "slab steps underfoot"
+      ]
+     ],
+     [
+      [
+       13,
+       "So — up!"
+      ]
+     ],
+     [
+      [
+       10,
+       "There's a kind of grace in that"
+      ],
+      [
+       11,
+       "The day's a thing you can carry."
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       12,
+       "soil ready for what you'll put"
+      ]
+     ],
+     [
+      [
+       11,
+       "The day's a thing you can carry."
+      ]
+     ],
+     [
+      [
+       10,
+       "There's a kind of grace in that"
+      ],
+      [
+       7,
+       "plain as a kept word"
+      ]
+     ],
+     [
+      [
+       12,
+       "slab steps underfoot"
+      ]
+     ]
+    ]
+   }
   },
   {
    "morning": "2026-10-31",
@@ -613,7 +1082,85 @@
     "The biggest thing is still something you can see.",
     "One detail links the smallest and the largest."
    ],
-   "keep": "Start in your hand. End at the ridge."
+   "keep": "Start in your hand. End at the ridge.",
+   "links": {
+    "steps": [
+     [
+      [
+       3,
+       "the measure of your mouth"
+      ],
+      [
+       4,
+       "a small ache there"
+      ]
+     ],
+     [
+      [
+       7,
+       "each clove a little promise"
+      ],
+      [
+       8,
+       "the long lawn down the slope"
+      ]
+     ],
+     [
+      [
+       10,
+       "behind the ridge"
+      ],
+      [
+       1,
+       "past the treeline"
+      ]
+     ],
+     [
+      [
+       5,
+       "the way the frost does"
+      ],
+      [
+       4,
+       "a thing that wants a word"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "A crow starts up somewhere"
+      ]
+     ],
+     [
+      [
+       1,
+       "past the treeline"
+      ],
+      [
+       3,
+       "your mouth"
+      ]
+     ],
+     [
+      [
+       10,
+       "behind the ridge"
+      ]
+     ],
+     [
+      [
+       5,
+       "the way the frost does"
+      ],
+      [
+       12,
+       "before the freeze"
+      ]
+     ]
+    ]
+   }
   }
  ],
  "end": "2026-10-31",
