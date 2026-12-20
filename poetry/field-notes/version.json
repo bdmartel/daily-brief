@@ -1,9 +1,9 @@
 {
- "version": 1,
- "pulled": "2026-12-19T19:34",
+ "version": 2,
+ "pulled": "2026-12-20T12:57",
  "files": {
   "field-notes.css": "a33274e42a266205027e4a5d2cd36507402a227de00d640749024803a772438c",
-  "field-notes.js": "629caad597bf38a3cea33fda9851fd2ae08f7b90a0623fabeff9ae6586fb694a",
+  "field-notes.js": "476f5a3cc6560b01df969e95bbe1d376bc9fdf5d5c47a7cbbd38d8e043857ecc",
   "example.html": "eac192916c279188d73ee07a6f9b54283a8384ae24e36c44ef586644727d9acf",
   "SPEC.md": "44df104764ab20030de0b2b54456f5a99bedd24a26ecee7ea03a03671148b74f",
   "plates/exit.webp": "7a93ce43e84c9a22ab75b63a9cfcc7953ca5ecdba313f13ec35a8f9d008c988c",

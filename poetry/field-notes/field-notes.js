@@ -58,13 +58,13 @@
   });
   // Theme: light (the paper) or dark.
   var tb = document.querySelector('.theme-btn'), ORDER = ['light', 'dark'];
-  function cur() { return document.documentElement.getAttribute('data-theme') || 'light'; }
+  function cur() { var m = document.documentElement.getAttribute('data-theme'); return ORDER.indexOf(m) < 0 ? 'light' : m; }
   function setTheme(m) {
     document.documentElement.setAttribute('data-theme', m);
     try { localStorage.setItem('pw-theme', m); } catch (e) {}
     if (tb) tb.textContent = 'Theme: ' + m;
   }
-  if (tb) { tb.textContent = 'Theme: ' + cur(); tb.addEventListener('click', function () { setTheme(ORDER[(ORDER.indexOf(cur()) + 1) % 3]); }); }
+  if (tb) { tb.textContent = 'Theme: ' + cur(); tb.addEventListener('click', function () { setTheme(ORDER[(ORDER.indexOf(cur()) + 1) % ORDER.length]); }); }
   window.addEventListener('beforeprint', function () { document.querySelectorAll('details').forEach(function (d) { d.open = true; }); });
   // Field Guide: the phone bar's sheet, section links that unfold what they point at, and the
   // current section marked in the list.
