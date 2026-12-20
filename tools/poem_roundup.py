@@ -536,22 +536,26 @@ details[open] > summary .pm { transform: rotate(45deg); }
 .b-frame { display: grid; grid-template-columns: 248px minmax(0, 1fr); }
 .b-frame > .rail { min-height: calc(100vh - var(--bar)); border-right: 1px solid var(--rule); }
 .rail { padding-bottom: 5.5rem; }
-.b { width: 100%; max-width: 62rem; margin: 0 auto; padding: 1.5rem 2.5rem 6rem; }
+.b { width: 100%; margin: 0; padding: 1.5rem 2.5rem 6rem; }
+/* Ben, 2026-12-19: "left align scale near and far and put another part right". Title hard left by the
+   sidebar; the definition and the sound on the right, over the same column the notes use. */
+.b-head { display: grid; grid-template-columns: minmax(0, 1fr) 36%; gap: 1rem 2.5rem; align-items: start; padding: 1rem 0 2rem; border-bottom: 1px solid var(--ink); }
+.b-head .play { width: 100%; margin-top: 1.25rem; }
+.b-head .play-ctl { margin-top: .5rem; }
 .b-strip { display: flex; gap: .25rem; margin-left: -.8rem; }
 .b-strip a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; font-family: var(--mono); font-size: .8rem; color: var(--muted); text-decoration: none; }
 .b-strip a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: .5em; }
-.b h1 { max-width: none; margin: 1rem 0 0; text-align: left; font-size: clamp(2rem, 1.1rem + 3vw, 3rem); line-height: 1.1; letter-spacing: -.015em; }
-.b-def { max-width: 32em; margin: .9rem 0 0; font-size: 1.125rem; line-height: 1.45; font-style: italic; color: var(--muted); }
-.b-bar { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--ink); }
-.b-bar .play-ctl { order: 0; }
-.b-jump { display: flex; flex-wrap: wrap; gap: 0 1.4rem; margin-left: auto; }
+.b h1 { max-width: none; margin: 0; text-align: left; font-size: clamp(2rem, 1.1rem + 3vw, 3rem); line-height: 1.1; letter-spacing: -.015em; }
+.b-def { margin: .55rem 0 0; font-size: 1.125rem; line-height: 1.45; font-style: italic; color: var(--muted); }
+.b-jump { display: flex; flex-wrap: wrap; gap: 0 1.4rem; }
 .b-jump a { display: inline-flex; align-items: center; min-height: 2.75rem; font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
 .b-jump a:hover { color: var(--ink); }
 .b-poem { padding: 3rem 0 3.5rem; font-size: 1.125rem; line-height: 1.6; }
-.b-ln { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 0 2.5rem; align-items: baseline; color: var(--muted); }
+.b-ln { display: grid; grid-template-columns: minmax(0, 1fr) 36%; gap: 0 2.5rem; align-items: baseline; color: var(--muted); }
 .b-ln.in { color: var(--ink); }
 .b-ln > span:first-child { padding-left: 1.2em; text-indent: -1.2em; }
 .b-ln.gap { height: 1.2rem; }
+.b-notes { position: relative; }
 .b-ln .mk { text-decoration-color: var(--muted); }
 .b-note { font-size: 1rem; line-height: 1.35; font-style: italic; color: var(--ink); padding-left: 1rem; border-left: 1px solid var(--ink); }
 .b-note + .b-note { display: block; margin-top: .35rem; }
@@ -572,19 +576,41 @@ details[open] > summary .pm { transform: rotate(45deg); }
 .b-next a { text-decoration: none; line-height: 1.35; }
 .b-next a:last-child { margin-left: auto; text-align: right; }
 .b-next .lab { display: block; font-size: .75rem; }
-.b-toc a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 20rem); gap: .2rem 1rem; align-items: baseline; padding: 1.05rem 0; border-top: 1px solid var(--rule); text-decoration: none; }
-.b-toc strong { font-weight: 400; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
+.b-toc a { display: grid; grid-template-columns: 3rem minmax(0, 1fr) 36%; gap: .2rem 0; align-items: baseline; padding: 1.05rem 0; border-top: 1px solid var(--rule); text-decoration: none; }
+.b-toc strong { padding-right: 2.5rem; font-weight: 400; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.01em; }
+.b-toc small { display: block; margin-top: .25rem; font-size: 1rem; line-height: 1.4; letter-spacing: 0; }
+.b-toc a:first-child { border-top: 0; }
 .b-toc a:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
 .b-toc em { color: var(--muted); line-height: 1.35; }
 .b-weeks { display: flex; flex-wrap: wrap; gap: 0 1.6rem; }
 .b-weeks a { display: inline-flex; align-items: center; min-height: 2.75rem; text-underline-offset: .25em; text-decoration-color: var(--rule); }
 .b-weeks a[aria-current] { text-decoration-color: var(--ink); }
+@media (max-width: 1299px) {
+  /* one column: the two halves fold back into reading order */
+  .b-two { display: flex; flex-direction: column; } .b-two > div { display: contents; }
+  .b-try { order: 1; } #b-deeper { order: 2; } #b-examples { order: 3; } #b-use { order: 4; } #b-check { order: 5; }
+}
+@media (min-width: 761px) { .b-notes { height: 0; } }
+/* Ben, 2026-12-19: "i want to see more content on the page the wider screen". Width buys columns, not bigger type. */
+@media (min-width: 1300px) {
+  .b { padding: 1.25rem 2.5rem 4rem; }
+  .b-head { padding: .75rem 0 1.5rem; }
+  .b-head, .b-two { grid-template-columns: minmax(0, 1fr) 35%; gap: 0 3rem; }
+  .b-two { display: grid; align-items: start; }
+  .b-two .b-ln { grid-template-columns: minmax(0, 1fr) minmax(14.5rem, 30%); gap: 0 1.25rem; }
+  .b-steps { display: grid; grid-template-columns: 1fr 1fr; gap: .25rem 2rem; }
+  .b-poem { padding: 1.75rem 0 2.5rem; }
+  .b-sec { display: block; padding: 1.75rem 0; }
+  .b-sec > h2 { margin: 0 0 .9rem; }
+  .b-two .b-sec:first-child { border-top: 0; }
+  .b-toc a { grid-template-columns: 2.5rem minmax(0, 1fr) 40%; padding: .85rem 0; }
+  .b-keep { padding: 1.75rem 0; }
+}
 @media (min-width: 1000px) { .b-strip, .b-jump, .b-past { display: none; } }
 @media (max-width: 999px) { .b-frame { display: block; } .flip { bottom: calc(4rem + env(safe-area-inset-bottom)); } .b-jump { display: none; } }
 @media (max-width: 760px) {
   .b { padding: .5rem 1rem 4.5rem; }
-  .b h1 { margin-top: 1rem; }
-  .b-bar .play { flex: 1 1 100%; }
+  .b-head { display: block; padding: .75rem 0 1.5rem; }
   .b-poem { padding: 2rem 0 2.5rem; }
   .b-ln { display: block; padding: .1rem 0; }
   .b-ln > span:first-child { display: block; }
@@ -596,7 +622,7 @@ details[open] > summary .pm { transform: rotate(45deg); }
 @page { size: letter; margin: 0.6in; }
 @media print {
   :root:root:root { color-scheme: light; --paper: #fff; --panel: #fff; --ink: #000; --muted: #333; --rule: #999; }
-  .top, .rail, .pn, .dock, .playrow, .foot, .flip, .b-strip, .b-bar, .b-next { display: none !important; }
+  .top, .rail, .pn, .dock, .playrow, .foot, .flip, .b-strip, .b-jump, .b .play, .b-next { display: none !important; }
   .frame, .b-frame { display: block; } .main { border: 0; padding: 0; min-height: 0; } body { padding: 0; }
   .whole { display: block; }
 }
@@ -706,7 +732,8 @@ JS = """
   var all = [].slice.call(document.querySelectorAll('[data-sec]'));
   function here() {
     var secs = all.filter(function (x) { return x.getClientRects().length; }), cur = secs[0];
-    secs.forEach(function (x) { if (x.getBoundingClientRect().top <= 110) cur = x; });
+    var best = -Infinity;
+    secs.forEach(function (x) { var y = x.getBoundingClientRect().top; if (y <= 110 && y > best) { best = y; cur = x; } });
     return cur;
   }
   function spy() {
@@ -728,12 +755,25 @@ JS = """
     }
     var to = deep && secFor(cur.id.replace(/^b-/, ''));
     if (to) to.scrollIntoView(); else if (!deep) window.scrollTo(0, Math.min(window.scrollY, 200));
-    press(); spy();
+    hang(); press(); spy();
   }
+  // Margin notes hang beside their lines without opening gaps in the poem; a long one nudges the next down.
+  function hang() {
+    var end = -Infinity, flow = window.innerWidth <= 760;
+    document.querySelectorAll('.b-notes').forEach(function (n) {
+      n.style.top = '0px';
+      if (flow || !n.getClientRects().length) return;
+      var y = n.getBoundingClientRect().top, d = Math.max(0, end + 6 - y);
+      n.style.top = d + 'px'; end = y + d + n.scrollHeight;
+    });
+    var poem = document.querySelector('.b-poem');
+    if (poem) { poem.style.marginBottom = '0px'; if (end > -Infinity) poem.style.marginBottom = Math.max(0, end + 20 - poem.getBoundingClientRect().bottom) + 'px'; }
+  }
+  window.addEventListener('resize', hang); window.addEventListener('load', hang);
   function press() { document.querySelectorAll('.flip button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-take') === take())); }); }
   document.querySelectorAll('.flip button').forEach(function (b) { b.addEventListener('click', function () { flip(b.getAttribute('data-take')); }); });
   document.addEventListener('keydown', function (e) { if ((e.key === '1' || e.key === '2') && !e.metaKey && !e.ctrlKey && !e.altKey) flip(e.key); });
-  press();
+  press(); hang();
   // Claude session links: desktop Macs try the app first, then the web.
   var isMac = /Mac/.test(navigator.platform) && !('ontouchstart' in window);
   document.querySelectorAll('.foot a[href^="https://claude.ai"]').forEach(function (a) {
@@ -891,12 +931,12 @@ def render(data, days_by_date, anthology, editions, end):
         V = verse(ls)
         k = p['marks'][0]['line'] if p['marks'] else p['excerpt'][0]
         return ls[V[k - 1]].strip() if V and k and k <= len(V) else ''
-    rows2 = ''.join(f'<a href="{url(i)}"><span class="n">{i + 1:02d}</span><strong>{esc(p["technique"])}</strong><em>{esc(teaser(p))}</em></a>' for i, p in enumerate(parts))
+    rows2 = ''.join(f'<a href="{url(i)}"><span class="n">{i + 1:02d}</span><strong>{esc(p["technique"])}<small>{prose(p["definition"])}</small></strong><em>{esc(teaser(p))}</em></a>' for i, p in enumerate(parts))
     weeks2 = ''.join(f'<a href="/weeks/{e}.html"{" aria-current=page" if e == end else ""}>{esc(lbl)}</a>' for e, lbl in editions)
-    body2 = f"""<h1>Poetry Workshop</h1>
-<p class="b-def">{prose(data.get('intro'))}</p>
-<nav class="b-toc" aria-label="The lessons" style="margin-top:3rem">{rows2}</nav>
-<section class="b-sec"><h2>Write this week</h2><div><p>{prose(data.get('week_prompt'))}</p></div></section>
+    body2 = f"""<header class="b-head"><h1>Poetry Workshop</h1><div><p class="b-def">{prose(data.get('intro'))}</p></div></header>
+<div class="b-two"><nav class="b-toc" aria-label="The lessons">{rows2}</nav>
+<div><section class="b-sec"><h2>Write this week</h2><div><p>{prose(data.get('week_prompt'))}</p></div></section>
+<section class="b-sec"><h2>To keep</h2><div>{''.join(f'<p>{esc(p["keep"])}</p>' for p in parts)}</div></section></div></div>
 <section class="b-sec b-past"><h2>Past weeks</h2><div class="b-weeks">{weeks2}</div></section>"""
     pages = {f'{end}.html': shell('Poetry Workshop', f"Ben's weekly poetry workshop, {week_name}",
                                   f'<span>{esc(week_name)}</span>', f'<h2 class="railhead">Past weeks</h2>{past}', body, body2,
@@ -991,15 +1031,16 @@ def render(data, days_by_date, anthology, editions, end):
         ends = [(url(i - 1), 'Previous', parts[i - 1]['technique']) if i else (cover_url, 'Back to', 'The week'),
                 (url(i + 1), 'Next', parts[i + 1]['technique']) if i + 1 < n else (cover_url, 'Back to', 'The week')]
         body2 = f"""<nav class="b-strip" aria-label="Lessons this week">{strip}</nav>
-<h1>{esc(p['technique'])}</h1>
-<p class="b-def">{prose(p['definition'])}</p>
-<div class="b-bar">{play}<nav class="b-jump" aria-label="On this page">{jump}</nav></div>
-{f'<div class="b-poem" id="b-lines" data-sec>{"".join(rows2)}</div>' if rows2 else ''}
-<section class="b-sec"><h2>Try it, 15 minutes</h2><div><p>{prose(p['exercise'])}</p></div></section>
-{sec2('deeper', 'Go deeper', ''.join(f'<p>{prose(t)}</p>' for t in p['deeper']))}
+<header class="b-head"><h1>{esc(p['technique'])}</h1><div><p class="b-def">{prose(p['definition'])}</p>{play}</div></header>
+<nav class="b-jump" aria-label="On this page">{jump}</nav>
+<div class="b-two">
+<div>{f'<div class="b-poem" id="b-lines" data-sec>{"".join(rows2)}</div>' if rows2 else ''}
 {sec2('examples', 'Further examples', ex2)}
-{sec2('use', 'How to use it', steps)}
-{sec2('check', 'Check your draft', f'<ul class="checks">{checks}</ul>')}
+{sec2('use', 'How to use it', f'<div class="b-steps">{steps}</div>')}</div>
+<div><section class="b-sec b-try"><h2>Try it, 15 minutes</h2><div><p>{prose(p['exercise'])}</p></div></section>
+{sec2('deeper', 'Go deeper', ''.join(f'<p>{prose(t)}</p>' for t in p['deeper']))}
+{sec2('check', 'Check your draft', f'<ul class="checks">{checks}</ul>')}</div>
+</div>
 <p class="b-keep">{esc(p['keep'])}</p>
 <nav class="b-next" aria-label="Previous and next lesson">{''.join(f'<a href="{u}"><span class="lab">{l}</span>{esc(t)}</a>' for u, l, t in ends)}</nav>"""
         crumbs = f'<a class="wk" href="{cover_url}">{esc(week_name)}</a><span class="wk">&rsaquo;</span><span>{i + 1} of {n}</span>'
