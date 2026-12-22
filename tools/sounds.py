@@ -157,6 +157,11 @@ def build_deploy(want):
         os.makedirs(os.path.join(DEPLOY, rel))
         for f in glob.glob(os.path.join(PUBLIC, rel, '*.mp3')):
             os.link(f, os.path.join(DEPLOY, rel, os.path.basename(f)))
+    # Tellings: longer pieces the sleep app can wake to, with t/list.json naming them (Dec 22, 2026).
+    if os.path.isdir(os.path.join(PUBLIC, 't')):
+        os.makedirs(os.path.join(DEPLOY, 't'), exist_ok=True)
+        for f in glob.glob(os.path.join(PUBLIC, 't', '*')):
+            os.link(f, os.path.join(DEPLOY, 't', os.path.basename(f)))
     with open(os.path.join(DEPLOY, '_headers'), 'w') as f:
         f.write(HEADERS)
     newest = sorted(r for r in want if r.startswith('m/'))

@@ -2,9 +2,18 @@
 // static assets, and answers byte-range requests. Static assets alone answer every request with
 // 200 and the whole file, and iPhone Safari wants 206 Partial Content before it will play audio
 // (the Echo uses ranges to resume). Ranges are cut from the stream, so nothing is buffered.
+// One-morning wake sounds for the sleep app, by New York date, until noon that day (Ben, Dec 22, 2026). The app asks
+// for /latest/wakeup-echo.mp3 at the wake time. The Echo has its own dated address, so it still plays the brief.
+const WAKE = { '2026-12-22': '/t/the-frame.mp3' };
+function wakeFor(now) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(now).map((x) => [x.type, x.value]));
+  return Number(p.hour) < 12 ? WAKE[`${p.year}-${p.month}-${p.day}`] : undefined;
+}
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const wake = url.pathname === '/latest/wakeup-echo.mp3' && wakeFor(new Date());
+    if (wake) return new Response(null, { status: 302, headers: { Location: wake, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
     const res = await env.ASSETS.fetch(request);
     const headers = new Headers(res.headers);
     headers.set('X-Robots-Tag', 'noindex');
