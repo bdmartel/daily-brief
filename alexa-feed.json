@@ -1,8 +1,8 @@
 {
-  "uid": "urn:uuid:74f06352-8719-48d0-9312-e39b6f24c9c9",
-  "updateDate": "2026-12-22T10:00:58.0Z",
-  "titleText": "Daily brief for Tuesday, December 22",
+  "uid": "urn:uuid:53c8bb4f-988a-4632-ba76-fb19ab1344a1",
+  "updateDate": "2026-12-23T10:01:10.0Z",
+  "titleText": "Daily brief for Wednesday, December 23",
   "mainText": "",
-  "streamUrl": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/wakeup-echo.mp3",
+  "streamUrl": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-23/wakeup-echo.mp3",
   "redirectionUrl": "https://bdmartel.github.io/daily-brief/"
 }

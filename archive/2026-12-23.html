@@ -1,0 +1,1938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Morning Poem - December 21, 2026</title>
+<link rel="apple-touch-icon" href="/daily-brief/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/daily-brief/icon-512.png">
+<meta name="apple-mobile-web-app-title" content="Morning Poem">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0d0d0d; --surface: #161616; --surface-hover: #1c1c1c;
+    --border: #2a2a2a; --text: #e0e0e0; --text-muted: #888;
+    --accent: #4a9eff; --accent-dim: rgba(74, 158, 255, 0.12);
+    --green: #3ddc84; --green-dim: rgba(61, 220, 132, 0.12);
+    --amber: #ffb74d; --amber-dim: rgba(255, 183, 77, 0.12);
+    --purple: #bb86fc; --purple-dim: rgba(187, 134, 252, 0.12);
+    --blue: #4a9eff; --blue-dim: rgba(74, 158, 255, 0.12);
+  }
+  html { font-size: 16px; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    -webkit-font-smoothing: antialiased;
+  }
+  .page-wrapper { max-width: 640px; margin: 0 auto; padding: 1.5rem 1rem 6rem; }
+  .header { margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+  .header .date-label {
+    font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--accent); margin-bottom: 0.25rem;
+  }
+  .header h1 { font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; color: #fff; margin-bottom: 0.5rem; }
+  .header .summary-line { color: var(--text-muted); font-size: 0.875rem; }
+  .listen-bar {
+    display: flex; align-items: center; gap: 0.75rem;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 0.75rem 1rem; margin-bottom: 2rem;
+    position: relative; overflow: hidden;
+  }
+  .listen-bar .progress-fill {
+    position: absolute; left: 0; top: 0; bottom: 0;
+    background: var(--accent-dim); width: 0%; transition: width 0.3s ease; border-radius: 12px;
+  }
+  .listen-bar > * { position: relative; z-index: 1; }
+  .listen-btn {
+    display: flex; align-items: center; justify-content: center;
+    width: 40px; height: 40px; border-radius: 50%; border: none;
+    background: var(--accent); color: #000; cursor: pointer; flex-shrink: 0;
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  .listen-btn:active { transform: scale(0.92); }
+  .listen-btn svg { width: 18px; height: 18px; }
+  .listen-label { flex: 1; font-size: 0.875rem; font-weight: 500; color: var(--text); }
+  .listen-label small { display: block; font-weight: 400; color: var(--text-muted); font-size: 0.75rem; }
+  .speed-btn {
+    font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500;
+    background: var(--accent-dim); color: var(--accent); border: none;
+    border-radius: 6px; padding: 0.25rem 0.5rem; cursor: pointer; transition: background 0.15s;
+  }
+  .speed-btn:hover { background: rgba(74, 158, 255, 0.2); }
+  .skip-btn {
+    display: flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px; border-radius: 50%; border: none;
+    background: var(--accent-dim); color: var(--accent); cursor: pointer; flex-shrink: 0;
+    transition: transform 0.15s, background 0.15s;
+  }
+  .skip-btn:active { transform: scale(0.9); }
+  .skip-btn svg { width: 16px; height: 16px; }
+  .wu-transport {
+    display: none; position: fixed; bottom: 1.5rem; right: 5.25rem;
+    align-items: center; gap: 0.35rem; z-index: 150;
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 26px; padding: 0.4rem 0.75rem 0.4rem 0.5rem;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  }
+  .wu-transport.visible { display: flex; }
+  .wu-transport button {
+    display: flex; align-items: center; justify-content: center;
+    width: 36px; height: 36px; border-radius: 50%; border: none;
+    background: none; color: var(--text); cursor: pointer;
+  }
+  .wu-transport button:active { transform: scale(0.9); }
+  .wu-transport button svg { width: 18px; height: 18px; }
+  .wu-transport .wu-name {
+    font-size: 0.75rem; color: var(--text-muted); max-width: 90px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  @media (max-width: 480px) { .wu-transport { right: 4.9rem; } .wu-transport .wu-name { max-width: 64px; } }
+  .session {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1.25rem; margin-bottom: 1rem; transition: border-color 0.2s;
+  }
+  .session.speaking { border-color: var(--accent); }
+  .session-header { display: flex; align-items: flex-start; gap: 0.75rem; margin-bottom: 0.75rem; }
+  .session-icon {
+    width: 36px; height: 36px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 1.1rem;
+  }
+  .session-icon.genealogy { background: var(--purple-dim); }
+  .session-icon.farming { background: var(--green-dim); }
+  .session-icon.client { background: var(--amber-dim); }
+  .session-icon.tools { background: var(--blue-dim); }
+  .session-meta { flex: 1; min-width: 0; }
+  .session-title { font-size: 1rem; font-weight: 600; color: #fff; line-height: 1.3; }
+  .session-time { font-family: 'JetBrains Mono', monospace; font-size: 0.7rem; color: var(--text-muted); margin-top: 0.15rem; }
+  .session-body { font-size: 0.875rem; color: var(--text); }
+  .session-body p { margin-bottom: 0.5rem; }
+  .session-body p:last-child { margin-bottom: 0; }
+  .detail-list { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+  .detail-list li {
+    position: relative; padding-left: 1rem; margin-bottom: 0.35rem;
+    font-size: 0.8125rem; color: var(--text-muted); line-height: 1.5;
+  }
+  .detail-list li::before {
+    content: ''; position: absolute; left: 0; top: 0.55em;
+    width: 4px; height: 4px; border-radius: 50%; background: var(--border);
+  }
+  .tag {
+    display: inline-block; font-family: 'JetBrains Mono', monospace;
+    font-size: 0.675rem; font-weight: 500; padding: 0.15rem 0.4rem;
+    border-radius: 4px; margin-right: 0.25rem;
+  }
+  .tag.purple { background: var(--purple-dim); color: var(--purple); }
+  .tag.green { background: var(--green-dim); color: var(--green); }
+  .tag.amber { background: var(--amber-dim); color: var(--amber); }
+  .tag.blue { background: var(--blue-dim); color: var(--blue); }
+  .continue-link {
+    color: var(--accent); text-decoration: underline; cursor: pointer;
+    font-size: 0.8125rem; font-weight: 500;
+  }
+  .continue-link:hover { color: #6db3ff; }
+  .fab {
+    display: none; position: fixed; bottom: 1.5rem; right: 1.5rem;
+    width: 56px; height: 56px; border-radius: 50%;
+    background: var(--accent); color: #000; border: none; cursor: pointer;
+    box-shadow: 0 4px 20px rgba(74, 158, 255, 0.3);
+    z-index: 100; align-items: center; justify-content: center; transition: transform 0.15s;
+  }
+  .fab:active { transform: scale(0.9); }
+  .fab svg { width: 22px; height: 22px; }
+  .projects-section { margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+  .projects-header {
+    font-size: 1.25rem; font-weight: 700; color: #fff; margin-bottom: 0.25rem;
+  }
+  .projects-subtitle {
+    font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 1.5rem;
+  }
+  .project-category {
+    font-size: 0.7rem; font-weight: 600; text-transform: uppercase;
+    letter-spacing: 0.08em; color: var(--accent); margin: 1.5rem 0 0.5rem;
+  }
+  .project-category:first-of-type { margin-top: 0; }
+  .project-item {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+    padding: 0.75rem 1rem; margin-bottom: 0.5rem;
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem;
+  }
+  .project-info { flex: 1; min-width: 0; }
+  .project-name { font-size: 0.875rem; font-weight: 600; color: #fff; }
+  .project-desc {
+    font-size: 0.8125rem; color: var(--text-muted); margin-top: 0.25rem; line-height: 1.5;
+  }
+  .proj-continue {
+    color: var(--accent); text-decoration: none; cursor: pointer;
+    font-size: 0.75rem; font-weight: 500; flex-shrink: 0; margin-top: 0.15rem;
+    opacity: 0.5; transition: opacity 0.15s;
+  }
+  .proj-continue:hover { opacity: 1; text-decoration: underline; }
+  .session-play {
+    display: flex; align-items: center; justify-content: center;
+    width: 28px; height: 28px; border-radius: 50%; border: none;
+    background: var(--accent-dim); color: var(--accent); cursor: pointer;
+    flex-shrink: 0; transition: background 0.15s, transform 0.15s;
+  }
+  .session-play:hover { background: rgba(74, 158, 255, 0.2); }
+  .session-play:active { transform: scale(0.9); }
+  .session-play svg { width: 14px; height: 14px; }
+  .session-play.playing { background: var(--accent); color: #000; }
+  .select-check {
+    width: 20px; height: 20px; border-radius: 6px;
+    border: 2px solid var(--border); background: transparent;
+    cursor: pointer; flex-shrink: 0; transition: all 0.15s;
+    position: relative;
+  }
+  .select-check.checked {
+    background: var(--accent); border-color: var(--accent);
+  }
+  .select-check.checked::after {
+    content: ''; position: absolute;
+    left: 4px; top: 1px; width: 6px; height: 10px;
+    border: solid #000; border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+  }
+  .memo-toolbar {
+    position: fixed; bottom: 0; left: 0; right: 0;
+    background: var(--surface); border-top: 1px solid var(--border);
+    padding: 0.75rem 1rem; display: none; z-index: 200;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.5);
+    justify-content: center; align-items: center; gap: 0.75rem;
+  }
+  .memo-toolbar.visible { display: flex; }
+  .memo-count { font-size: 0.8125rem; color: var(--text-muted); font-weight: 500; }
+  .memo-btn {
+    display: flex; align-items: center; gap: 0.5rem;
+    background: var(--accent); color: #000; border: none;
+    border-radius: 8px; padding: 0.5rem 1rem; cursor: pointer;
+    font-family: 'Inter', sans-serif; font-size: 0.8125rem; font-weight: 600;
+    transition: transform 0.15s, opacity 0.15s;
+  }
+  .memo-btn:active { transform: scale(0.95); }
+  .memo-btn svg { width: 16px; height: 16px; }
+  .memo-cancel {
+    background: transparent; color: var(--text-muted); border: none;
+    font-family: 'Inter', sans-serif; font-size: 0.8125rem; cursor: pointer; padding: 0.5rem;
+  }
+  .memo-cancel:hover { color: var(--text); }
+  .ask-bar {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1rem; margin-bottom: 2rem;
+  }
+  .ask-prompt {
+    font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0.5rem;
+  }
+  .ask-input-row { display: flex; gap: 0.5rem; }
+  .ask-input {
+    flex: 1; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 8px; padding: 0.5rem 0.75rem; color: var(--text);
+    font-family: 'Inter', sans-serif; font-size: 0.875rem;
+    outline: none; transition: border-color 0.15s;
+  }
+  .ask-input:focus { border-color: var(--accent); }
+  .ask-input::placeholder { color: var(--text-muted); opacity: 0.6; }
+  .ask-btn {
+    background: var(--accent); color: #000; border: none;
+    border-radius: 8px; padding: 0.5rem 1rem; cursor: pointer;
+    font-family: 'Inter', sans-serif; font-size: 0.8125rem; font-weight: 600;
+    transition: transform 0.15s;
+  }
+  .ask-btn:active { transform: scale(0.95); }
+  .ask-response {
+    background: var(--surface); border: 1px solid var(--accent);
+    border-radius: 12px; padding: 1.25rem; margin-bottom: 2rem;
+    display: none;
+  }
+  .ask-response.visible { display: block; }
+  .ask-response-header {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 0.75rem;
+  }
+  .ask-response-title { font-size: 0.875rem; font-weight: 600; color: #fff; }
+  .ask-response-body { font-size: 0.8125rem; color: var(--text); line-height: 1.6; }
+  .ask-response-body p { margin-bottom: 0.5rem; }
+  .ask-response-body p:last-child { margin-bottom: 0; }
+  .ask-result { margin-bottom: 0.75rem; padding-bottom: 0.75rem; border-bottom: 1px solid var(--border); }
+  .ask-result:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+  .ask-result-title { font-weight: 600; color: #fff; margin-bottom: 0.25rem; }
+  .ask-result-type { font-size: 0.675rem; color: var(--text-muted); font-weight: 400; }
+  .ask-result ul { margin: 0.25rem 0 0 1rem; padding: 0; list-style: disc; }
+  .ask-result li { margin-bottom: 0.2rem; color: var(--text-muted); font-size: 0.8125rem; }
+  @media (max-width: 480px) {
+    .page-wrapper { padding: 1rem 0.75rem 7rem; }
+    .header h1 { font-size: 1.5rem; }
+    .listen-bar { border-radius: 10px; padding: 0.625rem 0.875rem; }
+    .session { border-radius: 10px; padding: 1rem; }
+  }
+</style>
+<script>
+// One sound at a time (Ben, 2026-12-08): starting any player pauses whatever else is playing.
+// The paused one gets a 'bumped' event so its button goes back to play.
+(function(){var cur=null,P=HTMLMediaElement.prototype,orig=P.play;
+P.play=function(){if(cur&&cur!==this&&!cur.paused){var o=cur;o.pause();try{o.dispatchEvent(new Event('bumped'));}catch(e){}}cur=this;return orig.apply(this,arguments);};})();
+</script>
+</head>
+<body>
+<div class="page-wrapper">
+  <header class="header">
+    <div class="date-label">Tuesday, December 22, 2026 · from Monday's notes</div>
+    <h1>Morning Poem</h1>
+    <div class="summary-line">A quiet day.</div>
+  </header>
+  <div class="poem-card" style="margin:0 0 24px;padding:22px 24px;border-left:3px solid #d8b25a;background:rgba(216,178,90,0.05);border-radius:10px;">
+    <div style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-muted,#9a948a);margin-bottom:12px;display:flex;align-items:center;gap:10px;">
+      <span>Good morning</span>
+      <button id="poemPlayBtn" style="background:none;border:1px solid #d8b25a;color:#d8b25a;border-radius:14px;padding:3px 12px;font-size:11px;cursor:pointer;letter-spacing:0.04em;">&#9654; hear it</button>
+
+    </div>
+    <div style="font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.78;color:var(--text,#e8e6e1);white-space:pre-line;">The hills keep their fog like a held breath.
+Somewhere the first bird tests the air and decides it's worth it.
+
+You don't have to be ready. You only have to be here.
+What you started is still becoming.</div>
+  </div>
+
+<!--last-five-mornings-->
+  <div class="mornings-card" style="margin:0 0 24px;padding:16px 24px 10px;border-left:3px solid #d8b25a;background:rgba(216,178,90,0.05);border-radius:10px;">
+    <style>.mornings-card .morning-play{background:none;border:1px solid #d8b25a;color:#d8b25a;border-radius:14px;padding:3px 11px;font-size:11px;cursor:pointer;letter-spacing:0.04em;}</style>
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:var(--text-muted,#9a948a);margin-bottom:4px;"><span>Last 5 mornings</span><a href="https://poetry.benmartel.com" style="margin-left:auto;color:#d8b25a;letter-spacing:0.06em;">weekly poetry workshop &rarr;</a></div>
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding:9px 0;">
+      <span style="font-size:13px;color:var(--text,#e8e6e1);min-width:96px;">This morning</span>
+      <span style="flex:1 1 220px;font-family:Georgia,'Times New Roman',serif;font-size:14px;color:var(--text-muted,#9a948a);"></span>
+      <span style="display:flex;flex-wrap:wrap;gap:6px;"><button class="morning-play" data-day="0" data-list="wake" data-track="0">&#9654; 6 AM wake-up</button> <button class="morning-play" data-day="0" data-list="digest" data-track="0">&#9654; poem · lesson · poem</button> <button class="morning-play" data-day="0" data-list="parts" data-track="0">lesson</button> <button class="morning-play" data-day="0" data-list="parts" data-track="1">poem</button></span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding:9px 0;border-top:1px solid rgba(216,178,90,0.15);">
+      <span style="font-size:13px;color:var(--text,#e8e6e1);min-width:96px;">Mon, Dec 21</span>
+      <span style="flex:1 1 220px;font-family:Georgia,'Times New Roman',serif;font-size:14px;color:var(--text-muted,#9a948a);"></span>
+      <span style="display:flex;flex-wrap:wrap;gap:6px;"><button class="morning-play" data-day="1" data-list="wake" data-track="0">&#9654; 6 AM wake-up</button> <button class="morning-play" data-day="1" data-list="digest" data-track="0">&#9654; poem · lesson · poem</button> <button class="morning-play" data-day="1" data-list="parts" data-track="0">lesson</button> <button class="morning-play" data-day="1" data-list="parts" data-track="1">poem</button></span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding:9px 0;border-top:1px solid rgba(216,178,90,0.15);">
+      <span style="font-size:13px;color:var(--text,#e8e6e1);min-width:96px;">Sun, Dec 20</span>
+      <span style="flex:1 1 220px;font-family:Georgia,'Times New Roman',serif;font-size:14px;color:var(--text-muted,#9a948a);"></span>
+      <span style="display:flex;flex-wrap:wrap;gap:6px;"><button class="morning-play" data-day="2" data-list="wake" data-track="0">&#9654; 6 AM wake-up</button> <button class="morning-play" data-day="2" data-list="digest" data-track="0">&#9654; poem · lesson · poem</button> <button class="morning-play" data-day="2" data-list="parts" data-track="0">lesson</button> <button class="morning-play" data-day="2" data-list="parts" data-track="1">poem</button></span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding:9px 0;border-top:1px solid rgba(216,178,90,0.15);">
+      <span style="font-size:13px;color:var(--text,#e8e6e1);min-width:96px;">Sat, Dec 19</span>
+      <span style="flex:1 1 220px;font-family:Georgia,'Times New Roman',serif;font-size:14px;color:var(--text-muted,#9a948a);"></span>
+      <span style="display:flex;flex-wrap:wrap;gap:6px;"><button class="morning-play" data-day="3" data-list="wake" data-track="0">&#9654; 6 AM wake-up</button> <button class="morning-play" data-day="3" data-list="digest" data-track="0">&#9654; poem · lesson · poem</button> <button class="morning-play" data-day="3" data-list="parts" data-track="0">lesson</button> <button class="morning-play" data-day="3" data-list="parts" data-track="1">poem</button></span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;padding:9px 0;border-top:1px solid rgba(216,178,90,0.15);">
+      <span style="font-size:13px;color:var(--text,#e8e6e1);min-width:96px;">Fri, Dec 18</span>
+      <span style="flex:1 1 220px;font-family:Georgia,'Times New Roman',serif;font-size:14px;color:var(--text-muted,#9a948a);"></span>
+      <span style="display:flex;flex-wrap:wrap;gap:6px;"><button class="morning-play" data-day="4" data-list="wake" data-track="0">&#9654; 6 AM wake-up</button> <button class="morning-play" data-day="4" data-list="digest" data-track="0">&#9654; poem · lesson · poem</button> <button class="morning-play" data-day="4" data-list="parts" data-track="0">lesson</button> <button class="morning-play" data-day="4" data-list="parts" data-track="1">poem</button></span>
+    </div>
+    <script>var pastMornings = [{"wake": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/wakeup-echo.mp3", "name": "Dec 22 · the 6 AM wake-up"}], "digest": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem-first.mp3", "name": "Dec 22 · Poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem-preface.mp3", "name": "Dec 22 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem-again.mp3", "name": "Dec 22 · Poem, again"}], "parts": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem-preface.mp3", "name": "Dec 22 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem.mp3", "name": "Dec 22 · Poem"}]}, {"wake": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-21/wakeup-echo.mp3", "name": "Dec 21 · the 6 AM wake-up"}], "digest": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-21/poem-first.mp3", "name": "Dec 21 · Poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-21/poem-preface.mp3", "name": "Dec 21 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-21/poem-again.mp3", "name": "Dec 21 · Poem, again"}], "parts": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-21/poem-preface.mp3", "name": "Dec 21 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-21/poem.mp3", "name": "Dec 21 · Poem"}]}, {"wake": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-20/wakeup-echo.mp3", "name": "Dec 20 · the 6 AM wake-up"}], "digest": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-20/poem-first.mp3", "name": "Dec 20 · Poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-20/poem-preface.mp3", "name": "Dec 20 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-20/poem-again.mp3", "name": "Dec 20 · Poem, again"}], "parts": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-20/poem-preface.mp3", "name": "Dec 20 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-20/poem.mp3", "name": "Dec 20 · Poem"}]}, {"wake": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-19/wakeup-echo.mp3", "name": "Dec 19 · the 6 AM wake-up"}], "digest": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-19/poem-first.mp3", "name": "Dec 19 · Poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-19/poem-preface.mp3", "name": "Dec 19 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-19/poem-again.mp3", "name": "Dec 19 · Poem, again"}], "parts": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-19/poem-preface.mp3", "name": "Dec 19 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-19/poem.mp3", "name": "Dec 19 · Poem"}]}, {"wake": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-18/wakeup-echo.mp3", "name": "Dec 18 · the 6 AM wake-up"}], "digest": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-18/poem-first.mp3", "name": "Dec 18 · Poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-18/poem-preface.mp3", "name": "Dec 18 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-18/poem-again.mp3", "name": "Dec 18 · Poem, again"}], "parts": [{"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-18/poem-preface.mp3", "name": "Dec 18 · About the poem"}, {"src": "https://brief-sounds.bdmartel.workers.dev/m/2026-12-18/poem.mp3", "name": "Dec 18 · Poem"}]}];</script>
+  </div>
+  <!--/last-five-mornings-->
+  <div class="wakeup-control" style="display:flex;align-items:center;gap:12px;margin:0 0 24px;font-size:13px;color:var(--text-muted,#9a948a);flex-wrap:wrap;">
+    <span id="wakeupStatus">Wake-up: on</span>
+    <button id="skipBtn" style="background:none;border:1px solid #33312c;color:var(--text-muted,#9a948a);border-radius:14px;padding:4px 14px;font-size:12px;cursor:pointer;">Skip tomorrow</button>
+    <button id="toggleBtn" style="background:none;border:1px solid #33312c;color:var(--text-muted,#9a948a);border-radius:14px;padding:4px 14px;font-size:12px;cursor:pointer;">Turn off wake-up</button>
+  </div>
+  <div class="listen-bar" id="listenBar">
+    <div class="progress-fill" id="progressFill"></div>
+    <button class="skip-btn" id="prevBtn" aria-label="Previous section" title="Previous section">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+    </button>
+    <button class="listen-btn" id="listenBtn" aria-label="Listen to brief">
+      <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      <svg id="pauseIcon" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </button>
+    <button class="skip-btn" id="nextBtn" aria-label="Next section" title="Next section">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+    </button>
+    <div class="listen-label">
+      <span id="listenText">Listen to today's brief</span>
+      <small id="listenSub">Tap to hear a spoken summary</small>
+    </div>
+    <button class="speed-btn" id="speedBtn">1x</button>
+  </div>
+
+  <div class="ask-bar" id="askBar">
+    <div class="ask-prompt">Anything else you want to hear about?</div>
+    <div class="ask-input-row">
+      <input type="text" class="ask-input" id="askInput" placeholder="e.g. What did I work on in grow-together?">
+      <button class="ask-btn" id="askBtn">Ask</button>
+    </div>
+  </div>
+  <div class="ask-response" id="askResponse">
+    <div class="ask-response-header">
+      <span class="ask-response-title" id="askResponseTitle"></span>
+      <button class="session-play" id="askPlayBtn" title="Listen to response">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+    <div class="ask-response-body" id="askResponseBody"></div>
+  </div>
+
+<div class="session"><div class="session-body"><p>A quiet day away from the desk — nothing logged.</p></div></div>
+  <div class="projects-section">
+    <div class="projects-header">Projects</div>
+    <div class="projects-subtitle">107 active folders in ~/projects</div>
+    <div class="project-category">Active Client Work</div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/adelaide">
+      <div class="project-info">
+        <div class="project-name">adelaide</div>
+        <div class="project-desc">| Name | Role | Email | Phone |</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/spacepoint-revamp">
+      <div class="project-info">
+        <div class="project-name">spacepoint-revamp</div>
+        <div class="project-desc">Website rebuild for Spacepoint (space technology organization). Includes a homepage and a copy editing tool for managing site content.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-category">Farming</div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/grow-together">
+      <div class="project-info">
+        <div class="project-name">grow-together</div>
+        <div class="project-desc">Knowledge base and operational docs for the farming-as-a-service business.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-category">Tools</div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/cronjobs">
+      <div class="project-info">
+        <div class="project-name">cronjobs</div>
+        <div class="project-desc">Automated tasks, currently focused on printer test page generation and printing.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/daily-brief">
+      <div class="project-info">
+        <div class="project-name">daily-brief</div>
+        <div class="project-desc">Auto-generated daily audio briefing. Runs at 6 AM via macOS launchd. Deploys to GitHub Pages, opens in browser, plays intro audio.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/invoice">
+      <div class="project-info">
+        <div class="project-name">invoice</div>
+        <div class="project-desc">Self-contained invoice creation and management app. Dark theme, PDF generation via jsPDF, works offline and from file://.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/ops">
+      <div class="project-info">
+        <div class="project-name">ops</div>
+        <div class="project-desc">Operational planning and review repo. A lightweight overlay that tracks plans, decisions, and status across all projects without duplicating or moving existing work.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-category">Personal</div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/finance">
+      <div class="project-info">
+        <div class="project-name">finance</div>
+        <div class="project-desc">Ben's personal finance hub. Since September 13, 2026 it serves one goal: a house fund of $20,000 by September 15, 2027, run by the plan in `SAVINGS-PLAN-2026-27.md`. Everything else here (statement parsing, the ledger, the tracker) exists to measure that plan against real money.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/genetic-genealogy">
+      <div class="project-info">
+        <div class="project-name">genetic-genealogy</div>
+        <div class="project-desc">Martel/Gove family ancestry research centered on Goffstown, New Hampshire.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-category">Other</div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/aliceattie">
+      <div class="project-info">
+        <div class="project-name">aliceattie</div>
+        <div class="project-desc">Alice Attie's photography portfolio (12 pages, NextGEN galleries). Static since 2026-09-20: the WordPress install carried an injected malicious script since May 2026 and a 2011-era plugin set; exported to plain HTML.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/apple-data">
+      <div class="project-info">
+        <div class="project-name">apple-data</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/archive">
+      <div class="project-info">
+        <div class="project-name">archive</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/basement-waterproofing">
+      <div class="project-info">
+        <div class="project-name">basement-waterproofing</div>
+        <div class="project-desc">Assessment and repair of basement moisture issues at Concord St property. Working with John Parlatore from Groundworks.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/benmartel">
+      <div class="project-info">
+        <div class="project-name">benmartel</div>
+        <div class="project-desc">Ben's own main site at [benmartel.com](https://benmartel.com): &quot;Ben Martel, Web Design and Development&quot;, a dark page with his emblem and a grid of sites he built. This folder was made Dec 18, 2026 because the site had no project on the Mac. Subdomains (claude, memos, finance and so on) have their own projects; this one covers benmartel.com itself.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/bills">
+      <div class="project-info">
+        <div class="project-name">bills</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/bulkapparel-vis">
+      <div class="project-info">
+        <div class="project-name">bulkapparel-vis</div>
+        <div class="project-desc">BulkApparel only shows one color at a time. This is all 68 of them at once, with the</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/bumper-magnets">
+      <div class="project-info">
+        <div class="project-name">bumper-magnets</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/charlie-chronopoulos">
+      <div class="project-info">
+        <div class="project-name">charlie-chronopoulos</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/christmas-bread">
+      <div class="project-info">
+        <div class="project-name">christmas-bread</div>
+        <div class="project-desc">Ben's Christmas bread creative project (started Dec 21, 2026). Everything about the Christmas bread lives here: the bake, the look, the gifting and anything creative around it.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/claude-directory">
+      <div class="project-info">
+        <div class="project-name">claude-directory</div>
+        <div class="project-desc">Password-gated directory page listing every project in `~/projects/` (including nested session folders), served at **https://claude.benmartel.com**.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/claude-whetstone">
+      <div class="project-info">
+        <div class="project-name">claude-whetstone</div>
+        <div class="project-desc">The tool that sharpens the tool. A working pipeline for finding, testing, and adopting methods that make Claude perform better across all my projects — prompting techniques, skills, hooks, memory strategies, harness config, agent patterns.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/closet">
+      <div class="project-info">
+        <div class="project-name">closet</div>
+        <div class="project-desc">The shopping hub at **closet.benmartel.com**: the purchase gallery (what Ben owns) plus **Link Forge** at `/forge/` (what he's hunting — see its section below). One m/M gate covers both. A signed-out visit to a `/hunt/` or `/forge/` address sends him to the gate with `?next=` and lands him back on that address after the password (Dec 5, 2026; only those two folders are accepted as a landing place).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/common-ground-fair">
+      <div class="project-info">
+        <div class="project-name">common-ground-fair</div>
+        <div class="project-desc">Phone-first schedule for the 2026 Common Ground Country Fair (MOFGA, Unity ME), Sat Sept 26 and Sun Sept 27. Built in a claude.ai chat and published as a claude.ai artifact.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/compress-chat">
+      <div class="project-info">
+        <div class="project-name">compress-chat</div>
+        <div class="project-desc">Compress an AI chat conversation into a small, portable `context-capsule/v1` JSON</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/context-audit">
+      <div class="project-info">
+        <div class="project-name">context-audit</div>
+        <div class="project-desc">A one-time audit (repeat yearly) of everything Claude knows about Ben and his projects: global rules, memory, project CLAUDE.md files, SESSION_STATE notes, skills and voice memo indexes. Finds what is missing, stale, contradictory or lost, and fixes the clear cases. For Ben.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/contra">
+      <div class="project-info">
+        <div class="project-name">contra</div>
+        <div class="project-desc">Ben's tracker for everything contra dancing: dates, the series and halls around NH and the neighboring states, callers and bands, organizations, the Monadnock Folklore Society safety policy, and the flyers it all came from.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/counter">
+      <div class="project-info">
+        <div class="project-name">counter</div>
+        <div class="project-desc">Counts objects in a photo with Meta's Segment Anything 2 (`sam2.1_b.pt`, 160 MB), on the Mac's GPU.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/dental">
+      <div class="project-info">
+        <div class="project-name">dental</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/design-language">
+      <div class="project-info">
+        <div class="project-name">design-language</div>
+        <div class="project-desc">Ben's visual system of record. Read `design.md` first. `~/.claude/design` symlinks here.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/droplet-rebuild">
+      <div class="project-info">
+        <div class="project-name">droplet-rebuild</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/esp32">
+      <div class="project-info">
+        <div class="project-name">esp32</div>
+        <div class="project-desc">Ben exploring what he could do with an ESP32 microcontroller, to decide whether to buy one and which board.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/events">
+      <div class="project-info">
+        <div class="project-name">events</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/ezpass">
+      <div class="project-info">
+        <div class="project-name">ezpass</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/field-notes-rhythm">
+      <div class="project-info">
+        <div class="project-name">field-notes-rhythm</div>
+        <div class="project-desc">A project by Ben in the Field Notes look. Opened Dec 19, 2026 from the Design session. It is NOT a music project: Ben, Dec 19, 2026, &quot;No I was using music as an analogy&quot;. &quot;This particular music (field notes rhythm)&quot; was his way of naming the look and its feel. His words when he opened it: &quot;spin a new projects in this style that will change based on the updates made here when i say to pull the field notes updates ... the whole ecosystem of what we are working on gets integrated wherever i say so. for this perticular music (field notes rhythm)&quot;.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/fix-it">
+      <div class="project-info">
+        <div class="project-name">fix-it</div>
+        <div class="project-desc">Ben's repairs of things around the house: appliances, electronics, tools, anything that broke and got opened up. One folder per thing. Each folder has a README that says what was wrong, what was done, what is still open, and the photos taken along the way.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/gardening-landscaping">
+      <div class="project-info">
+        <div class="project-name">gardening-landscaping</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/gptimage">
+      <div class="project-info">
+        <div class="project-name">gptimage</div>
+        <div class="project-desc">ChatGPT (OpenAI) image generation CLI, pay-by-API. Sibling of `narrate` (TTS,</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/guides">
+      <div class="project-info">
+        <div class="project-name">guides</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/hardware">
+      <div class="project-info">
+        <div class="project-name">hardware</div>
+        <div class="project-desc">Ben's small-electronics work in one place: microcontrollers, Raspberry Pi, sensors and automation for the farm, the garden and home. Made Nov 30, 2026 at Ben's ask (&quot;let's link all these together ... moving them all into their own parent folder&quot;).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/health-insurance">
+      <div class="project-info">
+        <div class="project-name">health-insurance</div>
+        <div class="project-desc">&gt; On first load, read TRANSITION.md. It carries context from the parent session that spun this up.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/health">
+      <div class="project-info">
+        <div class="project-name">health</div>
+        <div class="project-desc">Ben's Apple Health data, copied from his iPhone into a local database on this Mac so Claude can answer questions about his steps, sleep, heart, workouts, weight and lab results.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/herbalism">
+      <div class="project-info">
+        <div class="project-name">herbalism</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/house">
+      <div class="project-info">
+        <div class="project-name">house</div>
+        <div class="project-desc">Everything about the house. Each folder is one area, with its own notes in plain words.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/hub">
+      <div class="project-info">
+        <div class="project-name">hub</div>
+        <div class="project-desc">This hub lives at `~/projects/hub/` and tracks orchestration for all projects at `~/projects/` (its parent directory). Each sibling directory up there is an independent project with its own git repo (or standalone folder).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/imgshop">
+      <div class="project-info">
+        <div class="project-name">imgshop</div>
+        <div class="project-desc">Fan one prompt out to multiple AI image engines in parallel and compare the results side by side. Built for shopping a design across engines without re-pasting prompts.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/incoming">
+      <div class="project-info">
+        <div class="project-name">incoming</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/internet-discount">
+      <div class="project-info">
+        <div class="project-name">internet-discount</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/iphone-upgrade">
+      <div class="project-info">
+        <div class="project-name">iphone-upgrade</div>
+        <div class="project-desc">Which iPhone Ben should upgrade to, worked out from what his projects need. Made Dec 21, 2026 at Ben's word, sent from the ops spins chat.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/jamesjano">
+      <div class="project-info">
+        <div class="project-name">jamesjano</div>
+        <div class="project-desc">James Jano's cues and scoring samples (Ben's old Brooklyn roommate), pulled from https://www.jamesjano.com/ into one continuous player Ben can run on his phone while working.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/jlpurcellarchitects.com">
+      <div class="project-info">
+        <div class="project-name">jlpurcellarchitects.com</div>
+        <div class="project-desc">Website, email hosting, and tech support for J. Lawrence &quot;Jay&quot; Purcell, architect (JL Purcell Architects AIA), 44 Main St., Peterborough, NH 03458. Ben also does garden, hedge, and hauling work at his house. Long relationship: web client since at least 2016, friends around town.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/kelley">
+      <div class="project-info">
+        <div class="project-name">kelley</div>
+        <div class="project-desc">Kelley is Ben's sister, SF-based artist (paintings on canvas + paper) and medium. Building her a portfolio/business site covering art and mediumship as one unified presence — &quot;the whole me.&quot;</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/kinetic-reels">
+      <div class="project-info">
+        <div class="project-name">kinetic-reels</div>
+        <div class="project-desc">Ideation folder: what Ben could do, across his own projects, with code-rendered kinetic typography reels (words animated in time with a voice, no footage, no face). Opened Nov 18, 2026 from the ops session.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/kitchen">
+      <div class="project-info">
+        <div class="project-name">kitchen</div>
+        <div class="project-desc">Ben's cooking: what to make with what's in the fridge, how to prep and cook it, and notes on cooks worth repeating. Just for Ben.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/lists">
+      <div class="project-info">
+        <div class="project-name">lists</div>
+        <div class="project-desc">Ben's phone-friendly lists (shopping runs, checklists) plus his recipe and how-to cards, at https://cards.benmartel.com, behind the shared benmartel.com sign-in.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/live-artical-disussion-app">
+      <div class="project-info">
+        <div class="project-name">live-artical-disussion-app</div>
+        <div class="project-desc">A platform for breaking down dense journalism into navigable, discussable trees. Paste an article, it gets structured into expandable sections and items. Each point can be commented on, discussed between users, or answered by Claude Opus 4.6.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/logs">
+      <div class="project-info">
+        <div class="project-name">logs</div>
+        <div class="project-desc">Every chat log and daily summary in one place, kept for later: to read them together and turn them into a bigger-picture story of what Ben has been building, deciding and living since March 2026.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/manuals">
+      <div class="project-info">
+        <div class="project-name">manuals</div>
+        <div class="project-desc">One master manual for everything Ben owns that has one (truck, tools, small engines, appliances, electronics, farm and garden gear), online at manuals.benmartel.com behind the shared benmartel.com sign-in, easy to use from the phone on the job. For Ben.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/maxt">
+      <div class="project-info">
+        <div class="project-name">maxt</div>
+        <div class="project-desc">Ben's project for MAXT, the makerspace where he does most of his woodworking and laser work. What this project covers is not set yet: Ben asked for it to be made and spun up on Nov 29, 2026 without saying more. Ask him first.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/models">
+      <div class="project-info">
+        <div class="project-name">models</div>
+        <div class="project-desc">Ben's research on Claude models: which model and effort level actually pays off for his kind of work. One home for all of it (moved out of ops Dec 21, 2026 at Ben's word).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/mom-80th-videos">
+      <div class="project-info">
+        <div class="project-name">mom-80th-videos</div>
+        <div class="project-desc">The tribute videos friends and family recorded for Mary Anne Martel's (Ben's mom's) surprise 80th birthday, Nov 18, 2023, at The Root, Temple, NH. Made Dec 11, 2026 at Ben's ask: &quot;find the videos in total then take it from there&quot;.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/mom-health">
+      <div class="project-info">
+        <div class="project-name">mom-health</div>
+        <div class="project-desc">A private running record of Ben's mom's (Mary Anne's) health: what she reports, what was noticed, and what was looked up, so Ben can look back at dates and symptoms when it matters. For Ben only.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/mom-ipad">
+      <div class="project-info">
+        <div class="project-name">mom-ipad</div>
+        <div class="project-desc">Freeing space on Ben's mom's (Mary Anne's) iPad, which is full, and keeping it from filling up again. For Ben, who is with her and does the tapping.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/mom">
+      <div class="project-info">
+        <div class="project-name">mom</div>
+        <div class="project-desc">Ben's mom's (Mary Anne's) important papers and information in one place. For Ben only. Started Dec 17, 2026 (&quot;Pull any important seeming info/documents and let's put it in a mom folder and put health in that&quot;).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/narrate">
+      <div class="project-info">
+        <div class="project-name">narrate</div>
+        <div class="project-desc">CLI engine for on-demand text-to-speech narration using ElevenLabs v3. Feed it text, get quality spoken audio back. Built for Ben's workflow -- callable from any session or piped from Claude output.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/new-friends">
+      <div class="project-info">
+        <div class="project-name">new-friends</div>
+        <div class="project-desc">Personal folder (renamed from relationship-building, 2026-08-27). Notes, context, and research for people Ben is getting to know.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/news">
+      <div class="project-info">
+        <div class="project-name">news</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/poetry">
+      <div class="project-info">
+        <div class="project-name">poetry</div>
+        <div class="project-desc">Ben's poetry folder. Opened Nov 8, 2026, from the random-tasks session. Purpose to be filled in by Ben in the first session.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/productivity">
+      <div class="project-info">
+        <div class="project-name">productivity</div>
+        <div class="project-desc">This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/random-tasks">
+      <div class="project-info">
+        <div class="project-name">random-tasks</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/reading">
+      <div class="project-info">
+        <div class="project-name">reading</div>
+        <div class="project-desc">A small, private site collecting book recommendations chosen for **how Ben thinks**, not what he does for work. Grew out of the therapy project: the recommendations quote his private reflection record, which is why the site is gated.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/real-estate">
+      <div class="project-info">
+        <div class="project-name">real-estate</div>
+        <div class="project-desc">Property research and purchase due diligence. Started July 2026 with 85 Summer St, Peterborough NH.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/recycling">
+      <div class="project-info">
+        <div class="project-name">recycling</div>
+        <div class="project-desc">A public research project tracking where recyclables physically end up, who buys them, what the per-ton economics look like, and the measured environmental impact of each path. Starting with Peterborough, New Hampshire.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/remind">
+      <div class="project-info">
+        <div class="project-name">remind</div>
+        <div class="project-desc">Reminder emails for Ben (built Nov 1, 2026). `remind` (symlinked into ~/bin) sends commands over ssh to `remind_server.py` on the droplet; cron `/etc/cron.d/remind` runs `send-due` every 5 minutes. Pending and sent reminders live in `/root/remind/reminders.json`, the log in `/root/remind/remind.log`.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/room-scan">
+      <div class="project-info">
+        <div class="project-name">room-scan</div>
+        <div class="project-desc">Ben's own iPhone app, Room Scan: he walks through a room with his iPhone 16 Pro Max, the phone's depth sensor measures it, and he gets the room's dimensions, every wall, door and window, and the width, height and depth of cupboards and other things, plus a 3D model. No account, no subscription, nothing from the App Store. Just for Ben.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/sandbox">
+      <div class="project-info">
+        <div class="project-name">sandbox</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/security-check">
+      <div class="project-info">
+        <div class="project-name">security-check</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/server">
+      <div class="project-info">
+        <div class="project-name">server</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/sewing">
+      <div class="project-info">
+        <div class="project-name">sewing</div>
+        <div class="project-desc">Ben's sewing project workspace (site/app). Purpose to be defined — this repo is the container and deploy pipeline, ready for content.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/shape-note-song">
+      <div class="project-info">
+        <div class="project-name">shape-note-song</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/sharonrousseau">
+      <div class="project-info">
+        <div class="project-name">sharonrousseau</div>
+        <div class="project-desc">Sharon Rousseau's writing and photography site. Static since 2026-09-20: the WordPress install was the entry point for the droplet compromise, and Sharon last published in December 2018, so the site was exported to plain HTML.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/shopping">
+      <div class="project-info">
+        <div class="project-name">shopping</div>
+        <div class="project-desc">gallery and the forge).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/short-term-rental">
+      <div class="project-info">
+        <div class="project-name">short-term-rental</div>
+        <div class="project-desc">Everything for the one listing Ben co-hosts with Mary Anne: &quot;Studio Apt with Full Kitchen&quot;, Peterborough NH. It is listed on Airbnb and on Vrbo, and priced on both by PriceLabs.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/sleep-app">
+      <div class="project-info">
+        <div class="project-name">sleep-app</div>
+        <div class="project-desc">Ben's personal iPhone sleep app. It listens overnight, catches snoring, talking, coughing and the noises that wake him (his pets included), estimates sleep from movement sounds the way phone sleep apps do, saves results to Apple Health, and copies every night and clip off the phone. Personal use only, signed with a free Apple ID. PLAN.md has the design decisions and why.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/social-locations-app">
+      <div class="project-info">
+        <div class="project-name">social-locations-app</div>
+        <div class="project-desc">Pulls public posts from Snapchat, TikTok, Instagram and Facebook that were made within a range of a ZIP code, a phone area code or a town, inside a date window. Runs on your Mac and opens in the browser.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/sourdough">
+      <div class="project-info">
+        <div class="project-name">sourdough</div>
+        <div class="project-desc">Ben's sourdough baking: loaves, bakes, photos and notes on what worked.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/stars">
+      <div class="project-info">
+        <div class="project-name">stars</div>
+        <div class="project-desc">The Reading: Ben's private page at https://stars.benmartel.com, built around Amelia's astrology reading of his chart, a recorded Google Voice call of Apr 4, 2014. Rebuilt Dec 19, 2026 (Ben: &quot;let's start over. you lead&quot;) around what she said instead of around the recording: the reading in short, eight things she said (each with her line and a way to hear it), her advice as a checklist, the dates she gave beside what happened, his side of the call, the chart wheel, then the whole call with chapters and transcript.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/store">
+      <div class="project-info">
+        <div class="project-name">store</div>
+        <div class="project-desc">Ben's idea (Dec 6, 2026): a business, and a website, called simply STORE. A big printed wooden sign that says STORE, and a shop full of things for keeping: seeds, grains, keeper crops (squash, onions, garlic, potatoes, apples), dry beans, jars, crocks, and the other things you'd imagine in a store for storing.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/taxes">
+      <div class="project-info">
+        <div class="project-name">taxes</div>
+        <div class="project-desc">Personal tax filing workspace for Ben Martel. Each year gets its own subfolder.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/therapy">
+      <div class="project-info">
+        <div class="project-name">therapy</div>
+        <div class="project-desc">A private, periodically-updated knowledge base built from Ben's reflection / &quot;therapy&quot; sessions with Claude. Tracks the tools, techniques, concepts, and ideas that surface over time, structured so they're searchable and trackable.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/todo">
+      <div class="project-info">
+        <div class="project-name">todo</div>
+        <div class="project-desc">Ben's day plan as one page, behind the shared benmartel.com sign-in (password m). Built Oct 15, 2026 at his request: a one-pager he can refer to, updated whenever a day plan comes through, with each older plan moved to an archive link on the same subdomain.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/tori-staining">
+      <div class="project-info">
+        <div class="project-name">tori-staining</div>
+        <div class="project-desc">Exterior finish work at Tori and Bob Haring-Smith's house in Peterborough: Ben stains the decks and steps carpenter Matt Smith replaces, primes the bare wood that gets the house red, and paints it red. Client-facing one-pager lives at tori-staining.benmartel.com.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/trackpad-return">
+      <div class="project-info">
+        <div class="project-name">trackpad-return</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/tundra">
+      <div class="project-info">
+        <div class="project-name">tundra</div>
+        <div class="project-desc">Home base for anything related to Ben's truck: a 2013 Toyota Tundra Double Cab, forest green, 8-foot bed, 5.7L V8. Repairs, parts research, maintenance history, receipts, photos. When Ben brings up a truck issue, work it from this folder.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/untitled folder">
+      <div class="project-info">
+        <div class="project-name">untitled folder</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/video">
+      <div class="project-info">
+        <div class="project-name">video</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/voice-memos">
+      <div class="project-info">
+        <div class="project-name">voice-memos</div>
+        <div class="project-desc">Ben's iPhone Voice Memos, synced through iCloud to this Mac. Started Nov 23, 2026 at Ben's word (&quot;Spin up a new voice memos project and session&quot;).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/voice-pipeline">
+      <div class="project-info">
+        <div class="project-name">voice-pipeline</div>
+        <div class="project-desc">Custom voice-to-prompt tool for macOS. Speak naturally, get clean text or structured prompts pasted wherever your cursor is. Replaces tools like Superwhisper with a fully local transcription pipeline and optional AI rewriting via Claude.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/voice-recorder">
+      <div class="project-info">
+        <div class="project-name">voice-recorder</div>
+        <div class="project-desc">A field recording pipeline: a single-file iOS PWA records audio, uploads to a droplet, and an hourly job on the Mac pulls recordings home, transcribes them with `faster-whisper`, diarizes with `pyannote`, identifies Ben via voiceprint, and labels each clip with Claude Haiku.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/vote">
+      <div class="project-info">
+        <div class="project-name">vote</div>
+        <div class="project-desc">Ben's research for decisions at the ballot box.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/watchdog">
+      <div class="project-info">
+        <div class="project-name">watchdog</div>
+        <div class="project-desc">This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/waystousejev">
+      <div class="project-info">
+        <div class="project-name">waystousejev</div>
+        <div class="project-desc">Ways to Use Jev: a public showcase of real projects built on TypeSafe AI's Jev decision model. Each example is explained on the page (what it does, what Jev decides, why it matters) with the actual questions it asks Jev shown inline. Frontier and trendsetting uses lead. Built to be useful to Ben and to earn money (sponsor slot, newsletter, open API).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/weather">
+      <div class="project-info">
+        <div class="project-name">weather</div>
+        <div class="project-desc">Ben's weather projects: the existing weather history viewer and a new phone weather app for his own place.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/wedding-sticker">
+      <div class="project-info">
+        <div class="project-name">wedding-sticker</div>
+        <div class="project-desc">Custom sticker label design for wedding favor cookies (Philly Cookie Company shortbread). Havala &amp; Ryan's wedding, 9.5.2026, coastal theme.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/what-to-watch">
+      <div class="project-info">
+        <div class="project-name">what-to-watch</div>
+        <div class="project-desc">Ben's go-to place for good shows and movies new to him, picked to his taste and the services he has.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/wishlist">
+      <div class="project-info">
+        <div class="project-name">wishlist</div>
+        <div class="project-desc">Ben's Christmas wish list for his sister and mom, live at [wishlist.benmartel.com](https://wishlist.benmartel.com). Anyone with the link can read it (noindex); only Ben, signed in with the shared benmartel.com sign-in, sees the add form, the Remove buttons and the review pass.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/woodworking">
+      <div class="project-info">
+        <div class="project-name">woodworking</div>
+        <div class="project-desc">On first load, read TRANSITION.md (context from the parent session that spun this up).</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+    <div class="project-item" data-path="/Users/a7-13-2024/projects/works">
+      <div class="project-info">
+        <div class="project-name">works</div>
+        <div class="project-desc">Ben's finished original works (art, labels, builds), indexed in WORKS.md and shown at [works.benmartel.com](https://works.benmartel.com) behind the shared benmartel.com sign-in. Finished pieces only; each points to the project where it lives, nothing is moved here.</div>
+      </div>
+      <a class="proj-continue" href="#">Continue</a>
+    </div>
+  </div>
+</div>
+
+<div class="wu-transport" id="wuTransport">
+  <button id="wuPrev" aria-label="Previous part" title="Previous part">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+  </button>
+  <button id="wuToggle" aria-label="Play or pause" title="Play/pause">
+    <svg id="wuTogIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+  </button>
+  <button id="wuNext" aria-label="Next part" title="Next part">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+  </button>
+  <span class="wu-name" id="wuName"></span>
+</div>
+
+<button class="fab" id="fab" aria-label="Listen">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
+</button>
+
+<div class="memo-toolbar" id="memoToolbar">
+  <span class="memo-count" id="memoCount">0 selected</span>
+  <button class="memo-btn" id="memoGenBtn">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 14c1.66 0 2.99-1.34 2.99-3L15 5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z"/></svg>
+    Create Voice Memo
+  </button>
+  <button class="memo-cancel" id="memoCancelBtn">Clear</button>
+</div>
+
+<script>
+(function() {
+  var sections = [];
+  var sessionLookup = {"sharp-hotkey":"/Users/a7-13-2024/projects/voice-pipeline/input-mapper","yankee-swap-potting-soil":"/Users/a7-13-2024/projects/grow-together","vote-jonah-wheeler":"/Users/a7-13-2024/projects/vote","finance-health-plan-enroll":"/Users/a7-13-2024/projects/finance","diy-sensor-aggregation":"/Users/a7-13-2024/projects/explore/raspberry-pi-farm-automation","home-chores-task-push":"/Users/a7-13-2024/projects/productivity","voice-pipeline-mic-resilience":"/Users/a7-13-2024/projects/voice-pipeline","about-ben-page":"/Users/a7-13-2024/projects/benmartel","charlie-chronopoulos":"/Users/a7-13-2024/projects/charlie-chronopoulos","models-start":"/Users/a7-13-2024/projects/models","genetic-genealogy":"/Users/a7-13-2024/projects/genetic-genealogy","droplet-rebuild":"/Users/a7-13-2024/projects/droplet-rebuild","tax-2024-loan-figures":"/Users/a7-13-2024/projects/taxes","claude-whetstone-setup":"/Users/a7-13-2024/projects","faas-folder-survey":"/Users/a7-13-2024/projects","plant-pages-layout-route":"/Users/a7-13-2024/projects/ops","buckwheat-august-window":"/Users/a7-13-2024/projects/grow-together","barbara-dever-followup":"/Users/a7-13-2024/projects/barbara-dever","playwright-cli-vs-mcp":"/Users/a7-13-2024/projects/notebooklm-data-extractor","daily-brief-poem-fix-landed":"/Users/a7-13-2024/projects/daily-brief","therapy-emily-read":"/Users/a7-13-2024/projects/therapy","sites-footer-open-all":"/Users/a7-13-2024/projects/ops","poshmark-url-filters":"/Users/a7-13-2024/projects/shopping","superwhisper-clipboard":"/Users/a7-13-2024/projects/adelaide","herbalism-products":"/Users/a7-13-2024/projects/herbalism","bulb-depth-tori-hours":"/Users/a7-13-2024/projects/grow-together","closet-purchase-data":"/Users/a7-13-2024/projects","model-effort-test-plan":"/Users/a7-13-2024/projects/ops","sleep-app":"/Users/a7-13-2024/projects/sleep-app","kitchen-start":"/Users/a7-13-2024/projects/kitchen","sara-magnet-text":"/Users/a7-13-2024/projects/bumper-magnets","lists-fridge-button":"/Users/a7-13-2024/projects/lists","bulkapparel-color-browser":"/Users/a7-13-2024/projects/bulkapparel-vis","dashboard-resume-button":"/Users/a7-13-2024/projects","tori-fall-rundown-oct4":"/Users/a7-13-2024/projects/grow-together","rental-door-note-welcome":"/Users/a7-13-2024/projects/house/short-term-rental","orient-and-commit-cleanup":"/Users/a7-13-2024/projects/grow-together","woodworking-christmas-stands":"/Users/a7-13-2024/projects/woodworking","jamesjano-playlist":"/Users/a7-13-2024/projects/jamesjano","texting-savannah-watch":"/Users/a7-13-2024/projects/ops/texting","escape-key-fix":"/Users/a7-13-2024/projects","daily-brief-alexa-morning-fix":"/Users/a7-13-2024/projects/daily-brief","house-upkeep-heating":"/Users/a7-13-2024/projects/house/upkeep","finance-jars-and-alerts":"/Users/a7-13-2024/projects/finance","tori-todo-nov25":"/Users/a7-13-2024/projects/lists","tori-care-pages":"/Users/a7-13-2024/projects/grow-together","maxt-start":"/Users/a7-13-2024/projects/maxt","stars":"/Users/a7-13-2024/projects/ops","whetstone-aidb-15-ways":"/Users/a7-13-2024/projects/claude-whetstone","what-to-watch-tonight":"/Users/a7-13-2024/projects/what-to-watch","finance-ledger-paper-cancel":"/Users/a7-13-2024/projects/finance","events-footer-tap":"/Users/a7-13-2024/projects/events","daily-brief-mar20":"/Users/a7-13-2024/projects/daily-brief","therapy-whitman-sec3":"/Users/a7-13-2024/projects/therapy","timeline-editor":"/Users/a7-13-2024/projects/ops","daily-brief-page":"/Users/a7-13-2024/projects/daily-brief","mom-ipad":"/Users/a7-13-2024/projects/mom-ipad","reading-new-yorker-route":"/Users/a7-13-2024/projects/reading","tori-collected-shelf-sept15":"/Users/a7-13-2024/projects/grow-together","summery-male-fabric-scheme":"/Users/a7-13-2024/projects/sewing","tori-christmas-card":"/Users/a7-13-2024/projects/grow-together/clients/tori","poshmark-reposh-wrangler-jeans":"/Users/a7-13-2024/projects/sell/used","usage-strategy-model-tiers":"/Users/a7-13-2024/projects","finance-pine-last-one":"/Users/a7-13-2024/projects/finance","screen-usb":"/Users/a7-13-2024/projects/hardware/screen-usb","finance-plaid-compare":"/Users/a7-13-2024/projects/finance","waystousejev-jev-api-setup":"/Users/a7-13-2024/waystousejev.com","daily-brief-real-recordings":"/Users/a7-13-2024/projects/daily-brief","texting-gerad-duet":"/Users/a7-13-2024/projects/ops/texting","daily-brief-remote-status":"/Users/a7-13-2024/projects/daily-brief","washing-machine-f9e1":"/Users/a7-13-2024/projects/washing-maching","gove-martel-genealogy-research":"/Users/a7-13-2024/projects/family/ancestry","session-status-check":"/Users/a7-13-2024/projects/ops","productivity-idle-close":"/Users/a7-13-2024/projects/productivity","poem-comments":"/Users/a7-13-2024/projects/daily-brief","projects-folder-assessment":"/Users/a7-13-2024/projects","state-of-play-notebook":"/Users/a7-13-2024/projects/random-tasks","closet-link-forge":"/Users/a7-13-2024/projects/closet","lists-gift-list":"/Users/a7-13-2024/projects/lists","therapy-therapist-lookup":"/Users/a7-13-2024/projects/therapy","uppercase-renames":"/Users/a7-13-2024/projects","free-readaloud-voice":"/Users/a7-13-2024/projects/common-ground-fair","wilton-garden-task-push":"/Users/a7-13-2024/projects/productivity","bulkapparel-deals-check":"/Users/a7-13-2024/projects/bulkapparel-vis","sara-contra-firelight":"/Users/a7-13-2024/projects/new-friends","kurt-photo-setup":"/Users/a7-13-2024/projects","wedding-sticker":"/Users/a7-13-2024/projects/wedding-sticker","bills-setup":"/Users/a7-13-2024/projects/bills","voice-memos-start":"/Users/a7-13-2024/projects/voice-memos","website-first-level":"/Users/a7-13-2024/projects/ops","sara-play-answer":"/Users/a7-13-2024/projects/new-friends","productivity-app-build":"/Users/a7-13-2024/projects/productivity","1password-cleanup":"/Users/a7-13-2024/projects/security-check","financing-outlook-2027":"/Users/a7-13-2024/projects/real-estate","spins":"/Users/a7-13-2024/projects/ops","mom-delta-flight":"/Users/a7-13-2024/projects/mom-delta-flight","therapy-toolkit-print":"/Users/a7-13-2024/projects/therapy","what-to-watch-fresh-20":"/Users/a7-13-2024/projects/what-to-watch","vote-wheeler-reasons":"/Users/a7-13-2024/projects/vote","manuals":"/Users/a7-13-2024/projects/manuals","adelaide-key-reply":"/Users/a7-13-2024/projects/ops","blank-bed-map-card":"/Users/a7-13-2024/projects/grow-together","rental-calendar-links":"/Users/a7-13-2024/projects/house/short-term-rental","tori-field-notes":"/Users/a7-13-2024/projects/grow-together","audit-page-improve-button":"/Users/a7-13-2024/projects/context-audit","today-alexa-text-mom":"/Users/a7-13-2024/projects/productivity","tax-2026-estimated":"/Users/a7-13-2024/projects/taxes","finance-own-password":"/Users/a7-13-2024/projects/finance","labeer-driver-vetting":"/Users/a7-13-2024/projects/security-check","pages-status":"/Users/a7-13-2024/projects/ops","cory-garden-advice":"/Users/a7-13-2024/projects/grow-together","jlpurcell-subscription-cancel":"/Users/a7-13-2024/projects/jlpurcellarchitects.com","finance-jars-recurring":"/Users/a7-13-2024/projects/finance","commit-garden-updates":"/Users/a7-13-2024/projects/grow-together","imessage-search-fix":"/Users/a7-13-2024/projects/apple-data/imessage-search","washer-energy-question":"/Users/a7-13-2024/projects/fix-it","85-summer-st-status-record":"/Users/a7-13-2024/projects/real-estate","e-ink":"/Users/a7-13-2024/projects/hardware/e-ink","whetstone-anti-ai-tells":"/Users/a7-13-2024/projects/claude-whetstone","video-compress":"/Users/a7-13-2024/projects/ops","ancestry-census-transcription":"/Users/a7-13-2024/projects/family/ancestry","tori-staining-setup":"/Users/a7-13-2024/projects","brandy-vrbo-review-reply":"/Users/a7-13-2024/projects/house/short-term-rental","weather-app":"/Users/a7-13-2024/projects/weather","texting-mom-david":"/Users/a7-13-2024/projects/ops/texting","mom-health":"/Users/a7-13-2024/projects/mom-health","daily-brief-repeated-line":"/Users/a7-13-2024/projects/daily-brief","belletetes-gifts":"/Users/a7-13-2024/projects/ops","eth-garden-wakeup-overlay":"/Users/a7-13-2024/projects/daily-brief","closet-new-purchases":"/Users/a7-13-2024/projects/closet","rename-remote-session":"/Users/a7-13-2024/projects","clawed-spec-library":"/Users/a7-13-2024/projects","compost-monitor-link":"/Users/a7-13-2024/projects","brief-player-fix":"/Users/a7-13-2024/projects/daily-brief","kinetic-reels-samples":"/Users/a7-13-2024/projects/kinetic-reels","effort-level-fix":"/Users/a7-13-2024/projects/ops","finance-savings-plan":"/Users/a7-13-2024/projects/finance","daily-brief-narrate-voice":"/Users/a7-13-2024/projects/daily-brief","voice-memo-poem":"/Users/a7-13-2024/projects/poetry","meetup-account-disabled":"/Users/a7-13-2024/projects/troublshooting","recycling-scaffold":"/Users/a7-13-2024/projects","aliceattie-www-email":"/Users/a7-13-2024/projects","garden-bed-update":"/Users/a7-13-2024/projects/grow-together","ops-idle-tab-dec17":"/Users/a7-13-2024/projects/ops","therapy-site":"/Users/a7-13-2024/projects/therapy","global-link-rule":"/Users/a7-13-2024/projects/contra","voice-memos-inbox":"/Users/a7-13-2024/projects/voice-memos","grow-together-hub-deploy":"/Users/a7-13-2024/projects/grow-together","incoming-queue-integration":"/Users/a7-13-2024/projects/grow-together","bumper-magnets-moose-yellow":"/Users/a7-13-2024/projects/bumper-magnets","voice-pipeline-build":"/Users/a7-13-2024/projects/notebooklm-data-extractor","remove-face-id-login":"/Users/a7-13-2024/projects","flower-press-window":"/Users/a7-13-2024/projects/new-friends","sara-latest-text":"/Users/a7-13-2024/projects/new-friends","today-list-memo97":"/Users/a7-13-2024/projects/productivity","mapper-drag-fix":"/Users/a7-13-2024/projects","what-to-watch-small-prophets":"/Users/a7-13-2024/projects/what-to-watch","statements-tori-check":"/Users/a7-13-2024/projects/finance","quiet-chrome-and-reminders":"/Users/a7-13-2024/projects/ops","kelley-website-kickoff":"/Users/a7-13-2024/projects/kelley","news-daily":"/Users/a7-13-2024/projects/news","ops-memo-routing":"/Users/a7-13-2024/projects/ops","apple-health-connect":"/Users/a7-13-2024/projects/health","kitchen-cabbage":"/Users/a7-13-2024/projects/kitchen","news-three-sides":"/Users/a7-13-2024/projects/news","mom-80th-videos":"/Users/a7-13-2024/projects/mom-80th-videos","business-contact-cards":"/Users/a7-13-2024/projects/ops","space-heater-warranty":"/Users/a7-13-2024/projects/fix-it","field-notes-rhythm":"/Users/a7-13-2024/projects/field-notes-rhythm","song-idea-pinned-on-a-wall":"/Users/a7-13-2024/projects/poetry","today-page-utility-redesign":"/Users/a7-13-2024/projects/productivity","invoice-hosting-migration":"/Users/a7-13-2024/projects/invoice","extend-crop-dates":"/Users/a7-13-2024/projects/grow-together","johnnys-seed-order":"/Users/a7-13-2024/projects/grow-together","iphone-upgrade":"/Users/a7-13-2024/projects/iphone-upgrade","vote-issues-list":"/Users/a7-13-2024/projects/vote","watchdog-init":"/Users/a7-13-2024/projects/watchdog","lists-projects-page-sessions":"/Users/a7-13-2024/projects/lists","internet-discount":"/Users/a7-13-2024/projects/internet-discount","cli-anything-research":"/Users/a7-13-2024/projects/notebooklm-data-extractor","finance-bank-sync":"/Users/a7-13-2024/projects/finance","loveseat-pillow-fabric":"/Users/a7-13-2024/projects/sewing","daily-brief-poem-and-ask-fix":"/Users/a7-13-2024/projects/daily-brief","common-ground-fair-setup":"/Users/a7-13-2024/projects/common-ground-fair","dental":"/Users/a7-13-2024/projects/dental","woodworking-flower-press":"/Users/a7-13-2024/projects/woodworking","website-footer":"/Users/a7-13-2024/projects/ops","listings-aggregator":"/Users/a7-13-2024/projects/real-estate","stain-mix-label":"/Users/a7-13-2024/projects/grow-together","kelley-rates-update":"/Users/a7-13-2024/projects","project-inventory":"/Users/a7-13-2024/projects","85-summer-st-deep-dive":"/Users/a7-13-2024/projects/real-estate","relationship-building-sara-june":"/Users/a7-13-2024/projects/new-friends","store":"/Users/a7-13-2024/projects/store","what-to-watch-first-picks":"/Users/a7-13-2024/projects/what-to-watch","tori-property-imagery":"/Users/a7-13-2024/projects/grow-together","lists-alexa-groceries":"/Users/a7-13-2024/projects/lists","field-recorder-app":"/Users/a7-13-2024/projects","daily-brief-all-poems":"/Users/a7-13-2024/projects/daily-brief","video-poem-reels":"/Users/a7-13-2024/projects/video","therapy-fresh-tools":"/Users/a7-13-2024/projects/therapy","cynthia-hajjar-wix":"/Users/a7-13-2024/projects","closet-bulkapparel-order3":"/Users/a7-13-2024/projects/closet","esp32":"/Users/a7-13-2024/projects/hardware/esp32","closet-first-sale":"/Users/a7-13-2024/projects/closet","airbnb-fee-migration":"/Users/a7-13-2024/projects/airbnb","shape-note-song":"/Users/a7-13-2024/projects/shape-note-song","sara-movie-text":"/Users/a7-13-2024/projects","bed-plan-727-field-note":"/Users/a7-13-2024/projects/grow-together","server":"/Users/a7-13-2024/projects/server","bed-frame-inspo":"/Users/a7-13-2024/projects/DIY/bed-frame","gateway-bridge":"/Users/a7-13-2024/projects/hardware","adelaide-sheets-menus":"/Users/a7-13-2024/projects/adelaide","social-locations-app":"/Users/a7-13-2024/projects/social-locations-app","herbalism":"/Users/a7-13-2024/projects/herbalism","lists-alexa-claude":"/Users/a7-13-2024/projects/lists","webflow-mcp-phase-setup":"/Users/a7-13-2024/projects/adelaide","nano-banana-imagegen":"/Users/a7-13-2024/projects","cmux-input-highlight":"/Users/a7-13-2024/projects/design-language","grow-together-status-oct2":"/Users/a7-13-2024/projects/grow-together","task-category-picker":"/Users/a7-13-2024/projects/productivity","cleave-hub-from-projects":"/Users/a7-13-2024/projects","matt-staining-text":"/Users/a7-13-2024/projects/grow-together","woodland-garden-site":"/Users/a7-13-2024/projects/grow-together","narrate-voice-global":"/Users/a7-13-2024/projects/grow-together","context-audit":"/Users/a7-13-2024/projects/context-audit","tori-seasonal-plan":"/Users/a7-13-2024/projects/grow-together","whetstone-fifteen-tips":"/Users/a7-13-2024/projects/claude-whetstone","seedling-restock":"/Users/a7-13-2024/projects/ops","weather-history-app":"/Users/a7-13-2024/projects","maxt-business-lab":"/Users/a7-13-2024/projects/maxt","tori-week-close-oct5":"/Users/a7-13-2024/projects/grow-together","manchester-shopping-list":"/Users/a7-13-2024/projects","adelaide-beverage-build":"/Users/a7-13-2024/projects/adelaide","decide-page":"/Users/a7-13-2024/projects/claude-directory","daily-brief-launchd-fix":"/Users/a7-13-2024/projects/daily-brief","sessions-closeout":"/Users/a7-13-2024/projects/ops","droplet-php-cve":"/Users/a7-13-2024/projects/droplet-rebuild","kelley-content-search":"/Users/a7-13-2024/projects/kelley","wishlist":"/Users/a7-13-2024/projects/wishlist","ezpass-login-block":"/Users/a7-13-2024/projects/ezpass","tundra-insurance":"/Users/a7-13-2024/projects/tundra","black-friday":"/Users/a7-13-2024/projects/black-friday","trackpad-return-hack":"/Users/a7-13-2024/projects","finance-live-bank-feed":"/Users/a7-13-2024/projects/finance","claude-directory-page":"/Users/a7-13-2024/projects","health-insurance":"/Users/a7-13-2024/projects/health-insurance","costume":"/Users/a7-13-2024/projects/costume","dna-ancestry-research":"/Users/a7-13-2024/projects/family/ancestry","somoreseeds-full-audit":"/Users/a7-13-2024/projects/grow-together","wishlist-session":"/Users/a7-13-2024/projects/black-friday","productivity-calendar-bridge":"/Users/a7-13-2024/projects/productivity","site-passwords":"/Users/a7-13-2024/projects/ops","task-types-daily-brief":"/Users/a7-13-2024/projects/productivity","embroidery-redline-1501":"/Users/a7-13-2024/projects/sewing/embroidery","texting-colin-jam":"/Users/a7-13-2024/projects/ops/texting","global-note-two-selves":"/Users/a7-13-2024/projects","daily-brief-interactive":"/Users/a7-13-2024/projects/daily-brief","typesafe-jev-research":"/Users/a7-13-2024/projects","tax-2025-kickoff":"/Users/a7-13-2024/projects/taxes","google-sheets-mcp-research":"/Users/a7-13-2024/projects/adelaide","benmartel-start":"/Users/a7-13-2024/projects/benmartel","events":"/Users/a7-13-2024/projects/events","sourdough-cheaper-flour":"/Users/a7-13-2024/projects/sourdough","fall-window-planting":"/Users/a7-13-2024/projects","secbev-exact-build":"/Users/a7-13-2024/projects/indesign-to-web","webflow-mcp-auth-research":"/Users/a7-13-2024/projects/adelaide","mom":"/Users/a7-13-2024/projects/mom","cafe-ambient-audio-search":"/Users/a7-13-2024/projects","crop-families-poster":"/Users/a7-13-2024/projects/grow-together","contra-tracker":"/Users/a7-13-2024/projects/contra","fix-johnnys-images":"/Users/a7-13-2024/projects/grow-together/seeds","frost-print-and-card":"/Users/a7-13-2024/projects/poetry","ops-signin-links":"/Users/a7-13-2024/projects/ops","closet-viewer":"/Users/a7-13-2024/projects/closet","farm-email-review":"/Users/a7-13-2024/projects/grow-together","tori-progress-log":"/Users/a7-13-2024/projects/grow-together","closet-pants-watch":"/Users/a7-13-2024/projects/closet","slow-mac-sessions-page":"/Users/a7-13-2024/projects/ops","kelley-feedback-panel-fix":"/Users/a7-13-2024/projects/kelley","design-sync-attempt":"/Users/a7-13-2024/projects","random-tasks-location-log":"/Users/a7-13-2024/projects/random-tasks","works":"/Users/a7-13-2024/projects/works","anthony-cory-2026-compile":"/Users/a7-13-2024/projects/grow-together","diy-ag-automation-research":"/Users/a7-13-2024/projects/explore/glucose-monitor-company-tect-explore-for-tobin-ashley","sessions-page-review":"/Users/a7-13-2024/projects/claude-directory","todays-plan-box":"/Users/a7-13-2024/projects/todo","compress-chat-research":"/Users/a7-13-2024/projects/compress-chat","internet-discount-wifi-roaming":"/Users/a7-13-2024/projects/internet-discount","max-vrbo-checkin-note":"/Users/a7-13-2024/projects/house/short-term-rental","daily-dashboard-refresh":"/Users/a7-13-2024/projects/grow-together","friends-along-route":"/Users/a7-13-2024/projects"};
+  var wuTracksData = [{src:'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem-preface.mp3',name:'About the poem'},{src:'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem.mp3',name:'Poem'},];
+  var pageNarration = false;
+  if (!pageNarration) { var _lb = document.getElementById("listenBar"); if (_lb) _lb.style.display = "none"; document.querySelectorAll(".session-play").forEach(function(b) { b.style.display = "none"; }); }
+  var audio = new Audio();
+  audio.addEventListener('bumped', function() { if (state === 'playing') { state = 'paused'; showPlay(); } });
+  var state = 'idle';
+  var currentSection = -1;
+  var speeds = [1, 1.25, 1.5, 0.85];
+  var speedIdx = 0;
+  var singleMode = false;
+  var totalSections = sections.length + 2;
+
+  var btn = document.getElementById('listenBtn');
+  var playIcon = document.getElementById('playIcon');
+  var pauseIcon = document.getElementById('pauseIcon');
+  var label = document.getElementById('listenText');
+  var sub = document.getElementById('listenSub');
+  var speedBtn = document.getElementById('speedBtn');
+  var progressFill = document.getElementById('progressFill');
+  var fab = document.getElementById('fab');
+  var allSessions = document.querySelectorAll('.session');
+
+  function getAudioSrc(idx) {
+    if (idx === -1) return 'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/intro.mp3';
+    if (idx >= sections.length) return 'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/outro.mp3';
+    return 'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/section-' + idx + '.mp3';
+  }
+
+  function updateProgress() {
+    var done = currentSection + 1;
+    var pct = Math.min(100, (done / totalSections) * 100);
+    progressFill.style.width = pct + '%';
+  }
+
+  function highlightSection(idx) {
+    allSessions.forEach(function(s, i) {
+      s.classList.toggle('speaking', i === idx);
+    });
+  }
+
+  function playSection(idx) {
+    currentSection = idx;
+    updateProgress();
+    if (idx >= 0 && idx < sections.length) {
+      highlightSection(idx);
+    } else {
+      highlightSection(-1);
+    }
+    audio.src = getAudioSrc(idx);
+    audio.playbackRate = speeds[speedIdx];
+    audio.play().catch(function() {});
+    showPause();
+  }
+
+  audio.addEventListener('ended', function() {
+    if (state === 'playing') {
+      if (singleMode) {
+        singleMode = false;
+        document.querySelectorAll('.session-play.playing').forEach(function(b) { b.classList.remove('playing'); });
+        stop();
+        return;
+      }
+      var next = currentSection + 1;
+      if (next <= sections.length) {
+        playSection(next);
+      } else {
+        stop();
+      }
+    }
+  });
+
+  function play() {
+    if (state === 'paused') {
+      audio.play().catch(function() {});
+      state = 'playing';
+      showPause();
+    } else {
+      state = 'playing';
+      playSection(-1);
+    }
+  }
+
+  function pause() {
+    audio.pause();
+    state = 'paused';
+    showPlay();
+    label.textContent = 'Paused';
+    sub.textContent = 'Tap to resume';
+  }
+
+  function stop() {
+    audio.pause();
+    audio.removeAttribute('src');
+    state = 'idle';
+    currentSection = -1;
+    showPlay();
+    highlightSection(-1);
+    progressFill.style.width = '100%';
+    label.textContent = 'Brief complete';
+    sub.textContent = 'Tap to listen again';
+    setTimeout(function() {
+      progressFill.style.width = '0%';
+      label.textContent = 'Listen to today\'s brief';
+      sub.textContent = 'Tap to hear a spoken summary';
+    }, 3000);
+  }
+
+  function showPlay() {
+    playIcon.style.display = '';
+    pauseIcon.style.display = 'none';
+  }
+
+  function showPause() {
+    playIcon.style.display = 'none';
+    pauseIcon.style.display = '';
+    label.textContent = 'Playing...';
+    sub.textContent = sections[Math.max(0, currentSection)]
+      ? sections[Math.max(0, currentSection)].title
+      : 'Introduction';
+  }
+
+  function toggle() {
+    if (state === 'idle') play();
+    else if (state === 'playing') pause();
+    else if (state === 'paused') play();
+  }
+
+  btn.addEventListener('click', toggle);
+
+  // Lower-right FAB plays the wake-up as a section playlist (wake-up -> poem -> your day ->
+  // in touch -> at the mirror) with a slide-out transport: prev / play-pause / next.
+  var wuTracks = (typeof wuTracksData !== 'undefined') ? wuTracksData : [
+    { src: 'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem-preface.mp3', name: 'About the poem' },
+    { src: 'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem.mp3', name: 'Poem' }
+  ];
+  var wuToday = wuTracks;  // this morning's parts; the Last-5-mornings card swaps in other days
+  var wuAudio = new Audio();
+  var wuIdx = -1;   // -1 = not started
+  var wuDir = 1;    // last direction of travel, used to hop over missing segments
+  var wuT = Date.now();
+  var wuTransport = document.getElementById('wuTransport');
+  var wuName = document.getElementById('wuName');
+  var wuTogIcon = document.getElementById('wuTogIcon');
+  var PATH_PLAY = 'M8 5v14l11-7z';
+  var PATH_PAUSE = 'M6 19h4V5H6v14zm8-14v14h4V5h-4z';
+  var FAB_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="' + PATH_PLAY + '"/></svg>';
+  var FAB_PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="' + PATH_PAUSE + '"/></svg>';
+  fab.innerHTML = FAB_PLAY;
+  fab.style.display = 'flex';
+  fab.setAttribute('aria-label', 'Play the whole wake-up');
+
+  function wuSetIcons() {
+    var playing = !wuAudio.paused && wuIdx >= 0;
+    fab.innerHTML = playing ? FAB_PAUSE : FAB_PLAY;
+    wuTogIcon.querySelector('path').setAttribute('d', playing ? PATH_PAUSE : PATH_PLAY);
+  }
+  function wuStop() {
+    wuAudio.pause();
+    wuAudio.removeAttribute('src');
+    wuIdx = -1;
+    wuTransport.classList.remove('visible');
+    wuSetIcons();
+  }
+  function wuLoad(i, dir) {
+    if (i < 0 || i >= wuTracks.length) { wuStop(); return; }
+    wuIdx = i; wuDir = dir || 1;
+    wuName.textContent = wuTracks[i].name;
+    wuTransport.classList.add('visible');
+    try { if (state === 'playing') pause(); } catch (e) {}
+    wuAudio.src = wuTracks[i].src + '?t=' + wuT;
+    wuAudio.play().catch(function () {});
+  }
+  function wuToggle() {
+    if (wuIdx < 0) { wuTracks = wuToday; wuLoad(0, 1); return; }
+    if (wuAudio.paused) { wuAudio.play().catch(function () {}); } else { wuAudio.pause(); }
+  }
+  fab.addEventListener('click', wuToggle);
+  document.getElementById('wuToggle').addEventListener('click', wuToggle);
+  document.getElementById('wuPrev').addEventListener('click', function() {
+    if (wuIdx < 0) { wuTracks = wuToday; wuLoad(0, 1); return; }
+    // Like a real player: first tap restarts the current part; another within 3s goes back
+    if (wuAudio.currentTime > 3 || wuIdx === 0) { wuAudio.currentTime = 0; return; }
+    wuLoad(wuIdx - 1, -1);
+  });
+  document.getElementById('wuNext').addEventListener('click', function() {
+    if (wuIdx < 0) { wuTracks = wuToday; wuLoad(0, 1); return; }
+    wuLoad(wuIdx + 1, 1);
+  });
+  wuAudio.addEventListener('play', wuSetIcons);
+  wuAudio.addEventListener('pause', wuSetIcons);
+  wuAudio.addEventListener('ended', function() { wuLoad(wuIdx + 1, 1); });
+  wuAudio.addEventListener('error', function() {
+    // Missing segment (e.g. no In-touch some days): hop over it in the direction of travel
+    if (wuIdx < 0) return;
+    var n = wuIdx + wuDir;
+    if (n >= 0 && n < wuTracks.length) { wuLoad(n, wuDir); } else { wuStop(); }
+  });
+  btn.addEventListener('click', function() { try { if (!wuAudio.paused) wuAudio.pause(); } catch (e) {} });
+
+  // Last five mornings card (tools/recent_mornings.py): a button loads that morning's list into
+  // the wake-up player and starts at the part tapped. Starting the player fresh goes back to today.
+  document.querySelectorAll('.morning-play').forEach(function(b) {
+    b.addEventListener('click', function() {
+      var day = (typeof pastMornings !== 'undefined') ? pastMornings[+b.getAttribute('data-day')] : null;
+      var list = day && day[b.getAttribute('data-list')];
+      if (!list || !list.length) return;
+      try { if (!audio.paused) audio.pause(); } catch (e) {}
+      wuTracks = list;
+      wuLoad(+b.getAttribute('data-track'), 1);
+    });
+  });
+
+  // Prev/next section for the summary player up top
+  var prevBtn = document.getElementById('prevBtn');
+  var nextBtn = document.getElementById('nextBtn');
+  function skipTo(idx) {
+    if (idx < -1) idx = -1;
+    if (idx > sections.length) idx = sections.length;
+    try { if (!wuAudio.paused) wuAudio.pause(); } catch (e) {}
+    singleMode = false;
+    state = 'playing';
+    playSection(idx);
+  }
+  prevBtn.addEventListener('click', function() { skipTo(state === 'idle' ? -1 : currentSection - 1); });
+  nextBtn.addEventListener('click', function() { skipTo(state === 'idle' ? -1 : currentSection + 1); });
+
+  speedBtn.addEventListener('click', function(e) {
+    e.stopPropagation();
+    speedIdx = (speedIdx + 1) % speeds.length;
+    speedBtn.textContent = speeds[speedIdx] + 'x';
+    audio.playbackRate = speeds[speedIdx];
+  });
+
+  var scrollTimer;
+  window.addEventListener('scroll', function() {
+    fab.style.display = 'flex';
+    clearTimeout(scrollTimer);
+  });
+  if (window.innerWidth <= 640) fab.style.display = 'flex';
+
+  // Add Continue links to session cards (copies cmux command to clipboard)
+  allSessions.forEach(function(card) {
+    var slug = card.dataset.section;
+    var cwd = sessionLookup[slug];
+    if (cwd) {
+      var li = document.createElement('li');
+      li.style.marginTop = '0.5rem';
+      var link = document.createElement('a');
+      link.className = 'continue-link';
+      link.textContent = 'Continue';
+      link.href = '#';
+      link.addEventListener('click', function(e) {
+        e.preventDefault();
+        var cmd = 'cd ' + cwd + ' && claude -c';
+        navigator.clipboard.writeText(cmd).then(function() {
+          link.textContent = 'Copied!';
+          setTimeout(function() { link.textContent = 'Continue'; }, 2000);
+        });
+      });
+      li.appendChild(link);
+      var list = card.querySelector('.detail-list');
+      if (list) list.appendChild(li);
+    }
+  });
+
+  // Add Continue links to project items
+  document.querySelectorAll('.proj-continue').forEach(function(link) {
+    link.addEventListener('click', function(e) {
+      e.preventDefault();
+      var path = link.closest('.project-item').dataset.path;
+      var cmd = 'cd ' + path + ' && claude';
+      navigator.clipboard.writeText(cmd).then(function() {
+        link.textContent = 'Copied!';
+        setTimeout(function() { link.textContent = 'Continue'; }, 2000);
+      });
+    });
+  });
+
+  // === Per-item play buttons ===
+  allSessions.forEach(function(card) {
+    var slug = card.dataset.section;
+    var secIdx = -1;
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].id === slug) { secIdx = i; break; }
+    }
+    if (secIdx === -1) return;
+
+    var pb = document.createElement('button');
+    pb.className = 'session-play';
+    pb.title = 'Play this section';
+    pb.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+    card.querySelector('.session-header').appendChild(pb);
+
+    pb.addEventListener('click', function(e) {
+      e.stopPropagation();
+      if (memoAudio) { memoAudio.pause(); }
+      if (askAudio) { askAudio.pause(); }
+
+      if (state === 'playing' && currentSection === secIdx && singleMode) {
+        pause();
+        pb.classList.remove('playing');
+        return;
+      }
+
+      document.querySelectorAll('.session-play.playing').forEach(function(b) { b.classList.remove('playing'); });
+      if (state !== 'idle') { audio.pause(); state = 'idle'; showPlay(); }
+
+      singleMode = true;
+      state = 'playing';
+      currentSection = secIdx;
+      audio.src = 'https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/section-' + secIdx + '.mp3';
+      audio.playbackRate = speeds[speedIdx];
+      audio.play().catch(function() {});
+      pb.classList.add('playing');
+      card.classList.add('speaking');
+      label.textContent = 'Playing...';
+      sub.textContent = sections[secIdx].title;
+      showPause();
+    });
+  });
+
+  // === Multi-select voice memo ===
+  var selectedItems = [];
+  var memoToolbar = document.getElementById('memoToolbar');
+  var memoCount = document.getElementById('memoCount');
+  var memoGenBtn = document.getElementById('memoGenBtn');
+  var memoCancelBtn = document.getElementById('memoCancelBtn');
+  var memoAudio = null;
+  var micSvg = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 14c1.66 0 2.99-1.34 2.99-3L15 5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.3-3c0 3-2.54 5.1-5.3 5.1S6.7 14 6.7 11H5c0 3.41 2.72 6.23 6 6.72V21h2v-3.28c3.28-.48 6-3.3 6-6.72h-1.7z"/></svg>';
+  var pauseSvg = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>';
+  var playSvg = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+  var BRIEF_SERVER = 'http://127.0.0.1:7845';
+
+  function updateToolbar() {
+    var n = selectedItems.length;
+    if (n > 0) {
+      memoToolbar.classList.add('visible');
+      memoCount.textContent = n + ' selected';
+    } else {
+      memoToolbar.classList.remove('visible');
+    }
+  }
+
+  function toggleSelect(key, cb) {
+    var idx = selectedItems.indexOf(key);
+    if (idx === -1) {
+      selectedItems.push(key);
+      cb.classList.add('checked');
+    } else {
+      selectedItems.splice(idx, 1);
+      cb.classList.remove('checked');
+    }
+    updateToolbar();
+  }
+
+  allSessions.forEach(function(card) {
+    var slug = card.dataset.section;
+    var cb = document.createElement('div');
+    cb.className = 'select-check';
+    cb.title = 'Select for voice memo';
+    card.querySelector('.session-header').appendChild(cb);
+    cb.addEventListener('click', function(e) {
+      e.stopPropagation();
+      toggleSelect('session:' + slug, cb);
+    });
+  });
+
+  document.querySelectorAll('.project-item').forEach(function(item) {
+    var name = item.querySelector('.project-name').textContent;
+    var cb = document.createElement('div');
+    cb.className = 'select-check';
+    cb.title = 'Select for voice memo';
+    var cont = item.querySelector('.proj-continue');
+    item.insertBefore(cb, cont);
+    cb.addEventListener('click', function(e) {
+      e.stopPropagation();
+      toggleSelect('project:' + name, cb);
+    });
+  });
+
+  memoCancelBtn.addEventListener('click', function() {
+    if (memoAudio) { memoAudio.pause(); memoAudio = null; }
+    memoGenBtn.innerHTML = micSvg + ' Create Voice Memo';
+    memoGenBtn.disabled = false;
+    selectedItems = [];
+    document.querySelectorAll('.select-check.checked').forEach(function(c) { c.classList.remove('checked'); });
+    updateToolbar();
+  });
+
+  memoGenBtn.addEventListener('click', function() {
+    if (memoAudio && !memoAudio.paused) {
+      memoAudio.pause();
+      memoAudio = null;
+      memoGenBtn.innerHTML = micSvg + ' Create Voice Memo';
+      return;
+    }
+
+    if (state !== 'idle') { audio.pause(); stop(); }
+
+    var texts = [];
+    selectedItems.forEach(function(key) {
+      var parts = key.split(':');
+      var type = parts[0];
+      var id = parts.slice(1).join(':');
+      if (type === 'session') {
+        for (var i = 0; i < sections.length; i++) {
+          if (sections[i].id === id) {
+            texts.push(sections[i].title + '. ' + sections[i].text);
+            break;
+          }
+        }
+      } else if (type === 'project') {
+        document.querySelectorAll('.project-item').forEach(function(el) {
+          if (el.querySelector('.project-name').textContent === id) {
+            var desc = el.querySelector('.project-desc');
+            texts.push(id + '. ' + (desc ? desc.textContent : 'No additional details available.'));
+          }
+        });
+      }
+    });
+
+    if (texts.length === 0) return;
+
+    var fullText = "Here's a summary of " + texts.length + " selected item" + (texts.length > 1 ? 's' : '') + ". " + texts.join(' ... Next item. ') + " ... That covers everything selected.";
+
+    memoGenBtn.innerHTML = micSvg + ' Generating...';
+    memoGenBtn.disabled = true;
+
+    fetch(BRIEF_SERVER + '/speak', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: fullText })
+    })
+    .then(function(resp) { return resp.json(); })
+    .then(function(data) {
+      if (data.error) throw new Error(data.error);
+      memoAudio = new Audio('data:audio/mp3;base64,' + data.audio);
+      memoAudio.playbackRate = speeds[speedIdx];
+      memoAudio.play();
+      memoGenBtn.innerHTML = pauseSvg + ' Stop';
+      memoAudio.addEventListener('bumped', function() { memoGenBtn.innerHTML = micSvg + ' Create Voice Memo'; memoAudio = null; });
+      memoAudio.onended = function() {
+        memoGenBtn.innerHTML = micSvg + ' Create Voice Memo';
+        memoAudio = null;
+      };
+    })
+    .catch(function() {
+      memoGenBtn.innerHTML = micSvg + ' Create Voice Memo';
+      alert('Could not generate audio. Is the brief server running?');
+    })
+    .finally(function() { memoGenBtn.disabled = false; });
+  });
+
+  // === Ask / Q&A ===
+  var askInput = document.getElementById('askInput');
+  var askBtn = document.getElementById('askBtn');
+  var askResponse = document.getElementById('askResponse');
+  var askResponseTitle = document.getElementById('askResponseTitle');
+  var askResponseBody = document.getElementById('askResponseBody');
+  var askPlayBtn = document.getElementById('askPlayBtn');
+  var askAudio = null;
+
+  function buildContext() {
+    var parts = [];
+    sections.forEach(function(sec) {
+      parts.push('Session: ' + sec.title + '\n' + sec.text);
+    });
+    allSessions.forEach(function(card) {
+      var slug = card.dataset.section;
+      var details = [];
+      card.querySelectorAll('.detail-list li').forEach(function(li) {
+        if (!li.querySelector('.continue-link')) details.push(li.textContent.trim());
+      });
+      if (details.length > 0) {
+        parts.push('Details for ' + slug + ': ' + details.join('; '));
+      }
+    });
+    document.querySelectorAll('.project-item').forEach(function(item) {
+      var name = item.querySelector('.project-name').textContent;
+      var desc = item.querySelector('.project-desc');
+      parts.push('Project: ' + name + (desc ? ' — ' + desc.textContent : ''));
+    });
+    return parts.join('\n\n');
+  }
+
+  function handleAsk() {
+    var query = askInput.value.trim();
+    if (!query) return;
+
+    if (askAudio) { askAudio.pause(); askAudio = null; }
+    askPlayBtn.innerHTML = playSvg;
+    askPlayBtn.classList.remove('playing');
+
+    askResponse.classList.add('visible');
+    askResponseTitle.textContent = 'Thinking...';
+    askResponseBody.innerHTML = '<p style="color:var(--text-muted)">Generating a fresh response...</p>';
+    askBtn.disabled = true;
+    askBtn.textContent = '...';
+
+    fetch(BRIEF_SERVER + '/ask', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question: query, context: buildContext() })
+    })
+    .then(function(resp) { return resp.json(); })
+    .then(function(data) {
+      if (data.error) throw new Error(data.error);
+      askResponseTitle.textContent = 'Response';
+      var html = data.text.split('\n').filter(function(l) { return l.trim(); })
+        .map(function(l) { return '<p>' + l + '</p>'; }).join('');
+      askResponseBody.innerHTML = html;
+      askAudio = new Audio('data:audio/mp3;base64,' + data.audio);
+      askAudio.addEventListener('bumped', function() { askPlayBtn.innerHTML = playSvg; askPlayBtn.classList.remove('playing'); });
+      askAudio.playbackRate = speeds[speedIdx];
+      askResponse.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    })
+    .catch(function(err) {
+      askResponseTitle.textContent = 'Error';
+      askResponseBody.innerHTML = '<p style="color:var(--text-muted)">' + (err.message || 'Could not reach brief server at localhost:7845') + '</p>';
+      askAudio = null;
+    })
+    .finally(function() {
+      askBtn.disabled = false;
+      askBtn.textContent = 'Ask';
+    });
+  }
+
+  askBtn.addEventListener('click', handleAsk);
+  askInput.addEventListener('keydown', function(e) { if (e.key === 'Enter') handleAsk(); });
+
+  askPlayBtn.addEventListener('click', function() {
+    if (!askAudio) return;
+    if (!askAudio.paused) {
+      askAudio.pause();
+      askPlayBtn.innerHTML = playSvg;
+      askPlayBtn.classList.remove('playing');
+      return;
+    }
+    if (state !== 'idle') { audio.pause(); stop(); }
+    if (memoAudio) { memoAudio.pause(); memoAudio = null; memoGenBtn.innerHTML = micSvg + ' Create Voice Memo'; }
+
+    askAudio.playbackRate = speeds[speedIdx];
+    askAudio.play();
+    askPlayBtn.innerHTML = pauseSvg;
+    askPlayBtn.classList.add('playing');
+    askAudio.onended = function() {
+      askPlayBtn.innerHTML = playSvg;
+      askPlayBtn.classList.remove('playing');
+    };
+  });
+})();
+
+// === Morning poem playback + wake-up toggle ===
+(function(){
+  var BS = 'http://127.0.0.1:7845';
+  var poemBtn = document.getElementById('poemPlayBtn');
+  if (poemBtn) {
+    var poemAudio = null;
+    poemBtn.addEventListener('click', function(){
+      if (poemAudio && !poemAudio.paused) { poemAudio.pause(); poemAudio.currentTime = 0; poemBtn.innerHTML = '&#9654; hear it'; return; }
+      poemAudio = new Audio('https://brief-sounds.bdmartel.workers.dev/m/2026-12-22/poem.mp3');
+      poemBtn.innerHTML = '&#10073;&#10073; stop';
+      poemAudio.onended = function(){ poemBtn.innerHTML = '&#9654; hear it'; };
+      poemAudio.addEventListener('bumped', function(){ poemBtn.innerHTML = '&#9654; hear it'; });
+      poemAudio.play().catch(function(){ poemBtn.innerHTML = '&#9654; hear it'; });
+    });
+  }
+  var statusEl = document.getElementById('wakeupStatus');
+  var skipBtn = document.getElementById('skipBtn');
+  var toggleBtn = document.getElementById('toggleBtn');
+  if (statusEl && skipBtn && toggleBtn) {
+    var cur = null;
+    function render(s){
+      cur = s;
+      if (!s) { statusEl.textContent = 'Wake-up: (Mac offline)'; skipBtn.style.display = 'none'; toggleBtn.style.display = 'none'; return; }
+      skipBtn.style.display = ''; toggleBtn.style.display = '';
+      if (!s.enabled) {
+        statusEl.textContent = 'Wake-up: OFF';
+        toggleBtn.textContent = 'Turn on wake-up';
+        skipBtn.style.display = 'none';
+      } else if (s.skip_date) {
+        statusEl.textContent = 'Wake-up: on — skipping ' + s.skip_date;
+        toggleBtn.textContent = 'Turn off wake-up';
+        skipBtn.textContent = 'Un-skip';
+      } else {
+        statusEl.textContent = 'Wake-up: on';
+        toggleBtn.textContent = 'Turn off wake-up';
+        skipBtn.textContent = 'Skip tomorrow';
+      }
+    }
+    function act(action){
+      fetch(BS + '/wakeup', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({action: action})})
+        .then(function(r){ return r.json(); }).then(render).catch(function(){ render(null); });
+    }
+    toggleBtn.addEventListener('click', function(){ act(cur && cur.enabled ? 'disable' : 'enable'); });
+    skipBtn.addEventListener('click', function(){ act(cur && cur.skip_date ? 'unskip' : 'skip-tomorrow'); });
+    fetch(BS + '/wakeup').then(function(r){ return r.json(); }).then(render).catch(function(){ render(null); });
+  }
+})();
+</script>
+<!--poem-notes-->
+<style>.pn-box{margin:14px 0 4px;padding-top:12px;border-top:1px solid rgba(216,178,90,0.15);font-family:inherit;}.all-poems-card .pn-box{margin:0 0 12px 24px;}.pn-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;}button.pn-b{background:none;border:1px solid #d8b25a;color:#d8b25a;border-radius:14px;padding:5px 13px;font-size:12px;cursor:pointer;letter-spacing:0.04em;font-family:inherit;}button.pn-b.on{background:#d8b25a;color:#1a1814;}button.pn-b.no.on{background:#c97a6a;border-color:#c97a6a;color:#1a1814;}.pn-hint{flex:1 1 100%;font-size:11px;line-height:1.5;color:var(--text-muted,#9a948a);}.pn-write{display:flex;gap:8px;align-items:flex-end;margin-top:10px;}.pn-ta{flex:1 1 auto;min-width:0;box-sizing:border-box;background:rgba(255,255,255,0.04);border:1px solid rgba(216,178,90,0.35);border-radius:8px;color:var(--text,#e8e6e1);font-size:16px;line-height:1.45;font-family:inherit;padding:8px 10px;resize:vertical;}.pn-ta:focus{outline:none;border-color:#d8b25a;}.pn-list{margin-top:8px;}.pn-c{display:flex;gap:8px;align-items:baseline;padding:6px 0;font-size:14px;line-height:1.5;color:var(--text,#e8e6e1);border-top:1px solid rgba(216,178,90,0.1);}.pn-c .pn-ct{flex:0 0 auto;font-size:11px;color:var(--text-muted,#9a948a);min-width:44px;}.pn-c .pn-cx{flex:1 1 auto;white-space:pre-wrap;overflow-wrap:anywhere;}button.pn-x{flex:0 0 auto;background:none;border:none;color:var(--text-muted,#9a948a);font-size:11px;text-decoration:underline;cursor:pointer;padding:2px 0;font-family:inherit;}.pn-status{min-height:16px;margin-top:6px;font-size:12px;color:var(--text-muted,#9a948a);}.pn-status.bad{color:#e0907f;}.pn-status button.pn-b{margin-left:8px;}.pn-l{cursor:pointer;border-radius:3px;-webkit-tap-highlight-color:rgba(216,178,90,0.2);}.pn-l.like{background:rgba(216,178,90,0.22);box-shadow:0 0 0 3px rgba(216,178,90,0.22);color:#f0d595;}.pn-l.dislike{text-decoration:line-through;text-decoration-color:#c97a6a;color:var(--text-muted,#9a948a);}.pn-flag{font-size:11px;letter-spacing:0.04em;color:#d8b25a;white-space:nowrap;}.pn-flag.no{color:#c97a6a;}</style>
+<script>
+(function(){
+  var CFG = {"api": "https://tasks.benmartel.com/morning/poem-notes.php", "today": "2026-12-22"};
+  var LS = null; try { LS = window.localStorage; LS.getItem('pn_key'); } catch (e) { LS = null; }
+  function get(k){ try { return LS ? LS.getItem(k) : null; } catch (e) { return null; } }
+  function put(k, v){ try { if (!LS) return; if (v === null) LS.removeItem(k); else LS.setItem(k, v); } catch (e) {} }
+
+  // Back from the one-time sign-in: the device key rides in the #fragment. Keep it, clean the address.
+  var back = /[#&]pn=([A-Za-z0-9]{16,128})/.exec(location.hash || '');
+  if (back) { put('pn_key', back[1]); try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+
+  var key = get('pn_key'), notes = {}, boxes = {};
+  if (key) { try { notes = JSON.parse(get('pn_cache') || '{}') || {}; } catch (e) { notes = {}; } }
+
+  function rec(day){ var r = notes[day] || {}; return {first: r.first || '', verdict: r.verdict || '', lines: r.lines || {}, comments: r.comments || []}; }
+  function el(tag, cls, text){ var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function when(t){ try { return new Date(t * 1000).toLocaleDateString('en-US', {month:'short', day:'numeric'}); } catch (e) { return ''; } }
+  function say(b, msg, bad, signin){
+    b.status.textContent = msg || ''; b.status.classList.toggle('bad', !!bad);
+    if (signin) {
+      var s = el('button', 'pn-b', 'sign in'); s.type = 'button';
+      s.addEventListener('click', function(){ location.href = CFG.api + '?link=1'; });
+      b.status.appendChild(s);
+    }
+    if (msg && !bad && !signin) setTimeout(function(){ if (b.status.textContent === msg) b.status.textContent = ''; }, 2500);
+  }
+
+  function paintBox(b){
+    var r = rec(b.day);
+    b.like.classList.toggle('on', r.verdict === 'like');
+    b.no.classList.toggle('on', r.verdict === 'dislike');
+    b.spans.forEach(function(s){
+      var m = (r.lines[s.dataset.i] || {}).m || '';
+      s.classList.toggle('like', m === 'like'); s.classList.toggle('dislike', m === 'dislike');
+    });
+    b.list.textContent = '';
+    r.comments.forEach(function(c){
+      var row = el('div', 'pn-c'); row.appendChild(el('span', 'pn-ct', when(c.t))); row.appendChild(el('span', 'pn-cx', c.text));
+      var x = el('button', 'pn-x', 'remove'); x.type = 'button';
+      x.addEventListener('click', function(){ send(b, {del: c.id}, function(n){ n.comments = n.comments.filter(function(k){ return k.id !== c.id; }); }); });
+      row.appendChild(x); b.list.appendChild(row);
+    });
+  }
+  function paintFlags(){
+    document.querySelectorAll('details.poem-fold[data-day]').forEach(function(d){
+      var r = notes[d.dataset.day], sum = d.querySelector('summary'), f = sum && sum.querySelector('.pn-flag');
+      var n = r ? (r.comments || []).length + Object.keys(r.lines || {}).length : 0;
+      var words = r ? [r.verdict === 'like' ? 'liked' : r.verdict === 'dislike' ? 'not this one' : '', n ? n + (n === 1 ? ' note' : ' notes') : ''].filter(Boolean).join(' · ') : '';
+      if (!words) { if (f) f.remove(); return; }
+      if (!f && sum) { f = el('span', 'pn-flag'); var first = sum.querySelector('.pf-first'); if (first) first.insertAdjacentElement('afterend', f); else sum.appendChild(f); }
+      if (f) { f.textContent = words; f.classList.toggle('no', r.verdict === 'dislike'); }
+    });
+  }
+  function paint(day){ (boxes[day] || []).forEach(paintBox); paintFlags(); }
+  function keep(){ put('pn_cache', JSON.stringify(notes)); }
+
+  // Change one morning's notes: show it at once, save it on the server, put it back if the save fails.
+  function send(b, body, apply){
+    var day = b.day;
+    body.day = day; body.first = b.first;
+    if (!key) {
+      put('pn_pending', JSON.stringify(body));
+      say(b, 'Sign in once on this device and it will be saved.', false, true);
+      return;
+    }
+    var before = JSON.stringify(notes[day] || null), n = rec(day);
+    n.lines = JSON.parse(JSON.stringify(n.lines)); n.comments = n.comments.slice();
+    if (apply) apply(n);
+    notes[day] = n; paint(day);
+    say(b, 'Saving…');
+    fetch(CFG.api, {method: 'POST', headers: {'Content-Type': 'application/json', 'Authorization': 'Bearer ' + key}, body: JSON.stringify(body)})
+      .then(function(r){ return r.json().then(function(j){ return {s: r.status, j: j}; }); })
+      .then(function(x){
+        if (x.s === 401) {
+          key = null; put('pn_key', null); put('pn_cache', null); put('pn_pending', JSON.stringify(body));
+          notes[day] = JSON.parse(before); if (!notes[day]) delete notes[day]; paint(day);
+          say(b, 'This device needs to sign in again to save.', true, true); return;
+        }
+        if (!x.j || !x.j.ok) throw new Error((x.j && x.j.error) || 'not saved');
+        if (x.j.rec) notes[day] = x.j.rec; else delete notes[day];
+        keep(); paint(day); say(b, 'Saved.');
+        if (body.add) { b.ta.value = ''; put('pn_draft_' + day, null); }
+      })
+      .catch(function(){
+        notes[day] = JSON.parse(before); if (!notes[day]) delete notes[day]; paint(day);
+        say(b, 'Not saved. Check the connection and try again.', true);
+      });
+  }
+
+  function build(textEl, day){
+    if (!textEl || textEl.dataset.pn) return null;
+    textEl.dataset.pn = '1';
+    var raw = textEl.textContent.replace(/\r/g, '').split('\n'), spans = [], first = '';
+    textEl.textContent = '';
+    raw.forEach(function(line, i){
+      if (line.trim()) {
+        var s = el('span', 'pn-l', line); s.dataset.i = i; spans.push(s); textEl.appendChild(s);
+        if (!first) first = line.trim();
+      }
+      if (i < raw.length - 1) textEl.appendChild(document.createTextNode('\n'));
+    });
+    var b = {day: day, first: first, spans: spans};
+    var box = el('div', 'pn-box'), row = el('div', 'pn-row');
+    b.like = el('button', 'pn-b', 'I like this one'); b.like.type = 'button';
+    b.no = el('button', 'pn-b no', 'Not this one'); b.no.type = 'button';
+    row.appendChild(b.like); row.appendChild(b.no);
+    row.appendChild(el('span', 'pn-hint', 'Tap a line to mark it: once for good, twice for not working, a third time to clear.'));
+    b.list = el('div', 'pn-list');
+    var write = el('div', 'pn-write');
+    b.ta = el('textarea', 'pn-ta'); b.ta.rows = 2; b.ta.placeholder = 'What worked, what didn’t?';
+    b.ta.value = get('pn_draft_' + day) || '';
+    b.ta.addEventListener('input', function(){ put('pn_draft_' + day, b.ta.value || null); });
+    var save = el('button', 'pn-b', 'save'); save.type = 'button';
+    write.appendChild(b.ta); write.appendChild(save);
+    b.status = el('div', 'pn-status');
+    box.appendChild(row); box.appendChild(b.list); box.appendChild(write); box.appendChild(b.status);
+    textEl.insertAdjacentElement('afterend', box);
+
+    function verdict(v){
+      var next = rec(day).verdict === v ? '' : v;
+      send(b, {verdict: next}, function(n){ n.verdict = next; });
+    }
+    b.like.addEventListener('click', function(){ verdict('like'); });
+    b.no.addEventListener('click', function(){ verdict('dislike'); });
+    save.addEventListener('click', function(){
+      var text = b.ta.value.trim();
+      if (!text) { b.ta.focus(); return; }
+      send(b, {add: {text: text}}, function(n){ n.comments.push({id: 'new', t: Math.floor(Date.now() / 1000), text: text}); });
+    });
+    spans.forEach(function(s){
+      s.addEventListener('click', function(){
+        if (String(window.getSelection && window.getSelection()) !== '') return;   // selecting text is not a mark
+        var cur = (rec(day).lines[s.dataset.i] || {}).m || '', next = cur === '' ? 'like' : cur === 'like' ? 'dislike' : '';
+        var text = s.textContent.trim(), i = +s.dataset.i;
+        send(b, {line: {i: i, text: text, m: next}}, function(n){ if (next) n.lines[i] = {m: next, text: text}; else delete n.lines[i]; });
+      });
+    });
+    (boxes[day] = boxes[day] || []).push(b);
+    paintBox(b);
+    return b;
+  }
+
+  function buildRow(d){ return build(d.querySelector('.pf-text'), d.dataset.day); }
+  function start(){
+    var card = document.querySelector('.poem-card');
+    var today = card ? build(card.querySelector('div[style*="pre-line"]'), CFG.today) : null;
+    document.addEventListener('toggle', function(e){
+      var d = e.target;
+      if (d && d.classList && d.classList.contains('poem-fold') && d.open) buildRow(d);
+    }, true);
+    paintFlags();
+
+    // Something typed or tapped before signing in: save it now that the device has its key.
+    function replay(){
+      var p = null; try { p = JSON.parse(get('pn_pending') || 'null'); } catch (e) {}
+      if (!p || !key || !back) return;
+      put('pn_pending', null);
+      var b = (p.day === CFG.today && today) || null;
+      if (!b) {
+        var d = document.querySelector('details.poem-fold[data-day="' + p.day + '"]');
+        if (d) { d.open = true; b = buildRow(d) || (boxes[p.day] || [])[0]; }
+      }
+      if (!b) return;
+      var day = p.day; delete p.day; delete p.first;
+      send(b, p, function(n){
+        if ('verdict' in p) n.verdict = p.verdict;
+        if (p.line) { if (p.line.m) n.lines[p.line.i] = {m: p.line.m, text: p.line.text}; else delete n.lines[p.line.i]; }
+        if (p.add) n.comments.push({id: 'new', t: Math.floor(Date.now() / 1000), text: p.add.text});
+      });
+      try { b.status.scrollIntoView({block: 'center'}); } catch (e) {}
+    }
+    if (!key) return;
+    fetch(CFG.api, {headers: {'Authorization': 'Bearer ' + key}})
+      .then(function(r){ if (r.status === 401) { key = null; put('pn_key', null); put('pn_cache', null); notes = {}; } return r.json(); })
+      .then(function(j){
+        if (j && j.ok && j.notes) { notes = j.notes; keep(); }
+        Object.keys(boxes).forEach(paint); paintFlags(); replay();
+      })
+      .catch(function(){ replay(); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
+</script>
+<!--/poem-notes-->
+</body>
+</html>
