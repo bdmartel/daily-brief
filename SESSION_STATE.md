@@ -10,6 +10,7 @@ Memo 74 (poems cut to one sentence): fixed, and the Dec 25 poem redone and live.
 - Found the cause: the Anthropic API account reached its monthly limit, so the same two-line stand-in played Dec 20 to 25.
 - The Claude subscription now writes the poem whenever the API cannot; the weekly workshop has the same backup.
 - Redid the Dec 25 poem, lesson and recordings; checked them online.
+- Built the overdue Dec 13 to 19 poetry workshop; live with all seven parts.
 
 ## Next Steps
 ### For Ben
@@ -18,7 +19,7 @@ Memo 74 (poems cut to one sentence): fixed, and the Dec 25 poem redone and live.
 - Nothing.
 ### For Claude
 - **Check the Dec 26 morning poem.** Confirm it is 8 to 12 lines and new, and that the morning run log has no "no poem could be written" warning.
-- **Check the poetry workshop for the week of Dec 13 to 19 is live** at poetry.benmartel.com. The week of Dec 20 to 26 will be skipped unless those poems are redone, since five mornings had only the stand-in.
+- **The poetry workshop for Dec 20 to 26 will be skipped,** since five of those mornings had only the stand-in poem. If Ben asks for those poems redone, redo them and then build that week.
 - **Read Ben's poem comments** and turn any that state a standing rule into a rule in the prompt. One so far, on the Dec 13 ending: the "something you built yesterday is still warm" motif has gone dry.
 
 ## Key Decisions / Context

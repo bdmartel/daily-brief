@@ -1,0 +1,1061 @@
+{
+ "intro": "This week was about getting a reader inside your poem and keeping them there. Sound and verbs work on the body, the second person and scale tell the reader where to stand, and withholding, the exit and repetition with a difference leave the reader room to find the meaning on their own. Used together, they give a reader something to live through, not something to be told.",
+ "week_prompt": "Write ten lines about the first real snow on the farm. Speak to the reader as you the whole way. Say a number early and bring it back changed near the end. Close on one thing seen or done.",
+ "parts": [
+  {
+   "morning": "2026-12-13",
+   "technique": "Repeated hard consonants",
+   "definition": "Using the same hard sound, like k, in several words close together so the mouth feels the scene.",
+   "excerpt": [
+    1,
+    7
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "cooled hard",
+     "note": "A k, then a d: the mouth starts and stops."
+    },
+    {
+     "line": 6,
+     "words": "locked tight",
+     "note": "Two clipped stops, like a latch closing."
+    },
+    {
+     "line": 7,
+     "words": "the cold and keeping it",
+     "note": "Two k sounds hold the line shut."
+    }
+   ],
+   "deeper": [
+    "A hard consonant is a sound that stops your breath, like k, t, d, or the c in [[cooled]]. Soft sounds like m, l and s let the breath keep flowing. When several stops come close together, your reader has to brake again and again, even reading silently. The body feels clipped and held before the mind has finished the sentence. That is why [[locked tight all week]] feels like a week you cannot get out of. Sound works underneath meaning. It either agrees with the picture or fights it.",
+    "The usual beginner mistake is to pile the sound on until the line turns into a tongue twister. Seven k words in one line sound like a game, and the reader starts listening to you instead of to the cold. Notice that this poem spreads its k sounds over several lines and mixes in softer words, like [[the low ground given over]]. The fix is to read your line aloud. If you stumble or smile, take one hard word out.",
+    "Sound works best when it rides on a verb, which is the Monday lesson. In [[locked]] and [[keeping]], the action word and the hard sound are the same word, so the reader feels the freeze two ways at once. When you choose a verb, say a few choices out loud and keep the one whose sound matches the thing."
+   ],
+   "examples": [
+    {
+     "poem": "toomer-reapers",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Listen to the s sounds in [[steel on stones]] and [[sharpening scythes]]. The hiss of those words is the hiss of a whetstone on a blade."
+    },
+    {
+     "poem": "crapsey-november-night",
+     "lines": [
+      2,
+      5
+     ],
+     "note": "Soft sounds carry [[faint dry sound]], then the hard stops in [[frost]], [[crisp]] and [[break]] snap like a dry leaf leaving the branch."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The bucket clanks against the trough.",
+     "I crack the skin of ice with the heel of the ax,",
+     "and the cold kicks back up the handle,",
+     "a click, a creak, the black water quick beneath."
+    ],
+    "note": "The k sounds in clanks, crack, kicks, click and creak stop the mouth the way the ice stops the water."
+   },
+   "steps": [
+    {
+     "head": "Feel the scene",
+     "detail": "Decide what the moment is like in the body: clipped and hard, or slow and soft."
+    },
+    {
+     "head": "Pick one sound",
+     "detail": "Choose a matching consonant. Hard stops like k and t suit cold or work. M and l suit rest."
+    },
+    {
+     "head": "Plant three words",
+     "detail": "Put that sound in three or four words spread over one or two lines, not crammed together."
+    },
+    {
+     "head": "Read it aloud",
+     "detail": "Say the lines out loud. If you trip, or it sounds like a game, cut one."
+    }
+   ],
+   "exercise": "Write six lines about breaking the ice on the sheep trough on a hard morning. Use the k sound in at least three words, spread over two lines. Then read it aloud.",
+   "checklist": [
+    "Did you read it aloud at least twice?",
+    "Are the hard sounds spread out, not stacked in one line?",
+    "Does the sound match the cold or the work?",
+    "Did you cut any word that made you stumble?"
+   ],
+   "keep": "Say every line out loud.",
+   "links": {
+    "steps": [
+     [
+      [
+       5,
+       "the string of hard freezes"
+      ],
+      [
+       6,
+       "locked tight all week"
+      ]
+     ],
+     [
+      [
+       7,
+       "to the cold and keeping it"
+      ],
+      [
+       9,
+       "You split the kindling thin"
+      ]
+     ],
+     [
+      [
+       1,
+       "The wax cooled hard"
+      ],
+      [
+       2,
+       "a candle pulled"
+      ],
+      [
+       3,
+       "set by the stove to cure"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [],
+     [
+      [
+       1,
+       "cooled hard in the mold"
+      ],
+      [
+       2,
+       "the seam still soft"
+      ],
+      [
+       9,
+       "kindling thin last night"
+      ]
+     ],
+     [
+      [
+       5,
+       "hard freezes"
+      ],
+      [
+       9,
+       "laid it ready"
+      ]
+     ],
+     []
+    ]
+   }
+  },
+  {
+   "morning": "2026-12-14",
+   "technique": "Verbs over adjectives",
+   "definition": "Let an action word carry the line instead of describing words that only tell how a thing is.",
+   "excerpt": [
+    1,
+    8
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "comes off",
+     "note": "The weight moves, so you feel the cold arrive."
+    },
+    {
+     "line": 5,
+     "words": "the floor finds back",
+     "note": "The floor acts too, pushing up at the foot."
+    },
+    {
+     "line": 6,
+     "words": "runs the leg bone up",
+     "note": "The shock travels, and you follow it upward."
+    },
+    {
+     "line": 8,
+     "words": "wheeling",
+     "note": "Stars turning, not just stars shining."
+    }
+   ],
+   "deeper": [
+    "An adjective tells you about a thing. A verb makes the thing do something, and your body follows it. When the poem says [[the floor finds back]], you do not get a fact about a cold floor. You get a push, up through the sole and into [[the leg bone]]. Readers remember actions better than labels, because an action happens in time. Something was one way, then it changed, and you were there when it did.",
+    "The common mistake is to keep the adjective and hang it on a weak verb, like is, was, seemed or had. The floor was cold. Those verbs only connect words. They do not move. Look for them in your draft and circle each one. Then ask what the thing in that sentence is doing. Smoke does not look gray, it climbs. A gate is not rusty, it drags. Notice the poem still uses adjectives, [[slow gray column]] and [[cold boards]], but the verbs carry the weight and the adjectives ride along.",
+    "Verbs work with the Sunday lesson on sound. Say [[the feet find the floor and the floor finds back]] out loud. The f sounds repeat, soft and quick, like bare steps on boards. A good verb moves the picture, and its sound can move the mouth the same way."
+   ],
+   "examples": [
+    {
+     "poem": "dickinson-a-bird-came-down",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "Count the verbs: [[came]], [[bit]], [[ate]], [[drank]], [[hopped]]. There are almost no adjectives, and you still see the whole bird."
+    },
+    {
+     "poem": "frost-the-runaway",
+     "lines": [
+      15,
+      18
+     ],
+     "note": "The colt [[comes]], [[mounts]] and [[shudders]]. Each verb is a different motion, so you watch him get more scared without being told."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The splitting maul bites, sticks, and I rock it free.",
+     "The round gives on the second swing",
+     "and the halves jump off the block.",
+     "The woodpile takes them, one more row",
+     "climbing toward the eave."
+    ],
+    "note": "Every line turns on a verb, so there is almost nothing described and you still see the work."
+   },
+   "steps": [
+    {
+     "head": "Circle weak verbs",
+     "detail": "Find each is, was, seemed and had in your draft and circle it."
+    },
+    {
+     "head": "Ask what moves",
+     "detail": "For each circled verb, ask what the thing is actually doing at that moment."
+    },
+    {
+     "head": "Swap and cut",
+     "detail": "Put in a moving verb. Then cut any adjective the new verb made useless."
+    },
+    {
+     "head": "Check the body",
+     "detail": "Read the line and notice whether your body wants to follow it. If not, try another verb."
+    }
+   ],
+   "exercise": "Write eight lines about carrying an armload of split wood from the pile to the stove. Use no adjectives in the first four lines. Every line needs a verb that moves.",
+   "checklist": [
+    "Did you circle every is, was and had?",
+    "Does each line have a verb you can feel?",
+    "Did you cut adjectives the verbs already cover?",
+    "Could someone act out each line?"
+   ],
+   "keep": "Find the verb that moves.",
+   "links": {
+    "steps": [
+     [
+      [
+       7,
+       "The window's black."
+      ]
+     ],
+     [
+      [
+       5,
+       "Then the feet find the floor"
+      ],
+      [
+       8,
+       "the hunter's wheeling"
+      ]
+     ],
+     [
+      [
+       1,
+       "The weight comes off the quilt"
+      ],
+      [
+       6,
+       "that runs the leg bone up"
+      ]
+     ],
+     [
+      [
+       4,
+       "hip-sunk in the warm hollow"
+      ],
+      [
+       5,
+       "and the floor finds back"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       7,
+       "The window's black."
+      ]
+     ],
+     [
+      [
+       3,
+       "own the heat you've banked"
+      ],
+      [
+       6,
+       "that honest shock"
+      ]
+     ],
+     [],
+     [
+      [
+       3,
+       "you lie a while"
+      ],
+      [
+       7,
+       "You stand."
+      ],
+      [
+       12,
+       "voices you kept and carried"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "morning": "2026-12-15",
+   "technique": "The second person",
+   "definition": "Addressing the reader as [[you]], so they stand inside the scene instead of watching it.",
+   "excerpt": [
+    1,
+    4
+   ],
+   "marks": [
+    {
+     "line": 1,
+     "words": "throws it long",
+     "note": "The room is built first, before you enter."
+    },
+    {
+     "line": 2,
+     "words": "a dark wedge that leans",
+     "note": "Sets the shadow where you will stand."
+    },
+    {
+     "line": 4,
+     "words": "You stand",
+     "note": "Now the reader is placed in the scene."
+    },
+    {
+     "line": 4,
+     "words": "the cold edge of it",
+     "note": "Gives your body an exact spot to feel."
+    }
+   ],
+   "deeper": [
+    "When a poem says [[you]], the reader does not stand back and judge. They try the sentence on. [[You stand in the cold edge of it a moment]] asks you to put your own feet on those boards and feel cold down one side of your body. The poem spends three lines building the room, the stove, the shadow, the fire eating its wood, and only then sets you down inside it. That order matters. You cannot place a body in a room that is not there yet.",
+    "The usual beginner mistake is to use [[you]] to give orders or advice, so the poem starts to sound like a lecture: lines like you should slow down, or you need to notice. A reader backs away from that. The fix is to give [[you]] something to do or feel with the body, not something to think. Stand, lift, hear, count. Even the last line of this poem, [[rise and go hear it]], is two actions, not a lesson.",
+    "This is where the Monday lesson on verbs pays off. [[You stand]] is two words, a person and an action, and it is enough. Put a strong verb right after [[you]] and the reader moves."
+   ],
+   "examples": [
+    {
+     "poem": "frost-the-pasture",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Three lines of plain chores, then [[You come too]]. That one you turns a list of work into an invitation, and suddenly you are walking out to the spring with him."
+    },
+    {
+     "poem": "hughes-mother-to-son",
+     "lines": [
+      14,
+      17
+     ],
+     "note": "Each [[you]] is followed by an action, [[turn back]], [[set down]], [[fall]]. The listener feels the stairs under their own feet."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "You lift the barn latch with your glove off",
+     "because the glove slips. You count the backs:",
+     "eleven, twelve. The ewe in the corner",
+     "turns her head, and you hold your breath to hear her chew."
+    ],
+    "note": "Each you puts the reader in the barn with a cold hand on the latch, doing the counting."
+   },
+   "steps": [
+    {
+     "head": "Build the place",
+     "detail": "Give two or three lines of the room or field before anyone enters it."
+    },
+    {
+     "head": "Set you down",
+     "detail": "Put you into the scene at an exact spot: a doorway, the cold side of the stove."
+    },
+    {
+     "head": "Give an action",
+     "detail": "Follow you with a body verb like stand, lift or hear. Not should or need."
+    },
+    {
+     "head": "Cut the advice",
+     "detail": "Delete any line where you is being told what to think or feel."
+    }
+   ],
+   "exercise": "Write seven lines about checking the sheep at night with a flashlight. Speak to you the whole way: you lift the latch, you count, you listen. Do not use I anywhere.",
+   "checklist": [
+    "Does the place exist before you enters it?",
+    "Is every you followed by a body action?",
+    "Is there no should, must or need?",
+    "Did any I sneak in?"
+   ],
+   "keep": "Put you somewhere exact, then move.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "the stove's black flank throws it long"
+      ],
+      [
+       2,
+       "across the floorboards, a dark wedge"
+      ]
+     ],
+     [
+      [
+       4,
+       "in the cold edge of it"
+      ]
+     ],
+     [
+      [
+       4,
+       "You stand"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [
+      [
+       1,
+       "Shadow first"
+      ],
+      [
+       3,
+       "while the fire behind it eats"
+      ]
+     ],
+     [
+      [
+       4,
+       "You stand"
+      ],
+      [
+       12,
+       "rise and go hear it"
+      ]
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "morning": "2026-12-16",
+   "technique": "Withholding the cause",
+   "definition": "Leaving out what a feeling is about, so the reader fills the gap with their own.",
+   "excerpt": [
+    9,
+    13
+   ],
+   "marks": [
+    {
+     "line": 9,
+     "words": "that unsure weather",
+     "note": "Weather stands in for a mood never named."
+    },
+    {
+     "line": 10,
+     "words": "wants a thing settled",
+     "note": "Which thing? The poem never says."
+    },
+    {
+     "line": 13,
+     "words": "small wants not yours",
+     "note": "Whose wants? Left open on purpose."
+    },
+    {
+     "line": 13,
+     "words": "wires you never asked to hold",
+     "note": "A picture of the weight, with no cause given."
+    }
+   ],
+   "deeper": [
+    "When a poem names a worry, the reader gets your worry and holds it at a distance. When the worry is left unnamed, the reader has to supply one, and the only ones they have are their own. [[A thing settled]] could be a bill, a quarrel, a sick ewe. Each reader puts their own thing in the gap. That is why withholding can feel more personal than confession. The reader does half the work, and they feel the weight because it is theirs.",
+    "The beginner mistake is to withhold everything, so the reader has nothing to stand on and gives up. A blank is not the same as a gap. This poem names a lot: the frost, the stream, [[fifty by noon]], the pots hanging clean. Only the cause is missing. The fix is to be exact about what can be seen and touched, and quiet about the reason. Keep the pots. Cut the explanation.",
+    "Withholding leans on the Tuesday lesson, the second person. [[wires you never asked to hold]] says you, so the reader steps into the line, and then finds the cause is blank. They fill it from their own day. You plus a gap is a strong pair."
+   ],
+   "examples": [
+    {
+     "poem": "dickinson-a-narrow-fellow",
+     "lines": [
+      1,
+      8
+     ],
+     "note": "She never says snake. You get [[A spotted shaft]] and grass that [[divides as with a comb]], and you supply the animal yourself, which is why it startles."
+    },
+    {
+     "poem": "frost-mowing",
+     "lines": [
+      3,
+      6
+     ],
+     "note": "He asks what the scythe [[whispered]] and refuses to answer, giving only [[perhaps]]. The not knowing is the point, and you keep listening."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "I set the phone face down on the woodbox.",
+     "I fill the stove, though it is full enough.",
+     "Out the window the truck sits where I left it,",
+     "keys still in it. I go out to the sheep",
+     "and stay a long time."
+    ],
+    "note": "It never says what the call was, so the reader finds it in what the hands do."
+   },
+   "steps": [
+    {
+     "head": "Write the cause",
+     "detail": "Draft it all first, including the line that says what the feeling is about."
+    },
+    {
+     "head": "Underline the why",
+     "detail": "Mark every line that explains a reason. These are the lines to cut."
+    },
+    {
+     "head": "Cut and keep",
+     "detail": "Delete the explaining lines. Keep everything a hand could touch or an eye could see."
+    },
+    {
+     "head": "Test on someone",
+     "detail": "Read it to someone. If they feel something but ask why, it is working."
+    }
+   ],
+   "exercise": "Write six lines about an unopened letter on the kitchen table. Never say who sent it or what it holds. Show only what you do around it: stove, kettle, chair, window.",
+   "checklist": [
+    "Is the cause of the feeling nowhere in the poem?",
+    "Can you see or touch something in every line?",
+    "Did you cut every because?",
+    "Would a reader know something is wrong?"
+   ],
+   "keep": "Name the things, not the reason.",
+   "links": {
+    "steps": [
+     [
+      [
+       13,
+       "small wants not yours"
+      ]
+     ],
+     [
+      [
+       12,
+       "the day pulls a dozen ways"
+      ],
+      [
+       13,
+       "wires you never asked to hold"
+      ]
+     ],
+     [
+      [
+       4,
+       "the ice skinned thin as glass"
+      ],
+      [
+       11,
+       "the pots hang where you left them"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [
+      [
+       9,
+       "that unsure weather"
+      ],
+      [
+       10,
+       "won't settle it"
+      ]
+     ],
+     [
+      [
+       3,
+       "held the low ground hard"
+      ],
+      [
+       8,
+       "working the panes"
+      ]
+     ],
+     [],
+     [
+      [
+       6,
+       "the air's gone soft and strange"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "morning": "2026-12-17",
+   "technique": "Ending on an image",
+   "definition": "Closing the poem on something seen or done, not on a sentence that explains.",
+   "excerpt": [
+    8,
+    14
+   ],
+   "marks": [
+    {
+     "line": 8,
+     "words": "the rose hips left red",
+     "note": "A thing to see, not an idea."
+    },
+    {
+     "line": 12,
+     "words": "the dark and the waiting",
+     "note": "The clove holds the meaning, not a moral."
+    },
+    {
+     "line": 14,
+     "words": "Go be the one",
+     "note": "Ends on an action you can take."
+    }
+   ],
+   "deeper": [
+    "The last line of a poem is the one that stays in the room after the reading stops. If it is a statement, the reader takes in the idea and is done. If it is an image or an action, the reader keeps seeing it, and keeps working out what it means. The poem hands over the last step. The rose hips [[left red on the briar past the wall]] do not tell you anything. They sit there in the cold, still red, and you keep thinking about them.",
+    "The beginner mistake is to end with the moral. You write a good picture, then add one more line to make sure the reader got it, something like: and then I knew the winter would end. That line kills the picture above it. The fix is simple and hard. Cover your last line with your hand and read the poem. If it still works, cut the line. Often the real ending is one line up.",
+    "The exit is the Wednesday lesson, withholding, used at the very end. You hold back the meaning and give the thing. [[The clove asks only the dark and the waiting]] never says patience or hope. It gives you the clove in the pot and lets you carry the rest."
+   ],
+   "examples": [
+    {
+     "poem": "thomas-cock-crow",
+     "lines": [
+      5,
+      8
+     ],
+     "note": "After the grand picture of [[twin trumpeters]], the poem lands on [[The milkers lace their boots up at the farms]]. It ends on a plain chore, and the chore is what stays."
+    },
+    {
+     "poem": "williams-blizzard",
+     "lines": [
+      13,
+      15
+     ],
+     "note": "The man turns and sees [[his solitary track]], and the poem stops. It never says what the track means, so you keep looking at it."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The beds are put to bed, the hay laid thick,",
+     "the tomato stakes pulled and bundled with twine.",
+     "I carry them to the shed on one shoulder",
+     "and lean them in the corner by the shovel,",
+     "handles up."
+    ],
+    "note": "It ends on the stakes standing in the shed and says nothing about what the summer meant."
+   },
+   "steps": [
+    {
+     "head": "Draft past it",
+     "detail": "Write until you have said everything, including the explaining line at the end."
+    },
+    {
+     "head": "Cover the last",
+     "detail": "Hide the last line with your hand and reread. If the poem still works, cut that line."
+    },
+    {
+     "head": "Find the thing",
+     "detail": "Look for the strongest object or action near the end. Make it the final line."
+    },
+    {
+     "head": "Let it sit",
+     "detail": "Read the new ending aloud and wait a breath. If you keep seeing it, leave it."
+    }
+   ],
+   "exercise": "Write eight lines about putting the garden beds to bed for winter. Make the last line one thing you see or do. Cut any line that says what the season meant.",
+   "checklist": [
+    "Is the last line a thing or an action?",
+    "Did you cover the last line and test it?",
+    "Is there no moral anywhere near the end?"
+   ],
+   "keep": "End on a thing, not a point.",
+   "links": {
+    "steps": [
+     [
+      [
+       12,
+       "The clove asks only the dark"
+      ]
+     ],
+     [
+      [
+       13,
+       "now it's yours to break"
+      ],
+      [
+       14,
+       "Go be the one who gets"
+      ]
+     ],
+     [
+      [
+       4,
+       "You press it to the dark earth"
+      ],
+      [
+       10,
+       "The half-moon stood high at dusk"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [
+      [
+       14,
+       "Go be the one"
+      ]
+     ],
+     [],
+     []
+    ]
+   }
+  },
+  {
+   "morning": "2026-12-18",
+   "technique": "Shifting scale",
+   "definition": "Moving between far, large things and small, near things within a few lines.",
+   "excerpt": [
+    5,
+    10
+   ],
+   "marks": [
+    {
+     "line": 5,
+     "words": "the ground gone bare and brown",
+     "note": "Wide view: the whole land."
+    },
+    {
+     "line": 6,
+     "words": "the oaks still rusted",
+     "note": "Middle distance: trees past the yard."
+    },
+    {
+     "line": 8,
+     "words": "its last few yellow threads",
+     "note": "Tiny: thin petals on one bush."
+    },
+    {
+     "line": 9,
+     "words": "let the kettle climb",
+     "note": "Close: inside the room, within reach."
+    }
+   ],
+   "deeper": [
+    "Your eye cannot hold one distance for long without going dull. When every line in a poem is the same size, each one starts to look like the last. When the size changes, the reader has to refocus, like looking from the ridge to a splinter in your thumb. That small effort keeps them awake. It also does something quieter. A tiny thing set next to a huge one makes both feel real. The bare brown ground makes [[its last few yellow threads]] look braver, and the threads make the ground look wider.",
+    "The beginner mistake is to stay too big: hills, sky, the whole season. Large words feel important while you write them, but a reader cannot hold the sky. The fix is to put one thing in the poem small enough to fit in your hand. If your draft has a mountain, give it a pebble. If it only has the pebble, look up once.",
+    "Scale needs a body to measure from, and that is the Tuesday lesson, the second person. [[You stand at the glass]] tells you where you are, so you know which things are far and which are near. Without the you, far and near have no center."
+   ],
+   "examples": [
+    {
+     "poem": "thomas-thaw",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "Rooks at their nests, snow [[freckled]] on the land, then a whole season in [[Winter pass]]. Four lines go from a speck to a season."
+    },
+    {
+     "poem": "stevens-anecdote-of-the-jar",
+     "lines": [
+      1,
+      4
+     ],
+     "note": "One small [[jar]] against [[the slovenly wilderness]] of a whole state. The tiny thing changes how you see the huge one around it."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "The ridge goes blue at four.",
+     "On the fence post one burr holds a tuft of wool.",
+     "Below the hills the valley lights come on, house by house.",
+     "I pick the wool off and roll it in my fingers."
+    ],
+    "note": "It swings from ridge to burr to valley to wool between two fingers, so the eye keeps adjusting."
+   },
+   "steps": [
+    {
+     "head": "Mark the distance",
+     "detail": "Next to each line of your draft, write far, middle or near."
+    },
+    {
+     "head": "Find flat stretches",
+     "detail": "Look for three or more lines in a row at the same distance."
+    },
+    {
+     "head": "Break the stretch",
+     "detail": "Swap one of those lines for something at the other end of the scale."
+    },
+    {
+     "head": "Anchor a body",
+     "detail": "Make sure the reader knows where the speaker stands, so far and near mean something."
+    }
+   ],
+   "exercise": "Write six lines from the barn doorway in falling snow. Lines one, three and five look far: hills, road, sky. Lines two, four and six look close: one flake, a nail, your glove.",
+   "checklist": [
+    "Is there one thing small enough to hold?",
+    "Is there one thing too big to hold?",
+    "Do far and near trade places at least twice?",
+    "Do we know where you are standing?"
+   ],
+   "keep": "Give every mountain a pebble.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "the neighbor's chimney"
+      ],
+      [
+       6,
+       "the oaks still rusted"
+      ],
+      [
+       9,
+       "let the kettle climb"
+      ]
+     ],
+     [
+      [
+       1,
+       "Across the field"
+      ],
+      [
+       3,
+       "the cold holding it up"
+      ]
+     ],
+     [
+      [
+       4,
+       "the way you'd read a sail"
+      ]
+     ],
+     [
+      [
+       9,
+       "You stand at the glass"
+      ]
+     ]
+    ],
+    "checks": [
+     [
+      [
+       8,
+       "its last few yellow threads"
+      ]
+     ],
+     [
+      [
+       3,
+       "into air that doesn't move"
+      ],
+      [
+       5,
+       "the ground gone bare and brown"
+      ]
+     ],
+     [
+      [
+       2,
+       "a gray rope paying out slow"
+      ],
+      [
+       7,
+       "low on the stone wall"
+      ],
+      [
+       10,
+       "The house is quiet"
+      ]
+     ],
+     [
+      [
+       9,
+       "You stand at the glass"
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "morning": "2026-12-19",
+   "technique": "Repetition with a difference",
+   "definition": "Bringing a word, number or image back later, changed, so the reader measures the change.",
+   "excerpt": [
+    3,
+    10
+   ],
+   "marks": [
+    {
+     "line": 3,
+     "words": "it knows your hand",
+     "note": "First hand: years of work at the latch."
+    },
+    {
+     "line": 7,
+     "words": "down to twenty-one one night",
+     "note": "First number: the low point of the cold."
+    },
+    {
+     "line": 9,
+     "words": "You lay your hand",
+     "note": "The hand returns, now on the wood."
+    },
+    {
+     "line": 10,
+     "words": "Thirty-four they say by noon",
+     "note": "Second number: the reader feels the thaw."
+    }
+   ],
+   "deeper": [
+    "When something comes back, the reader sets the two side by side without being asked. That comparison is where the feeling lives. [[Thirty-four]] alone is just weather. After [[twenty-one]], it is relief. The poem never has to say the week was hard and today is easier. The second number says it, because you still remember the first. The hand works the same way. At the barn latch it carries a thousand mornings, and on [[the top log]] it is weighing what is left of the winter.",
+    "The beginner mistake is to repeat without changing anything, or to change so much that the reader misses the echo. If the second number arrived with nothing tying it to the first, the reader might not connect them. The fix is to keep enough the same that the return is clear, the same kind of fact or the same body part, and change one thing that matters.",
+    "This poem also does it with sound, the Sunday lesson. The latch [[bites back]] in the first line, and five lines later the nights [[bit to the bone]]. The hard b and t come back, and the cold of the iron becomes the cold of the whole week. Repeated sounds can tie two moments together the way repeated words do."
+   ],
+   "examples": [
+    {
+     "poem": "hardy-weathers",
+     "lines": [
+      8,
+      11
+     ],
+     "note": "The refrain [[And so do I]] comes back word for word, but now it follows [[the shepherd shuns]], so the same words agree to rain instead of sun."
+    },
+    {
+     "poem": "pound-the-river-merchants-wife",
+     "lines": [
+      11,
+      15
+     ],
+     "note": "[[At fifteen]], then [[At sixteen]]. The ages climb like the temperature on Saturday, and each new number brings a different life."
+    }
+   ],
+   "fresh": {
+    "lines": [
+     "In October I stacked eight rows against the shed,",
+     "bark side up, tight as a wall.",
+     "Each morning since, I have taken from the top.",
+     "Today I count three rows, and through the gaps",
+     "I can see the hill."
+    ],
+    "note": "The count comes back smaller, and the drop tells the winter without naming it."
+   },
+   "steps": [
+    {
+     "head": "Plant it early",
+     "detail": "Put a number, word or body part in the first few lines. Keep it plain."
+    },
+    {
+     "head": "Change one thing",
+     "detail": "Bring it back later with one real difference: bigger, smaller, warmer, emptier."
+    },
+    {
+     "head": "Keep the frame",
+     "detail": "Keep enough the same, the same kind of fact or phrase, that the echo is clear."
+    },
+    {
+     "head": "Say nothing more",
+     "detail": "Do not explain the change. Let the reader measure it."
+    }
+   ],
+   "exercise": "Write eight lines about counting the sheep into the barn. Give the count near the start. Give a different count near the end, and do not explain why.",
+   "checklist": [
+    "Does the repeated thing appear early and plainly?",
+    "Is the second time clearly the same kind of thing?",
+    "Did exactly one thing change?",
+    "Is the change left unexplained?"
+   ],
+   "keep": "Bring it back changed.",
+   "links": {
+    "steps": [
+     [
+      [
+       1,
+       "the cold iron bites back"
+      ],
+      [
+       3,
+       "till it knows your hand"
+      ]
+     ],
+     [
+      [
+       6,
+       "nights that bit to the bone"
+      ],
+      [
+       9,
+       "You lay your hand on the top log"
+      ]
+     ],
+     [
+      [
+       7,
+       "down to twenty-one one night"
+      ],
+      [
+       10,
+       "Thirty-four they say by noon"
+      ]
+     ],
+     []
+    ],
+    "checks": [
+     [
+      [
+       2,
+       "that stiff thumb-press"
+      ]
+     ],
+     [
+      [
+       4,
+       "the woodpile's lower than it was"
+      ]
+     ],
+     [
+      [
+       3,
+       "a thousand mornings"
+      ],
+      [
+       12,
+       "one match and the morning"
+      ]
+     ],
+     [
+      [
+       12,
+       "The stove waits cold."
+      ]
+     ]
+    ]
+   }
+  }
+ ],
+ "end": "2026-12-19",
+ "model": "claude-opus-5-5",
+ "built": "2026-12-25T06:16",
+ "usage": {}
+}
