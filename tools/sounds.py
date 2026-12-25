@@ -43,6 +43,9 @@ MORNING_EXTRA = 12 * 2 ** 20                         # backlog riding along with
 NAME = 'brief-sounds'
 URL = 'https://brief-sounds.bdmartel.workers.dev'
 MARK = '.published'
+# Mornings whose sounds were redone after going online. Browsers keep m/ files for a year, so their
+# links carry ?v=N: raise the number here when a morning is redone.
+REDONE = {'m/2026-12-25': 2}
 GH_AUDIO = 'https://bdmartel.github.io/daily-brief/audio/'
 
 HEADERS = """/*
@@ -109,7 +112,9 @@ def sync(today=None):
     for folder, rel in folders(today):
         for f in sorted(glob.glob(os.path.join(folder, '*.mp3'))):
             dst = os.path.join(PUBLIC, rel, os.path.basename(f))
-            if not os.path.exists(dst):
+            # a same-day redo (2026-12-25) replaces that morning's files; archive copies never do
+            redo = today and rel == f'm/{today}' and os.path.exists(dst) and os.path.getmtime(f) > os.path.getmtime(dst)
+            if redo or not os.path.exists(dst):
                 jobs.append((f, dst))
     def one(job):
         try:
@@ -233,6 +238,8 @@ def rewrite(today=None):
         return re.sub(pattern, lambda m: m.group(1) + (folder_url(m.group(2)) or m.group(0)[1:]), s)
 
     def save(path, s, old):
+        for rel, v in REDONE.items():
+            s = re.sub(rf'({re.escape(URL)}/{rel}/[\w.-]+\.mp3)(?!\?)', rf'\g<1>?v={v}', s)
         if s != old:
             with open(path, 'w', encoding='utf-8') as f:
                 f.write(s)

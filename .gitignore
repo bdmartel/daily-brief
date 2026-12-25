@@ -12,6 +12,7 @@ poetry/last-reply.json
 .env*
 !.env.example
 sounds/
+poetry/one-off/*-standin/
 # The brief's sounds live on Cloudflare since 2026-10-16 (tools/sounds.py); the originals stay on the Mac
 audio/*.mp3
 archive/*-audio/*.mp3

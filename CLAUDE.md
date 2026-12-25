@@ -125,6 +125,12 @@ Ben: "allow me to comment on poems on the brief page so you can capture what i l
 - **On the page:** `tools/poem_notes.py page` adds the block (`<!--poem-notes-->` comments, before `</body>`) each morning after `all_poems.py`. Archived pages keep theirs, dated to their own morning.
 - **Read them:** `python3 tools/poem_notes.py show`. When Ben asks what he has said about the poems, or the comments point at a standing rule ("stop ending on X"), read them and build the rule into the prompt the way `plain_strength.py` does; the 6,000-character window only carries the newest comments.
 
+## Backup Writer (2026-12-25)
+Dec 20 to 25 every poem was the same two-line stand-in verse: the Anthropic API account had reached its own monthly usage limit (every call 400, "regain access on 2027-01-01 at 00:00 UTC", which is Dec 31, 7 pm here), the script fell back without saying so, and Ben noticed on the 25th (memo 74). No prompt or length setting had changed.
+- **Now:** when an API call fails, `anthropic_gen` in the morning script and `ask` in `tools/poem_roundup.py` go to `tools/claude_sub.py`, which asks the Claude subscription through `~/.local/bin/claude -p` (no tools, no connectors, no settings, empty folder; the API key is taken out of its environment). Tested under launchd. The stand-in plays only if both fail; the run log then says `WARNING: no poem could be written today`, and it is kept out of the poem memory and the weekly workshop.
+- **Check:** `/tmp/anthropic_gen.err` has the API's full reason and "written by the Claude subscription instead" for each call.
+- **Redoing a morning the same day:** run the script with `--no-open`, after adding the morning to `REDONE` in `tools/sounds.py` (browsers keep a sound for a year, so redone links carry `?v=2`). `sync` replaces that day's shrunk files when the originals are newer. Cloudflare can serve the old file for a minute or two after the upload.
+
 ## Manual Run
 ```bash
 ~/.claude/scripts/daily-dashboard.sh          # full run, opens browser

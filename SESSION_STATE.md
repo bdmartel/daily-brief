@@ -1,14 +1,15 @@
 # Session State
-**Updated:** 2026-12-14 00:57
-**Chat:** poem-comments
+**Updated:** 2026-12-25 06:20
+**Chat:** poems-one-sentence
+**In short:** Morning poems are full length again; a hit usage limit had swapped in a two-line stand-in since Dec 20.
 
 ## Currently Working On
-Nothing in progress; session closed by Ben on Dec 14. Comments on the poems were built, put live and tested on Dec 13; the first real comments will come from Ben. To resume: read what he has marked and check a morning's run log shows his reactions reached the poem prompt.
+Memo 74 (poems cut to one sentence): fixed, and the Dec 25 poem redone and live.
 
 ## Done This Session
-- Dec 13: Ben can comment on the poems on the Morning Poem page. Under this morning's poem and under every poem in All the poems: I like this one, Not this one, a comment box, and a tap on any line marks it good (once), not working (twice) or clears it (third). Saved on the server, so it shows on every device after one sign-in per device.
-- Dec 13: what he marks goes into the prompt for the next morning's poem and its last lines (his comments, the lines marked good and not working, and the whole text of the newest liked and disliked poems). With nothing marked the poem is written as before.
-- Tested on the live page in Chrome's and Safari's engines: sign-in handoff, saving, marks, removing a comment, reload from the server. Test notes and test keys were removed.
+- Found the cause: the Anthropic API account reached its monthly limit, so the same two-line stand-in played Dec 20 to 25.
+- The Claude subscription now writes the poem whenever the API cannot; the weekly workshop has the same backup.
+- Redid the Dec 25 poem, lesson and recordings; checked them online.
 
 ## Next Steps
 ### For Ben
@@ -16,7 +17,9 @@ Nothing in progress; session closed by Ben on Dec 14. Comments on the poems were
 ### Waiting on someone else
 - Nothing.
 ### For Claude
-- **Read Ben's first poem comments once there are some.** After he has marked a few poems on the Morning Poem page, read what he said and check the next morning's run log shows his reactions went into the poem prompt; turn any comment that states a standing rule into a rule in the prompt.
+- **Check the Dec 26 morning poem.** Confirm it is 8 to 12 lines and new, and that the morning run log has no "no poem could be written" warning.
+- **Check the poetry workshop for the week of Dec 13 to 19 is live** at poetry.benmartel.com. The week of Dec 20 to 26 will be skipped unless those poems are redone, since five mornings had only the stand-in.
+- **Read Ben's poem comments** and turn any that state a standing rule into a rule in the prompt. One so far, on the Dec 13 ending: the "something you built yesterday is still warm" motif has gone dry.
 
 ## Key Decisions / Context
 - The page is public on GitHub Pages, so comments are gated: the first save on a device goes through the shared benmartel.com sign-in once and the device keeps a key. A cookie cannot do it, iPhone Safari drops cookies between sites.

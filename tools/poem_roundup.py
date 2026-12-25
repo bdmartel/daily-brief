@@ -38,6 +38,8 @@ ANTHOLOGY = os.path.join(HERE, 'anthology.json')
 STATE = os.path.expanduser('~/.claude/poem-roundup-state')
 LOCK = os.path.expanduser('~/.claude/poem-roundup.lock')
 MODEL = 'claude-opus-5-5'
+# First line of the morning script's stand-in verse (Dec 20 to 24, 2026 played it): nothing to teach from.
+STANDIN = 'The hills keep their fog like a held breath.\nSomewhere the first bird'
 SITE_URL = 'https://poetry.benmartel.com'
 BRIEF_URL = 'https://bdmartel.github.io/daily-brief'
 SESSION_URL = 'https://claude.ai/code/session_01NbSUjahHck8yBftYTDzmE1'
@@ -183,7 +185,7 @@ def week(end, count=7):
                 d['lesson'] = transcribe(os.path.join(loc['folder'], 'poem-preface.mp3'))
             with open(path, 'w', encoding='utf-8') as f:
                 json.dump(d, f, ensure_ascii=False, indent=1)
-        if not d.get('poem'):
+        if not d.get('poem') or d['poem'].startswith(STANDIN):  # no poem was written that morning
             continue
         d['poem'] = tidy_poem(d['poem'])
         files = {f: os.path.exists(os.path.join(loc['folder'], f))
@@ -302,8 +304,15 @@ def ask(system, user, max_tokens=48000):
                        'messages': [{'role': 'user', 'content': user}]}).encode()
     req = urllib.request.Request('https://api.anthropic.com/v1/messages', data=body, headers={
         'content-type': 'application/json', 'x-api-key': api_key(), 'anthropic-version': '2023-06-01'})
-    with urllib.request.urlopen(req, timeout=900) as r:
-        d = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=900) as r:
+            d = json.load(r)
+    except OSError as e:  # API down or at its monthly limit: use the Claude subscription (2026-12-25)
+        print(f'poem_roundup: API failed ({e}); asking the Claude subscription', flush=True)
+        sys.path.insert(0, os.path.join(REPO, 'tools'))
+        import claude_sub
+        d = {'content': [{'type': 'text', 'text': claude_sub.ask(user, system=system, model=MODEL, timeout=900)}],
+             'stop_reason': 'end_turn', 'usage': {}}
     text = ''.join(b.get('text', '') for b in d.get('content', []) if b.get('type') == 'text')
     try:  # the last reply, kept for when something goes wrong
         with open(os.path.join(REPO, 'poetry', 'last-reply.json'), 'w', encoding='utf-8') as f:
