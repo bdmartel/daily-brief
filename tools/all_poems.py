@@ -10,6 +10,9 @@ The card has two views:
            lesson, or lesson-then-poem, and "Read the lesson" opens that morning's lesson text.
   Lessons  every morning that had a lesson, with its technique, the text and a play button, and a link
            back to that morning's poem.
+A lesson with no recording (since 2026-12-27 they are recorded only when Ben asks) has a "make the
+recording" button in both views: it asks console/lesson-make.php, the Mac records it within a few
+minutes (tools/lesson_make.py), and the play buttons take its place. Ben's signed-in devices only.
 "Play all" walks every morning in order (poems only, or lesson + poem), opening and highlighting the
 one that is playing; it continues from a row if you start it there.
 
@@ -63,6 +66,10 @@ def audio_for(repo, page):
     return (f'archive/{name}-audio/', folder) if os.path.isdir(folder) else (None, None)
 
 
+def folder_of(repo, page):
+    return audio_for(repo, page)[1] or ''
+
+
 def lesson_of(folder):
     try:
         with open(os.path.join(folder, 'lesson.json'), encoding='utf-8') as f:
@@ -82,7 +89,7 @@ def gather(repo):
         day, text = read_poem(f)
         if not day:
             continue
-        rec = {'text': text, 'poem': '', 'lesson': '', 'technique': '', 'lesson_text': '', 'source': ''}
+        rec = {'text': text, 'poem': '', 'lesson': '', 'technique': '', 'lesson_text': '', 'source': '', 'folder': folder_of(repo, f)}
         prefix, folder = audio_for(repo, f)
         if prefix:
             for name in ('poem-first.mp3', 'poem.mp3'):          # one reading when it exists
@@ -106,6 +113,8 @@ def short_technique(t):
     return t[:1].upper() + t[1:] if t else ''
 
 
+MAKE = '&#9679; make the recording, about 2&cent;'
+
 CSS = (
     '.all-poems-card details.poem-fold,.all-poems-card details.lesson-fold{border-top:1px solid rgba(216,178,90,0.15);}'
     '.all-poems-card summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:10px 0;}'
@@ -128,7 +137,8 @@ CSS = (
     '.all-poems-card details.playing{background:rgba(216,178,90,0.07);}'
     '.all-poems-card .pf-bar{display:none;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px;margin:4px 0 8px;border-radius:8px;background:rgba(216,178,90,0.1);font-size:12px;color:var(--text,#e8e6e1);}'
     '.all-poems-card .pf-bar.on{display:flex;}'
-    '.all-poems-card .pf-view[hidden]{display:none;}'
+    '.all-poems-card .pf-view[hidden],.all-poems-card button[hidden]{display:none;}'
+    '.all-poems-card .pf-made{font-size:12px;color:var(--text-muted,#9a948a);align-self:center;}'
     '.all-poems-card label.pf-opt{font-size:11px;color:var(--text-muted,#9a948a);display:flex;align-items:center;gap:4px;letter-spacing:0.04em;}'
 )
 
@@ -208,6 +218,7 @@ JS = r'''
     if (b.dataset.act === 'collapse') { fold.open = false; fold.scrollIntoView({block:'nearest'}); return; }
     var r = b.closest('details.poem-fold') || card.querySelector('details.poem-fold[data-day="' + b.dataset.day + '"]');
     var act = b.dataset.act;
+    if (act === 'make') { ask(b.dataset.day); return; }
     if (b === curBtn && qi >= 0) { if (audio.paused) audio.play().catch(function(){}); else audio.pause(); return; }
     if (act === 'from') { release(); curBtn = b; playAll(r); return; }
     if (act === 'see-poem') {
@@ -224,6 +235,68 @@ JS = r'''
     card.querySelectorAll('.pf-tabs button').forEach(function(x){ x.classList.toggle('on', x.dataset.view === v); });
   }
   card.querySelectorAll('.pf-tabs button').forEach(function(b){ b.addEventListener('click', function(){ showView(b.dataset.view); }); });
+
+  // Lessons recorded on demand (Ben, 2026-12-27). The key is the one the poem comments sign in with.
+  var API = 'https://tasks.benmartel.com/morning/lesson-make.php', LINK = 'https://tasks.benmartel.com/morning/poem-notes.php?link=1';
+  var back = /[#&]pn=/.test(location.hash || ''), timer = null;
+  function store(k, v){ try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} return null; }
+  function each(act, day, fn){ card.querySelectorAll('button[data-act="' + act + '"]').forEach(function(b){
+    var r = b.closest('details.poem-fold'); if ((b.dataset.day || (r && r.dataset.day)) === day) fn(b); }); }
+  function told(day, text, signin){
+    card.querySelectorAll('.pf-made[data-day="' + day + '"]').forEach(function(s){
+      s.textContent = text;
+      if (signin) { var b = document.createElement('button'); b.type = 'button'; b.className = 'pf-b'; b.textContent = 'sign in'; b.style.marginLeft = '8px';
+        b.addEventListener('click', function(){ store('lm_pending', day); location.href = LINK; }); s.appendChild(b); }
+    });
+  }
+  function show(day, rec){
+    var st = rec && rec.state, r = card.querySelector('details.poem-fold[data-day="' + day + '"]');
+    if (!r || r.dataset.lesson || !card.querySelector('button[data-act="make"][data-day="' + day + '"]')) return false;
+    if (st === 'ready' && rec.src) {
+      r.dataset.lesson = rec.src;
+      each('make', day, function(b){ b.hidden = true; });
+      ['lesson', 'both'].forEach(function(a){ each(a, day, function(b){ b.hidden = false; }); });
+      told(day, ''); return false;
+    }
+    var busy = st === 'waiting' || st === 'making';
+    each('make', day, function(b){ b.hidden = busy; });
+    told(day, st === 'making' ? 'Recording it now\u2026' : busy ? 'Asked for. Ready in about five minutes, if the Mac is awake.'
+      : st === 'failed' ? 'It could not be made: ' + (rec.why || 'something went wrong') + '.' : '');
+    return busy;
+  }
+  function talk(day){
+    var key = store('pn_key'), opt = {headers: {'Authorization': 'Bearer ' + key}};
+    if (day) { opt.method = 'POST'; opt.headers['Content-Type'] = 'application/json'; opt.body = JSON.stringify({day: day}); }
+    return fetch(API, opt).then(function(r){ if (r.status === 401) throw new Error('signin'); if (!r.ok) throw new Error('no'); return r.json(); });
+  }
+  function look(){
+    clearTimeout(timer);
+    if (!store('pn_key') || !card.querySelector('button[data-act="make"]')) return;
+    talk().then(function(j){
+      var busy = false;
+      Object.keys(j.lessons || {}).forEach(function(d){ if (show(d, j.lessons[d])) busy = true; });
+      if (busy) timer = setTimeout(look, 15000);
+    }).catch(function(e){ if (e.message !== 'signin') timer = setTimeout(look, 60000); });
+  }
+  function ask(day){
+    if (!store('pn_key')) { told(day, 'Sign in once on this device first.', true); return; }
+    each('make', day, function(b){ b.hidden = true; }); told(day, 'Asking\u2026');
+    talk(day).then(function(j){ if (show(day, j.rec)) timer = setTimeout(look, 15000); })
+      .catch(function(e){
+        each('make', day, function(b){ b.hidden = false; });
+        if (e.message === 'signin') told(day, 'This device needs to sign in again.', true);
+        else told(day, 'That did not go through. Check the connection and press it again.');
+      });
+  }
+  document.addEventListener('DOMContentLoaded', function(){
+    var p = store('lm_pending'); store('lm_pending', null);
+    if (p && back && store('pn_key')) {          // pressed before signing in: carry on with it
+      showView('lessons');
+      var b = card.querySelector('.lesson-fold button[data-act="make"][data-day="' + p + '"]');
+      if (b) { var d = b.closest('details'); d.open = true; d.scrollIntoView({block:'center'}); ask(p); }
+    }
+    look();
+  });
   q('.pf-openall').addEventListener('click', function(){ card.querySelectorAll('.pf-view:not([hidden]) > details').forEach(function(d){ d.open = true; }); });
   q('.pf-closeall').addEventListener('click', function(){ card.querySelectorAll('.pf-view:not([hidden]) > details').forEach(function(d){ d.open = false; }); });
 })();
@@ -245,10 +318,15 @@ def build(repo):
         btns = []
         if r['poem']:
             btns.append(f'<button class="pf-b" data-act="poem">&#9654; poem</button>')
-        if r['lesson']:
-            btns.append(f'<button class="pf-b" data-act="lesson">&#9654; lesson</button>')
-        if r['poem'] and r['lesson']:
-            btns.append(f'<button class="pf-b" data-act="both">&#9654; lesson, then poem</button>')
+        ask = bool(r['lesson_text'] and not r['lesson'] and r['folder'])   # written, not recorded yet
+        hid = ' hidden' if ask else ''                                     # these show once it is made
+        if r['lesson'] or ask:
+            btns.append(f'<button class="pf-b" data-act="lesson"{hid}>&#9654; lesson</button>')
+        if r['poem'] and (r['lesson'] or ask):
+            btns.append(f'<button class="pf-b" data-act="both"{hid}>&#9654; lesson, then poem</button>')
+        make = f'<button class="pf-b" data-act="make" data-day="{iso}">{MAKE}</button><span class="pf-made" data-day="{iso}"></span>'
+        if ask:
+            btns.append(make)
         if r['poem'] or r['lesson']:
             btns.append(f'<button class="pf-b" data-act="from">&#9654; play all from here</button>')
         lesson_html = ''
@@ -276,10 +354,12 @@ def build(repo):
             + '    </details>')
         if r['lesson_text'] or r['lesson']:
             lb = []
-            if r['lesson']:
-                lb.append(f'<button class="pf-b" data-act="lesson" data-day="{iso}">&#9654; lesson</button>')
-            if r['poem'] and r['lesson']:
-                lb.append(f'<button class="pf-b" data-act="both" data-day="{iso}">&#9654; lesson, then poem</button>')
+            if r['lesson'] or ask:
+                lb.append(f'<button class="pf-b" data-act="lesson" data-day="{iso}"{hid}>&#9654; lesson</button>')
+            if r['poem'] and (r['lesson'] or ask):
+                lb.append(f'<button class="pf-b" data-act="both" data-day="{iso}"{hid}>&#9654; lesson, then poem</button>')
+            if ask:
+                lb.append(make)
             lb.append(f'<button class="pf-b" data-act="see-poem" data-day="{iso}">see the poem &rarr;</button>')
             body = html.escape(r['lesson_text']) if r['lesson_text'] else '<span class="pf-note">Audio only. Press ▶ lesson to hear it.</span>'
             note = ('<div class="pf-note">Transcribed from the audio, so a word here or there may be off.</div>'
@@ -288,7 +368,7 @@ def build(repo):
                 '    <details class="lesson-fold">\n'
                 f'      <summary><span class="pf-date">{lab}</span>'
                 f'<span class="pf-first" style="font-style:normal;">{html.escape(tech) if tech else html.escape(first_line(r["text"]))}</span>'
-                + (f'<button class="pf-b pf-sum" data-act="lesson" data-day="{iso}">&#9654; play</button>' if r['lesson'] else '')
+                + (f'<button class="pf-b pf-sum" data-act="lesson" data-day="{iso}"{hid}>&#9654; play</button>' if r['lesson'] or ask else '')
                 + '</summary>\n'
                 f'      <div class="pf-row">{" ".join(lb)}</div>\n'
                 f'      <div class="pf-lesson">{body}{note}</div>\n'

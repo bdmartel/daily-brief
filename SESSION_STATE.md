@@ -1,16 +1,14 @@
 # Session State
-**Updated:** 2026-12-25 06:20
-**Chat:** poems-one-sentence
-**In short:** Morning poems are full length again; a hit usage limit had swapped in a two-line stand-in since Dec 20.
+**Updated:** 2026-12-27 16:10
+**Chat:** lessons-on-demand
+**In short:** Poetry lessons are written every morning but recorded only when Ben presses a button; the wake-up is now sound, then poem.
 
 ## Currently Working On
-Memo 74 (poems cut to one sentence): fixed, and the Dec 25 poem redone and live.
+Lessons on demand: built, tested and live. The first morning without a recorded lesson is Dec 28.
 
 ## Done This Session
-- Found the cause: the Anthropic API account reached its monthly limit, so the same two-line stand-in played Dec 20 to 25.
-- The Claude subscription now writes the poem whenever the API cannot; the weekly workshop has the same backup.
-- Redid the Dec 25 poem, lesson and recordings; checked them online.
-- Built the overdue Dec 13 to 19 poetry workshop; live with all seven parts.
+- Fixed the one-sentence poems (Dec 25); the Dec 26 and 27 poems were written normally by the backup writer.
+- Lessons are recorded on demand from a button in All the lessons on the Morning Poem page.
 
 ## Next Steps
 ### For Ben
@@ -18,7 +16,7 @@ Memo 74 (poems cut to one sentence): fixed, and the Dec 25 poem redone and live.
 ### Waiting on someone else
 - Nothing.
 ### For Claude
-- **Check the Dec 26 morning poem.** Confirm it is 8 to 12 lines and new, and that the morning run log has no "no poem could be written" warning.
+- **Check the Dec 28 morning.** The brief should have a written lesson, no lesson recording, a wake-up of sound then poem, and the "make the recording" button on the Dec 28 lesson.
 - **The poetry workshop for Dec 20 to 26 will be skipped,** since five of those mornings had only the stand-in poem. If Ben asks for those poems redone, redo them and then build that week.
 - **Read Ben's poem comments** and turn any that state a standing rule into a rule in the prompt. One so far, on the Dec 13 ending: the "something you built yesterday is still warm" motif has gone dry.
 

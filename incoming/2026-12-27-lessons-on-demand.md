@@ -19,3 +19,6 @@ Just before, Ben asked whether the new OpenAI voice could save money. The answer
 - That page is public on GitHub Pages, so the button must work for Ben only. `console/poem-notes.php` already signs in Ben's devices with a key; the same check could guard a "make this lesson" request.
 - A tap-to-make queue already runs for The Reading and the charts: `~/projects/stars/site/say.php`, `~/projects/stars/lines.py`, and `read_page` in `~/projects/ops/rundown/relay.py`. The Mac has to be awake to make one. Rundown's code is being worked on in the ops (rundown) session, so check there before editing it.
 - Voice: Ben said today "Keep the narrate for the daily and narrate this skill", so the lesson would be narrate's paid voice, one press at a time. The rule for paid voices is a button with its price on it; a 50 second lesson is about 1 to 2 cents. narrate changes to OpenAI's replacement voice by itself on January 6 (`~/.claude/voice.md`).
+
+## Done (Dec 27, 2026)
+Built and live: button in All the lessons, recorded by the Mac, kept for good. See CLAUDE.md, Lessons on Demand.

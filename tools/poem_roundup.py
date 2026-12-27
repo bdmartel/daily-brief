@@ -540,6 +540,8 @@ def tracks(day):
     """[[urls for the poem once], [the lesson], [the poem again]] for one morning, or None."""
     f = day['files']
     names = ['poem-first.mp3', 'poem-preface.mp3', 'poem-again.mp3']
+    if f.get(names[0]) and not f.get(names[1]):      # lesson not recorded (on demand since 2026-12-27)
+        return [[b + names[0] for b in day['bases']]]
     if not all(f.get(n) for n in names):
         return None
     return [[b + n for b in day['bases']] for n in names]
@@ -666,8 +668,9 @@ def render(data, days_by_date, anthology, editions, end, library=()):
         a, b = p['excerpt']
         marks = [dict(m, n=k + 1) for k, m in enumerate(p['marks'])]
         tr = tracks(src) if src else None
-        play = (f'<button type="button" class="btn primary play" data-label="Hear it: poem, lesson, poem" data-tracks="{esc(json.dumps(tr))}">'
-                f'{PLAY_SVG}<span>Hear it: poem, lesson, poem</span></button>') if tr else ''
+        hear = 'Hear it: poem, lesson, poem' if tr and len(tr) > 1 else 'Hear the poem'
+        play = (f'<button type="button" class="btn primary play" data-label="{hear}" data-tracks="{esc(json.dumps(tr))}">'
+                f'{PLAY_SVG}<span>{hear}</span></button>') if tr else ''
         secs = [('lines', "The morning's lines"), ('deeper', 'Go deeper'), ('examples', 'Further examples'), ('use', 'How to use it'), ('check', 'Check your draft')]
         filled = {'lines': bool(lines and lines != ['']), 'deeper': bool(p['deeper']), 'examples': bool(p['examples'] or p['fresh']['lines']), 'use': bool(p['steps']), 'check': bool(p['checklist'])}
         secs = [x for x in secs if filled[x[0]]]
