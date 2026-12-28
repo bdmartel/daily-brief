@@ -60,7 +60,7 @@
   document.querySelectorAll('[data-k]').forEach(function (e) { var i = +e.getAttribute('data-k'); e.addEventListener('mouseenter', function () { light([i]); }); e.addEventListener('mouseleave', function () { light(null); if (!V.paused) follow(true); });
     e.addEventListener('click', function () { show(i); fig.scrollIntoView({behavior: 'smooth', block: 'center'}); }); });
 
-  // The narrator: the free voice made on Ben's Mac, asked for a few sentences at a time, only after a tap (stars/site/speak.js). Sentences light as they are read; tap one to start there.
+  // The narrator: the free voice made on Ben's Mac, made as one file for the whole page, only after a tap, then kept (stars/site/speak.js). Sentences light as they are read; tap one to start there.
   var play = $('#play'), seek = $('#seek'), now = $('#now'), clockEl = $('#left'), rate = $('#rate'), pickv = $('#voice'), S = [], ch = -1, cur = null, saved = 0, RATES = [1, 1.25, 1.5, .85], drag = false, t0 = 0, first0 = [], said = '';
   document.querySelectorAll('.a-say span').forEach(function (s) { var t = s.textContent, c = +s.getAttribute('data-c'), z = t0 + Math.max(.9, t.length / 14.5) + .25; if (first0[c] === undefined) first0[c] = t0;
     var x = {t: t, b: t0, e: z, h: D.names[c], d: null, el: s.parentNode, s: s, c: c}; S.push(x); t0 = z; s.addEventListener('click', function () { if (cur === x && !V.paused) V.pause(); else go(x.b); }); });
@@ -71,7 +71,7 @@
   function go(t) { V.currentTime = t; V.play(); }
   function follow(force) {
     var t = V.currentTime, s = S[0]; S.forEach(function (x) { if (t >= x.b - .02) s = x; }); var c = s.c;
-    if (!drag) seek.value = t; clockEl.textContent = mmss((DUR - t) / V.playbackRate); now.textContent = said || (V.wait ? 'Making the voice' : D.names[c]); now.classList.toggle('bad', !!said);
+    if (!drag) seek.value = t; clockEl.textContent = mmss((DUR - t) / V.playbackRate); now.textContent = said || (V.wait ? 'Loading' + (V.pct > 0 && V.pct < 100 ? ' ' + V.pct + '%' : '') : D.names[c]); now.classList.toggle('bad', !!said);
     if (V.paused && !force) return;
     if (s !== cur) { if (cur) cur.s.classList.remove('now'); cur = s; s.s.classList.add('now'); var b = s.s.getBoundingClientRect(); if (Date.now() - touched > 5000 && (b.top < 90 || b.bottom > innerHeight - 120)) s.s.scrollIntoView({behavior: 'smooth', block: 'center'}); }
     if (c === 0) grow(Math.min(1, .02 + t / Math.max(1, first0[1] - 1.5))); else if (ch !== c || force) grow(1);
@@ -83,7 +83,7 @@
   function label() { play.querySelector('span').textContent = V.paused ? (V.currentTime > 1 ? 'Resume' : 'Listen') : 'Pause'; }
   play.addEventListener('click', function () { if (V.paused) V.play(); else V.pause(); }); $('#play2').addEventListener('click', function () { go(0); });
   V.addEventListener('play', function () { said = ''; held = -1; label(); follow(true); });
-  V.addEventListener('wait', function () { follow(); });
+  V.addEventListener('wait', function () { follow(); }); V.addEventListener('load', function () { if (V.wait) follow(); });
   V.addEventListener('pause', function () { label(); save(); grow(1); light(null); document.querySelectorAll('.a-say').forEach(function (p) { p.classList.remove('on'); }); if (cur) cur.s.classList.remove('now'); cur = null; ch = -1; follow(); });
   V.addEventListener('ended', function () { save(0); label(); follow(); });
   V.addEventListener('timeupdate', function () { follow(); if (Date.now() - saved > 8000 && !V.paused) save(); });
@@ -96,6 +96,6 @@
   addEventListener('pagehide', function () { if (!V.paused) save(); });
   if ('mediaSession' in navigator && window.MediaMetadata) { navigator.mediaSession.metadata = new MediaMetadata({title: D.title, artist: D.when, artwork: [{src: '/icon-512.png', sizes: '512x512', type: 'image/png'}]});
     [['play', function () { V.play(); }], ['pause', function () { V.pause(); }], ['seekbackward', function () { hop(-15); }], ['seekforward', function () { hop(15); }]].forEach(function (a) { try { navigator.mediaSession.setActionHandler(a[0], a[1]); } catch (e) {} }); }
-  fetch('/state?day=' + D.day).then(function (r) { return r.json(); }).then(function (s) { if (!V.paused) return; if (s.voice && FREE.some(function (v) { return v[0] === s.voice; })) pickv.value = s.voice; if (s.rate) setRate(+s.rate); if (s.pos > 3 && s.pos < DUR - 5) V.currentTime = s.pos; follow(); label(); }).catch(function () {});
+  fetch('/state?day=' + D.day).then(function (r) { return r.json(); }).then(function (s) { if (!V.paused) return; if (s.voice && FREE.some(function (v) { return v[0] === s.voice; })) pickv.value = s.voice; if (s.rate) setRate(+s.rate); if (s.pos > 3 && s.pos < DUR - 5) V.currentTime = s.pos; follow(); label(); if (V.warm) V.warm(); }).catch(function () {});   // warm only brings in a reading that was already made; nothing is made before a tap
   draw(); follow(); var was = wide; addEventListener('resize', function () { if ((innerWidth > 760) !== was) { was = !was; draw(); } });
 })();

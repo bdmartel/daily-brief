@@ -11,7 +11,7 @@ write it up, draws it as a pressed plant with one leaf per ask, and puts it behi
   day_page.py 2026-12-26 [--again]  write and deploy that day (--again rewrites one that exists)
   day_page.py --render            rebuild every page from the saved data, no writing, then deploy
 
-No sound is made here. The page asks the free voice on the Mac for a few sentences at a time when he
+No sound is made here. The page asks the free voice on the Mac for its whole reading when he
 taps Listen (/var/www/readaloud/lib/say.php, the same one The Reading uses).
 A day runs 4 am to 4 am, so late nights stay with their own day.
 THE REPO IS PUBLIC: everything with his words stays in days/private/ (gitignored) and on the droplet.
