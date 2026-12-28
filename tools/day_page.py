@@ -141,7 +141,7 @@ def clock(m, ap=True):
 # ---------- the writing ----------
 RULES = '''Write in plain words, to Ben, as "you". Contractions are fine. Sentences of different lengths. Say true things warmly and never invent anything: no feelings, motives, weather, places or results that the material does not state.
 Never use an em dash or en dash. No "not just X, it's Y". No rule of three for rhythm. No flattery, no advice, no lessons drawn at length, no questions to him. No words like journey, tapestry, unlock, seamless, testament. Do not name file names, commands, models, tokens or session names. Say what a thing is for, not how it is built. Spell people's names the way the answers and the log do; what he says out loud is written down by a machine and gets them wrong.
-Leave out completely: any amount of money, anything about health, insurance or anyone's body, passwords, addresses, phone numbers, and other people's private details. If an ask is only about one of those, leave it out.'''
+This page is his alone, behind his sign-in. Money, amounts, his health and insurance belong in it like anything else he asked about; say them plainly, without comment or advice. Leave out only passwords, door and sign-in codes, and account, card and ID numbers.'''
 
 
 def ask_json(prompt, check, tries=3):
@@ -221,8 +221,8 @@ THE LOG OF THE DAY
                 bad.append(f"{x['src']}: \"{x['q']}\" is not in his words")
             if x['state'] not in ('open', 'bud', 'fell') or not isinstance(x['ch'], int) or not 1 <= x['ch'] <= n:
                 bad.append(f"{x['src']}: bad state or chapter")
-            if '$' in x['q'] + x['out'] or DASH.search(x['q'] + x['out']):
-                bad.append(f"{x['src']}: has money or a long dash in it")
+            if DASH.search(x['q'] + x['out']):
+                bad.append(f"{x['src']}: has a long dash in it")
         for c in range(1, n + 1):
             if not any(x.get('ch') == c for x in j['leaves']):
                 bad.append(f'chapter {c} has no leaf')
@@ -299,8 +299,8 @@ Write numbers as words where they are spoken. It will be read aloud. Say times t
         t = json.dumps(j, ensure_ascii=False)
         if DASH.search(t):
             bad.append('there is an em dash or en dash')
-        if '$' in t or re.search(r'\bdollars?\b', t):
-            bad.append('there is money in it')
+        if '$' in json.dumps(j['say']):
+            bad.append('say is read aloud: write amounts as words, forty dollars, not with a dollar sign')
         for k in ('found', 'habit', 'still'):
             if not isinstance(j[k], str) or not j[k].strip():
                 bad.append(k + ' is missing')
@@ -445,7 +445,7 @@ def page(d):
 <section class="b-sec a-end"><h2>Leaves by the hour</h2>{hours}<p class="note">Dark bars are hours without the sun. Sundown was at {clock(down)}.</p></section>
 {f'<section class="b-sec a-end a-links"><h2>Where they grow</h2>{links}</section>' if links else ''}
 <!--EARLIER-->
-<section class="b-sec a-end"><p class="b-aside">Your words, with the spelling tidied and some of them trimmed. Small follow ups are left out, and so are money and health.</p></section>
+<section class="b-sec a-end"><p class="b-aside">Your words, with the spelling tidied and some of them trimmed. Small follow ups are left out.</p></section>
 </div></div></main></div>
 <div class="a-bar" role="region" aria-label="Narrator"><button type="button" class="btn primary" id="play">{P}<span>Listen</span></button><button type="button" class="btn" id="back" aria-label="Back 15 seconds">-15</button><div class="a-mid"><div class="lab"><span id="now"></span><span id="left"></span></div><input type="range" id="seek" min="0" step="0.1" value="0" aria-label="Place in the narration"></div><button type="button" class="btn" id="fwd" aria-label="Ahead 15 seconds">+15</button><button type="button" class="btn" id="rate" data-r="1" aria-label="Speed">1x</button></div>
 <audio id="au" preload="none"></audio>
