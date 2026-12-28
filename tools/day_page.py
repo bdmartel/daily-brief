@@ -11,8 +11,8 @@ write it up, draws it as a pressed plant with one leaf per ask, and puts it behi
   day_page.py 2026-12-26 [--again]  write and deploy that day (--again rewrites one that exists)
   day_page.py --render            rebuild every page from the saved data, no writing, then deploy
 
-No sound is made here. The page asks the free voice on the Mac for its whole reading when he
-taps Listen (/var/www/readaloud/lib/say.php, the same one The Reading uses).
+The deploy has the free voice on the Mac make each reading ahead (Ben, Dec 27: "Make the free version
+ahead"); it plays only when he taps Listen. Never the paid voice (/var/www/readaloud/lib/say.php, the same one The Reading uses).
 A day runs 4 am to 4 am, so late nights stay with their own day.
 THE REPO IS PUBLIC: everything with his words stays in days/private/ (gitignored) and on the droplet.
 """
@@ -456,16 +456,17 @@ def page(d):
 def render():
     """Every saved day to a page, plus the words the voice is allowed to say (say.php checks them)."""
     os.makedirs(OUT, exist_ok=True)
-    lines, index = {}, []
+    lines, index, whole = {}, [], {}
     for f in sorted(glob.glob(os.path.join(DATA, '*.json'))):
         d = json.loads(read(f))
         with open(os.path.join(OUT, d['day'] + '.html'), 'w', encoding='utf-8') as o:
             o.write(page(d))
         index.append(dict(day=d['day'], title=d['title'], n=len(d['leaves'])))
+        whole[d['day']] = [sentences(p) for s in d['say'] for p in s['paras']]   # the same lists the player asks for (V.all)
         for s in d['say']:
             for p in s['paras']:
                 lines.update(dict.fromkeys(sentences(p)))
-    for name, v in (('index.json', index), ('lines-days.json', list(lines))):
+    for name, v in (('index.json', index), ('lines-days.json', list(lines)), ('whole-days.json', whole)):
         with open(os.path.join(OUT, name), 'w', encoding='utf-8') as o:
             json.dump(v, o, ensure_ascii=False)
     print(f'day_page: {len(index)} pages, {len(lines)} sentences', flush=True)

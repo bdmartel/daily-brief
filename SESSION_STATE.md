@@ -1,7 +1,7 @@
 # Session State
 **Updated:** 2026-12-27 20:50
 **Chat:** day-page
-**In short:** A page about the day before is made every morning at days.benmartel.com, read aloud by the free voice only on a tap.
+**In short:** A page about the day before is made every morning at days.benmartel.com, with a free reading ready when he taps.
 
 ## Currently Working On
 The daily reflection page (days.benmartel.com): built, tested and live with Dec 26. The first one made on a normal morning is Dec 28, about Dec 27.
@@ -17,7 +17,7 @@ The daily reflection page (days.benmartel.com): built, tested and live with Dec 
 ### Waiting on someone else
 - Nothing.
 ### For Claude
-- **Check the first normal morning of the daily reflection page.** On Dec 28 days.benmartel.com should open on Dec 27, made shortly after the brief; the log is ~/.claude/logs/day-page.log.
+- **Check the first normal morning of the daily reflection page.** On Dec 28 days.benmartel.com should open on Dec 27, made shortly after the brief; its reading should already be made; the log is ~/.claude/logs/day-page.log.
 - **Check the Dec 28 morning.** The brief should have a written lesson, no lesson recording, a wake-up of sound then poem, and the "make the recording" button on the Dec 28 lesson.
 - **The poetry workshop for Dec 20 to 26 will be skipped,** since five of those mornings had only the stand-in poem. If Ben asks for those poems redone, redo them and then build that week.
 - **Read Ben's poem comments** and turn any that state a standing rule into a rule in the prompt. One so far, on the Dec 13 ending: the "something you built yesterday is still warm" motif has gone dry.
