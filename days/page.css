@@ -1,0 +1,74 @@
+/* This page's own pieces on top of the Field Notes kit: the pressed stem, the leaf card, the player. */
+body { padding-bottom: calc(5rem + env(safe-area-inset-bottom)); }
+.a-sheet { position: relative; margin: 0; border-top: 1px solid var(--rule); background: var(--panel); order: 2; }
+.a-sheet svg { display: block; width: 100%; height: auto; }
+.a-stem { fill: none; stroke: var(--moss); stroke-linecap: round; }
+.a-root { fill: none; stroke: var(--ochre); stroke-width: 1; stroke-linecap: round; opacity: .75; }
+.a-night { fill: var(--ink); opacity: .055; }
+.a-sheet text { font-family: var(--mono); font-size: 11px; letter-spacing: .05em; fill: var(--muted); }
+.a-tick { stroke: var(--rule); }
+.leaf { cursor: pointer; outline: none; }
+.leaf .hit { fill: transparent; stroke: none; }
+.leaf .g { transition: transform .7s cubic-bezier(.2,.9,.3,1.15), opacity .35s; }
+.leaf path { stroke-linejoin: round; stroke-linecap: round; }
+.leaf .body { fill: var(--moss); fill-opacity: .2; stroke: var(--moss); stroke-width: 1.1; transition: fill-opacity .25s; }
+.leaf .vein { fill: none; stroke: var(--moss); stroke-width: .7; opacity: .75; }
+.leaf.bud .body { fill: var(--ochre); fill-opacity: .4; stroke: var(--ochre); } .leaf.bud .vein { stroke: var(--ochre); }
+.leaf.fell .body { fill: var(--rust); stroke: var(--rust); } .leaf.fell .vein { stroke: var(--rust); }
+.leaf .drop { fill: none; stroke: var(--rust); stroke-width: 1; stroke-dasharray: 1 4; }
+.leaf:hover .body, .leaf.lit .body { fill-opacity: .75; } .leaf:focus-visible .body { stroke-width: 2.5; }
+.a-sheet.some .leaf:not(.lit) { opacity: .28; } .leaf { transition: opacity .3s; }
+.leaf.not .g { transform: scale(0); opacity: 0; } .leaf.not { pointer-events: none; }
+.a-card { min-height: 8.5rem; padding: 1.1rem var(--px) 1.3rem; border-top: 1px dashed var(--rule); }
+.a-card q { display: block; margin: .3rem 0 .35rem; quotes: "\201C" "\201D"; font-size: 1.35rem; line-height: 1.25; font-style: italic; }
+.a-card p { margin: 0; }
+.a-key { display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; } .a-key span::before { content: ""; display: inline-block; width: .6rem; height: .6rem; margin-right: .5rem; border-radius: 0 70% 0 70%; background: var(--c); }
+#whole { order: 3; } .a-ch { order: 4; } .a-end { order: 9; }
+.b-sec.a-ch { padding-bottom: 2.4rem; }
+.a-ch .a-say, #b-0 .a-say { max-width: 42.5rem; margin-bottom: 1.5rem; }
+.a-say span { cursor: pointer; transition: background .25s, color .25s; } .a-say span:hover { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .22em; }
+.a-say.on { color: var(--muted); } .a-say span.now { color: var(--ink); background: #d5dfc0; box-shadow: 0 0 0 .15rem #d5dfc0; }
+:root[data-theme="dark"] .a-say span.now { color: #1d1b18; }
+.a-ch .b-keep { margin: 1.6rem calc(-1 * var(--px)) -2.4rem; }
+.a-ch.sib .b-keep { margin-bottom: -2.4rem; }
+.b-ln.in { padding: .35rem 0; } .b-ln .n { white-space: nowrap; } .a-ch .b-ln { grid-template-columns: 4.6rem minmax(0, 25rem) minmax(11rem, 1fr); }
+.a-ch .b-notes { height: auto; } .a-ch .b-ln .t { font-style: italic; }
+.bud .b-note { border-left-color: var(--ochre) !important; } .fell .b-note { border-left-color: var(--rust) !important; }
+[data-k] { cursor: pointer; }
+.a-ch .b-steps { columns: 1; } .a-ch .b-steps h3 { font-style: italic; } .a-ch .b-steps .num { break-inside: avoid; }
+.a-ch .b-steps .n::before { content: ""; width: .5rem; height: .5rem; border-radius: 0 70% 0 70%; background: var(--moss); } .a-ch .b-steps .bud .n::before { background: var(--ochre); }
+.a-ch .b-steps .lab { float: right; padding: .3rem 0 0 1rem; }
+.a-finds { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
+.a-finds > div { padding: 1rem 1.1rem 1.15rem; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.a-finds > div:hover { background: var(--panel); }
+.a-finds i { display: block; margin: .3rem 0 .35rem; font-size: 1.15rem; line-height: 1.3; } .a-finds p { margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.4; }
+.a-finds svg { float: right; width: 2.2rem; height: 2.2rem; margin: -.2rem -.3rem 0 .4rem; overflow: visible; }
+.a-links a { display: flex; align-items: center; min-height: 2.75rem; text-underline-offset: .25em; text-decoration-color: var(--rule); }
+.a-hours { display: flex; align-items: flex-end; gap: .4rem; height: 7rem; margin: 0 0 .5rem; }
+.a-hours div { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; } .a-hours b { width: 100%; background: var(--moss); opacity: .55; } .a-hours .dk b { background: var(--ink); opacity: .55; }
+.a-hours .lab { font-size: .68rem; padding-top: .3rem; }
+.a-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 31; display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto auto; gap: .5rem; align-items: center; padding: .5rem 1rem calc(.5rem + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--ink); }
+.a-bar .btn { white-space: nowrap; } #play { min-width: 6.4rem; }
+.a-mid { min-width: 0; } .a-mid .lab { display: flex; justify-content: space-between; gap: .75rem; white-space: nowrap; } .a-mid .lab span:first-child { overflow: hidden; text-overflow: ellipsis; color: var(--ink); }
+#seek { display: block; width: 100%; height: 1.6rem; margin: 0; accent-color: var(--moss); }
+@media (min-width: 1300px) { .a-sheet { grid-column: 1 / -1; } .a-ch .b-steps { columns: 2; column-gap: 2.5rem; } }
+@media (max-width: 999px) { .dock { display: none; } .top { padding-top: env(safe-area-inset-top); } }
+@media (max-width: 760px) {
+  .a-ch .b-ln { grid-template-columns: 4.1rem minmax(0, 1fr); } .a-ch .b-notes { margin-left: 0; }
+  .a-bar { grid-template-columns: auto auto minmax(0, 1fr) auto; padding-left: .6rem; padding-right: .6rem; gap: .4rem; } #fwd { display: none; } #play { min-width: 0; } .a-bar .btn { padding: 0 .65rem; }
+  .a-card { position: sticky; bottom: calc(4.4rem + env(safe-area-inset-bottom)); z-index: 5; background: var(--paper); border-top: 1px solid var(--rule); min-height: 7.5rem; }
+  .a-finds { grid-template-columns: 1fr; } .crumbs { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .leaf .g, .leaf, .a-say span { transition: none; } }
+@media print { .a-bar { display: none; } }
+/* The kit hangs notes for one poem on a page; here there are several, so each note keeps to its own line. */
+.a-ch .b-poem { margin-bottom: 0 !important; } .a-ch .b-notes { top: 0 !important; }
+.a-ch .b-keep { margin-bottom: -2.4rem !important; }
+@media (min-width: 1700px) { .b-prose.a-say { display: block; } }
+/* The shared footer's arrow sat on the speed button; the footer itself is still at the end of the page. */
+body { --arrow-show: none; }
+/* The daily pages (Dec 27, 2026): the voice menu, the list of earlier days, and leaves that differ from day to day. */
+.a-hear { display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; }
+.a-hear select { min-height: 2.75rem; margin-left: .4rem; padding: 0 .6rem; font: inherit; font-size: 1rem; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 0; }
+.a-days a { justify-content: space-between; gap: 1rem; } .a-days .lab { white-space: nowrap; }
+#now.bad { color: var(--rust) !important; }

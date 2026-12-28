@@ -16,3 +16,6 @@ poetry/one-off/*-standin/
 # The brief's sounds live on Cloudflare since 2026-10-16 (tools/sounds.py); the originals stay on the Mac
 audio/*.mp3
 archive/*-audio/*.mp3
+
+# The daily reflection pages (days.benmartel.com): his own words, so never in this public repo
+days/private/

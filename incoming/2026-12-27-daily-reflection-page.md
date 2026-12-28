@@ -6,3 +6,5 @@ Ben's words, about https://afternoon.benmartel.com:
 
 ## What to do
 Make a page like afternoon.benmartel.com (built today by the ops one-offs chat: Field Notes look, what he did in the work session) part of the daily brief, every day. Audio only when he taps to listen, using the free voice; never made ahead and never the paid one. Build it into the daily job, verify a run, and tell him.
+
+Done Dec 27, 2026: live at https://days.benmartel.com, made every morning after the brief.
