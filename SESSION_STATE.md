@@ -1,13 +1,15 @@
 # Session State
-**Updated:** 2026-12-27 20:50
+**Updated:** 2026-12-29 11:05
 **Chat:** day-page
-**In short:** A page about the day before is made every morning at days.benmartel.com, with a free reading ready when he taps.
+**In short:** The daily page about yesterday is live and has made itself, reading included, the last two mornings.
 
 ## Currently Working On
-The daily reflection page (days.benmartel.com): built, tested and live with Dec 26. The first one made on a normal morning is Dec 28, about Dec 27.
+Nothing open. The daily reflection page (days.benmartel.com) is finished and ran by itself on Dec 28 and Dec 29, each time with its free reading made ahead.
 
 ## Done This Session
 - Built the daily reflection page Ben asked for (yesterday as a pressed plant, one leaf per ask), linked under the poem on the Morning Poem page. The scheduler built Dec 26 by itself.
+- The free reading is made ahead each morning, at Ben's word; it still plays only on a tap. Money and health stay in the page.
+- Checked Dec 28 and 29: both mornings built, with a written lesson, no lesson recorded by the morning run, and a wake-up of sound then poem.
 - Fixed the one-sentence poems (Dec 25); the Dec 26 and 27 poems were written normally by the backup writer.
 - Lessons are recorded on demand from a button in All the lessons on the Morning Poem page.
 
@@ -17,8 +19,6 @@ The daily reflection page (days.benmartel.com): built, tested and live with Dec 
 ### Waiting on someone else
 - Nothing.
 ### For Claude
-- **Check the first normal morning of the daily reflection page.** On Dec 28 days.benmartel.com should open on Dec 27, made shortly after the brief; its reading should already be made; the log is ~/.claude/logs/day-page.log.
-- **Check the Dec 28 morning.** The brief should have a written lesson, no lesson recording, a wake-up of sound then poem, and the "make the recording" button on the Dec 28 lesson.
 - **The poetry workshop for Dec 20 to 26 will be skipped,** since five of those mornings had only the stand-in poem. If Ben asks for those poems redone, redo them and then build that week.
 - **Read Ben's poem comments** and turn any that state a standing rule into a rule in the prompt. One so far, on the Dec 13 ending: the "something you built yesterday is still warm" motif has gone dry.
 
