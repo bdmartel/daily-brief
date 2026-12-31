@@ -20,7 +20,7 @@ no new version of the app and works right up to the wake time. The Echo has its 
 The file sits at an unlisted but public address until the day after, so nothing private goes in the words.
 Every sound made is kept on the Mac in sounds/public/w/.
 """
-import argparse, contextlib, datetime, json, os, re, secrets, subprocess, sys, tempfile, time, urllib.request
+import argparse, contextlib, datetime, json, os, secrets, subprocess, sys, tempfile, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -194,8 +194,18 @@ def cmd_set(a):
         put({**old, a.date: {'path': path, 'title': title}}, old)
     wait_live(a.date, path)
     with open(out, 'rb') as f:
-        if fetch(path) != f.read():
-            sys.exit('the sound on the server does not match the one made here')
+        mine = f.read()
+    good = 0
+    for _ in range(40):                 # a new file can be missing for some seconds after an upload: three good answers in a row
+        try:
+            good = good + 1 if fetch(path) == mine else 0
+        except OSError:
+            good = 0
+        if good == 3:
+            break
+        time.sleep(3)
+    else:
+        sys.exit('uploaded, but the sound does not come back whole from the server; run it again')
     commit(f'Wake-up sound for {a.date}')
     print(f'SET {a.date}: {title} ({seconds(out) / 60:.1f} min)\nFILE={out}\nChecked: the server gives this to the sleep app that morning, until noon.')
 
