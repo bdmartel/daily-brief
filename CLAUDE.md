@@ -171,8 +171,9 @@ Previous briefs stored in `archive/YYYY-MM-DD.html` with audio in `archive/YYYY-
 
 ## Wake-up requests routed here (Ben, Dec 6, 2026)
 Ben: "if you get a wake me up tomorrow with x y z. that's for the brief project to process". Any ask like "wake me up tomorrow with ..." (a poem, a song, a sound, news, a reminder to fold into the morning), said in any session, a voice memo or Tell Claude, is routed here. This project fits it into the next morning's brief and Alexa wake-up, then tells Ben in one line what tomorrow's wake-up will play.
+**Since Dec 30, 2026 there is one way, and any session does it on the spot: the `wake-to` skill** (`tools/wake.py`). It sets what the sleep app plays that morning; the Echo still plays the brief. Only a wish to change the poem or the brief itself still comes here.
 
 ## Tellings and one-morning wake sounds (Dec 22, 2026)
 Ben asked for a spoken telling of his Framework as the sleep app's wake-up. Longer pieces live in `sounds/public/t/` with `t/list.json` (id, title, file, minutes) naming them; the sleep app's Sound picker reads that list, so a new one needs only the file, a list line and a deploy. Every deploy carries `t/` along.
-- **One morning without the picker:** `WAKE` in `tools/sounds-worker.js` maps a New York date to a sound; until noon that day `/latest/wakeup-echo.mp3` (what the sleep app and `wakeup.html` ask for) goes there. The Echo uses its own dated address and still plays the brief. Old dates are harmless.
+- **One morning without the picker:** `tools/wakes.json`, written by `tools/wake.py` (never by hand), maps a New York date to a sound and the Worker reads it; until noon that day `/latest/wakeup-echo.mp3` (what the sleep app and `wakeup.html` ask for) goes there. The Echo uses its own dated address and still plays the brief. Old dates are harmless. The sounds are in `sounds/public/w/` (kept; online only until the day after). `?on=YYYY-MM-DD` on that address answers as that morning would. The repo and the sound server are public, so no private words in titles or sounds.
 - Script, voice parts and mix: `~/projects/narrate/tellings/framework/` (`mix.py`).

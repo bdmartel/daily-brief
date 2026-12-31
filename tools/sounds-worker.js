@@ -4,15 +4,16 @@
 // (the Echo uses ranges to resume). Ranges are cut from the stream, so nothing is buffered.
 // One-morning wake sounds for the sleep app, by New York date, until noon that day (Ben, Dec 22, 2026). The app asks
 // for /latest/wakeup-echo.mp3 at the wake time. The Echo has its own dated address, so it still plays the brief.
-const WAKE = { '2026-12-22': '/t/the-frame.mp3' };
+// tools/wake.py writes wakes.json. ?on=YYYY-MM-DD answers as that morning would, which is how wake.py checks itself.
+import WAKE from './wakes.json';
 function wakeFor(now) {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(now).map((x) => [x.type, x.value]));
-  return Number(p.hour) < 12 ? WAKE[`${p.year}-${p.month}-${p.day}`] : undefined;
+  return Number(p.hour) < 12 ? WAKE[`${p.year}-${p.month}-${p.day}`]?.path : undefined;
 }
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
-    const wake = url.pathname === '/latest/wakeup-echo.mp3' && wakeFor(new Date());
+    const wake = url.pathname === '/latest/wakeup-echo.mp3' && (url.searchParams.has('on') ? WAKE[url.searchParams.get('on')]?.path : wakeFor(new Date()));
     if (wake) return new Response(null, { status: 302, headers: { Location: wake, 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' } });
     const res = await env.ASSETS.fetch(request);
     const headers = new Headers(res.headers);

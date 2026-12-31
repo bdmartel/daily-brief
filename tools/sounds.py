@@ -167,6 +167,12 @@ def build_deploy(want):
         os.makedirs(os.path.join(DEPLOY, 't'), exist_ok=True)
         for f in glob.glob(os.path.join(PUBLIC, 't', '*')):
             os.link(f, os.path.join(DEPLOY, 't', os.path.basename(f)))
+    # One-morning wake sounds (tools/wake.py): online until the day after, kept on the Mac for good.
+    since = str(datetime.date.today() - datetime.timedelta(days=1))
+    for f in glob.glob(os.path.join(PUBLIC, 'w', '*.mp3')):
+        if os.path.basename(f)[:10] >= since:
+            os.makedirs(os.path.join(DEPLOY, 'w'), exist_ok=True)
+            os.link(f, os.path.join(DEPLOY, 'w', os.path.basename(f)))
     with open(os.path.join(DEPLOY, '_headers'), 'w') as f:
         f.write(HEADERS)
     newest = sorted(r for r in want if r.startswith('m/'))
